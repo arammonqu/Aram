@@ -1,0 +1,1151 @@
+/* ==========================================================================
+   Components — Lesson Header, Symbol Chips, Rule Cards, Step Chains,
+   Practice Cards (Hidden Solutions), Interactive Visualizers, Mock Exam
+   ========================================================================== */
+
+/* Generic Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.48rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  transition: background var(--ease-fast), border-color var(--ease-fast), color var(--ease-fast), transform var(--ease-fast);
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--bg-surface-hover);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-sm {
+  padding: 0.34rem 0.68rem;
+  font-size: 0.78rem;
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.btn-hint {
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
+  color: var(--warning);
+}
+
+.btn-hint:hover:not(:disabled) {
+  background: var(--warning);
+  border-color: var(--warning);
+  color: #ffffff;
+}
+
+.btn-success {
+  background: var(--success-soft);
+  border-color: var(--success-border);
+  color: var(--success);
+}
+
+.btn-success:hover:not(:disabled),
+.btn-success.is-selected {
+  background: var(--success);
+  border-color: var(--success);
+  color: #ffffff;
+}
+
+.btn-review {
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
+  color: var(--warning);
+}
+
+.btn-review:hover:not(:disabled),
+.btn-review.is-selected {
+  background: var(--warning);
+  border-color: var(--warning);
+  color: #ffffff;
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+/* Per-Card Arabic Peek Button */
+.ar-peek-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-subtle);
+  color: var(--text-muted);
+  font-family: var(--font-ar);
+  font-size: 0.74rem;
+  font-weight: 700;
+  transition: all var(--ease-fast);
+}
+
+.ar-peek-btn:hover,
+.ar-peek-btn.is-active {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+html:not([data-lang="en"]) .ar-peek-btn {
+  display: none;
+}
+
+/* Badges & Pills */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.16rem 0.55rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.badge-chapter {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+}
+
+.badge-easy {
+  background: var(--success-soft);
+  color: var(--success);
+  border: 1px solid var(--success-border);
+}
+
+.badge-medium {
+  background: var(--warning-soft);
+  color: var(--warning);
+  border: 1px solid var(--warning-border);
+}
+
+.badge-hard {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid var(--danger-border);
+}
+
+.badge-source {
+  background: var(--bg-surface-subtle);
+  color: var(--text-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+.badge-method {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+}
+
+/* Section Headers */
+.section-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.section-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.section-heading {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-primary);
+}
+
+.section-heading-ar {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Lesson Hero Header Card */
+.lesson-header-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.4rem;
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.lesson-header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.lesson-meta-pills {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.lesson-title-en {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.lesson-title-ar {
+  margin: 0.15rem 0 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.lesson-nav-inline {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+/* Color Legend Strip (compact visual cue) */
+.color-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-subtle);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+.color-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.legend-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+/* 1. Symbol Legend Strip */
+.symbol-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 0.65rem;
+}
+
+.symbol-chip {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  box-shadow: var(--shadow-xs);
+}
+
+.symbol-chip-math {
+  font-size: 1.02rem;
+  padding: 0.3rem 0.45rem;
+  background: var(--bg-math);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  overflow-x: auto;
+}
+
+.symbol-chip-desc {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* 2. Rule Cards */
+.rules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 0.9rem;
+}
+
+.rule-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.1rem;
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.rule-card.rule-warning {
+  border-left-color: var(--warning);
+}
+
+.rule-card.rule-success {
+  border-left-color: var(--success);
+}
+
+.rule-card.rule-full {
+  grid-column: 1 / -1;
+}
+
+.rule-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.rule-label-en {
+  font-weight: 700;
+  font-size: 0.94rem;
+  color: var(--text-primary);
+}
+
+.rule-condition {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.38rem 0.65rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-subtle);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.rule-tip {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.42rem 0.7rem;
+  border-radius: var(--radius-sm);
+  background: var(--warning-soft);
+  border: 1px solid var(--warning-border);
+  font-size: 0.81rem;
+  color: var(--text-primary);
+}
+
+/* Compact Matrix Taxonomy Grid (Lesson 3.1) & Toolbox Grid (2.4, 2.9) */
+.taxonomy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.75rem;
+}
+
+.taxonomy-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.8rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-shadow: var(--shadow-xs);
+}
+
+.taxonomy-card-title {
+  font-weight: 700;
+  font-size: 0.88rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.taxonomy-card-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.12rem 0.45rem;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* 3. Interactive Visualizer Studio Card */
+.visualizer-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-lg);
+  padding: 1.15rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.visualizer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.visualizer-title {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.viz-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.16rem 0.5rem;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.viz-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.viz-stage {
+  background: var(--bg-surface-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+/* Limit Hole Graph Visualizer */
+.viz-limit-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 1.35fr) minmax(220px, 1fr);
+  gap: 1rem;
+  align-items: center;
+}
+
+.viz-limit-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.viz-readout-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.viz-stat-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.viz-slider {
+  width: 100%;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* Flowchart Visualizer */
+.flowchart-tree {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.flow-node {
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border-strong);
+  background: var(--bg-surface);
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-align: center;
+  box-shadow: var(--shadow-xs);
+}
+
+.flow-node-start {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.flow-split {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 0.9rem;
+  width: 100%;
+}
+
+.flow-done-box {
+  border: 2px solid var(--success);
+  background: var(--success-soft);
+  border-radius: var(--radius-md);
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem;
+  text-align: center;
+}
+
+.flow-branches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.55rem;
+}
+
+.flow-branch-btn {
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  transition: transform var(--ease-fast), border-color var(--ease-fast), box-shadow var(--ease-fast);
+}
+
+.flow-branch-btn:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.flow-branch-trigger {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--math-crimson);
+}
+
+.flow-branch-method {
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+/* Sarrus / Adjoint / Cramer Matrix Visualizers */
+.viz-matrix-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.viz-sarrus-svg {
+  max-width: 420px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.viz-matrix-grid {
+  display: inline-grid;
+  grid-template-columns: repeat(2, 64px);
+  gap: 0.5rem;
+  padding: 0.7rem 0.9rem;
+  border-left: 3px solid var(--text-primary);
+  border-right: 3px solid var(--text-primary);
+  border-radius: 6px;
+  background: var(--bg-surface);
+}
+
+.viz-cell {
+  height: 52px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.05rem;
+  background: var(--bg-surface-subtle);
+  transition: all 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.viz-cell-blue {
+  border-color: var(--math-blue);
+  background: var(--accent-soft);
+  color: var(--math-blue);
+}
+
+.viz-cell-crimson {
+  border-color: var(--math-crimson);
+  background: var(--danger-soft);
+  color: var(--math-crimson);
+}
+
+.viz-cell-emerald {
+  border-color: var(--math-emerald);
+  background: var(--success-soft);
+  color: var(--math-emerald);
+}
+
+.viz-formula-output {
+  margin-top: 0.75rem;
+}
+
+/* 4. Worked Examples (Step-Chain Table) */
+.examples-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.example-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+}
+
+.example-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding: 0.72rem 1rem;
+  background: var(--bg-surface-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  flex-wrap: wrap;
+}
+
+.example-header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.example-index {
+  font-weight: 800;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.example-problem-box {
+  padding: 0.85rem 1rem 0.65rem;
+  border-bottom: 1px dashed var(--border-subtle);
+}
+
+.example-problem-box .math-block {
+  border: none;
+  background: transparent;
+  padding: 0.25rem 0;
+  text-align: left;
+}
+
+.step-chain {
+  display: flex;
+  flex-direction: column;
+}
+
+.step-row {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1.85fr) minmax(170px, 0.95fr);
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.step-row:last-child {
+  border-bottom: none;
+  background: rgba(5, 150, 105, 0.04);
+}
+
+.step-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--bg-surface-subtle);
+  border: 1px solid var(--border-strong);
+  color: var(--text-muted);
+  font-size: 0.73rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-row:last-child .step-num {
+  background: var(--success-soft);
+  border-color: var(--success-border);
+  color: var(--success);
+}
+
+.step-math {
+  overflow-x: auto;
+  padding: 0.15rem 0;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.step-note {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  border-left: 2px solid var(--border-subtle);
+  padding-left: 0.7rem;
+  min-width: 0;
+}
+
+/* 5. Practice Question Cards (Progressive Active Recall — Hidden Solutions) */
+.practice-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.practice-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.05rem 1.15rem;
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  transition: border-color var(--ease-fast);
+  min-width: 0;
+}
+
+.practice-card.state-mastered {
+  border-color: var(--success-border);
+}
+
+.practice-card.state-review {
+  border-color: var(--warning-border);
+}
+
+.practice-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.practice-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.practice-qnum {
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.practice-given-box {
+  padding: 0.55rem 0.8rem;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  font-size: 0.86rem;
+}
+
+.practice-prompt {
+  font-weight: 600;
+  font-size: 0.94rem;
+}
+
+.practice-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Hidden Hint Panel */
+.hint-panel {
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: var(--warning-soft);
+  border: 1px solid var(--warning-border);
+  font-size: 0.87rem;
+}
+
+.hint-panel-label {
+  font-weight: 800;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--warning);
+  margin-bottom: 0.25rem;
+}
+
+/* Hidden Solution Panel */
+.solution-panel {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--bg-surface-subtle);
+}
+
+.solution-panel-header {
+  padding: 0.55rem 0.9rem;
+  background: var(--bg-surface-hover);
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+
+.solution-panel .step-chain {
+  background: var(--bg-surface);
+}
+
+.final-answer-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.8rem 1rem;
+  background: var(--success-soft);
+  border-top: 1px solid var(--success-border);
+}
+
+.final-answer-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--success);
+}
+
+.final-answer-math {
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.self-grade-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.75rem 1rem;
+  background: var(--bg-surface-subtle);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.self-grade-prompt {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.self-grade-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Lesson Footer Navigation */
+.lesson-footer-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+  margin-top: 0.5rem;
+}
+
+/* Cheat Sheet Drawer Cards */
+.sheet-group-title {
+  margin: 0.35rem 0 0.2rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+}
+
+.sheet-rule-card {
+  background: var(--bg-surface-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.sheet-rule-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.sheet-jump-link {
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Mock Exam & Review Views */
+.exam-setup-card,
+.exam-summary-card,
+.empty-state-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.exam-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.option-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.option-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.pill-selector {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.pill-option {
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface-subtle);
+  color: var(--text-primary);
+  padding: 0.44rem 0.8rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.83rem;
+  font-weight: 600;
+}
+
+.pill-option.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.exam-hud {
+  position: sticky;
+  top: calc(var(--topbar-h) + 0.5rem);
+  z-index: 20;
+  background: var(--bg-surface);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-md);
+  padding: 0.7rem 1rem;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.exam-timer {
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--accent);
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+}
+
+.topic-breakdown-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.topic-breakdown-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Mobile Adjustments for Step Chains, Cards, Visualizers & Touch Targets */
+@media (max-width: 720px) {
+  .rules-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .step-row {
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 0.45rem 0.65rem;
+    padding: 0.6rem 0.75rem;
+  }
+
+  .step-note {
+    grid-column: 2;
+    border-left: none;
+    border-top: 1px dashed var(--border-subtle);
+    padding-left: 0;
+    padding-top: 0.35rem;
+  }
+
+  .viz-limit-layout,
+  .flow-split {
+    grid-template-columns: 1fr;
+  }
+
+  .viz-limit-layout > *,
+  .flow-split > * {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .lesson-header-card,
+  .visualizer-card,
+  .practice-card,
+  .rule-card,
+  .exam-setup-card,
+  .exam-summary-card {
+    padding: 0.95rem 0.9rem;
+  }
+
+  .lesson-title-en {
+    font-size: 1.2rem;
+  }
+
+  .lesson-title-ar {
+    font-size: 0.96rem;
+  }
+
+  .math-block {
+    padding: 0.6rem 0.65rem;
+    font-size: 0.92rem;
+  }
+
+  .practice-actions .btn,
+  .self-grade-buttons .btn,
+  .viz-controls .btn {
+    min-height: 38px;
+  }
+
+  .lesson-footer-nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.6rem;
+  }
+
+  .lesson-footer-nav .btn {
+    width: 100%;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .exam-hud {
+    padding: 0.55rem 0.75rem;
+    font-size: 0.84rem;
+  }
+
+  .topic-breakdown-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .viz-stage {
+    padding: 0.7rem;
+  }
+
+  .viz-stat-box {
+    font-size: 0.84rem;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .final-answer-box,
+  .self-grade-bar {
+    padding: 0.7rem 0.8rem;
+  }
+}

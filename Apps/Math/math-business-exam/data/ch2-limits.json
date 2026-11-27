@@ -1,0 +1,1155 @@
+{
+  "id": "ch2",
+  "number": 2,
+  "title": { "en": "Limits", "ar": "النهايات" },
+  "lessons": [
+    {
+      "id": "ch2-l1",
+      "code": "2.1",
+      "title": { "en": "Limit Concept, Graph & Existence", "ar": "مفهوم النهاية والرسم وشرط الوجود" },
+      "symbols": [
+        { "math": "\\lim_{x \\to a} f(x)", "en": "Two-sided limit as x approaches a", "ar": "نهاية $f(x)$ عندما تقترب $x$ من $a$" },
+        { "math": "\\lim_{x \\to a^-} f(x)", "en": "Left-hand limit (values x < a)", "ar": "النهاية من اليسار (قيم $x < a$)" },
+        { "math": "\\lim_{x \\to a^+} f(x)", "en": "Right-hand limit (values x > a)", "ar": "النهاية من اليمين (قيم $x > a$)" },
+        { "math": "\\text{DNE}", "en": "Does Not Exist (sides unequal)", "ar": "النهاية غير موجودة" }
+      ],
+      "rules": [
+        {
+          "id": "rule-limit-exists",
+          "label": { "en": "Existence Condition", "ar": "شرط وجود النهاية" },
+          "formula": "\\lim_{x \\to a^-} f(x) = \\lim_{x \\to a^+} f(x) = \\color{#059669}{m} \\implies \\lim_{x \\to a} f(x) = \\color{#059669}{m}",
+          "condition": { "en": "where $m \\in \\mathbb{R}$ (a finite real number)", "ar": "حيث $m$ عدد حقيقي منتهٍ" },
+          "tip": { "en": "Both sides must approach the EXACT same number — even if there is a hole at $x = a$!", "ar": "يجب أن تتساوى النهاية اليمنى واليسرى حتى لو كانت الدالة غير معرّفة عند $x = a$!" },
+          "variant": "success"
+        },
+        {
+          "id": "rule-limit-dne",
+          "label": { "en": "Non-Existence Condition", "ar": "شرط عدم وجود النهاية" },
+          "formula": "\\lim_{x \\to a^-} f(x) \\neq \\lim_{x \\to a^+} f(x) \\implies \\lim_{x \\to a} f(x) \\; \\color{#e11d48}{\\text{Does Not Exist (DNE)}}",
+          "condition": { "en": "Jump gap between left and right limits", "ar": "اختلاف قيمة النهاية اليمنى عن اليسرى" },
+          "variant": "warning"
+        }
+      ],
+      "visualizer": "limit-hole-graph",
+      "examples": [
+        {
+          "id": "ex-2-1-1",
+          "source": "Textbook p.22",
+          "methodTag": { "en": "Numerical Table & Hole", "ar": "جدول القيم والفجوة" },
+          "problem": "\\lim_{x \\to 4} \\frac{\\sqrt{x} - 2}{x - 4}",
+          "steps": [
+            {
+              "math": "x = 4 \\implies f(4) = \\frac{\\sqrt{4} - 2}{4 - 4} = \\color{#e11d48}{\\frac{0}{0}} \\; (\\text{hole at } x = 4)",
+              "note": { "en": "Undefined at $x = 4$ itself", "ar": "غير معرّفة عند $x = 4$ (فجوة)" }
+            },
+            {
+              "math": "x \\to 4^- :\\; 3.99999 \\implies f(x) \\approx \\color{#2563eb}{0.25000016} \\to 0.25",
+              "note": { "en": "Left-hand limit $\\to 0.25$", "ar": "من اليسار تقترب من $0.25$" }
+            },
+            {
+              "math": "x \\to 4^+ :\\; 4.00001 \\implies f(x) \\approx \\color{#2563eb}{0.24999984} \\to 0.25",
+              "note": { "en": "Right-hand limit $\\to 0.25$", "ar": "من اليمين تقترب من $0.25$" }
+            },
+            {
+              "math": "\\lim_{x \\to 4^-} f(x) = \\lim_{x \\to 4^+} f(x) = 0.25 \\implies \\lim_{x \\to 4} \\frac{\\sqrt{x} - 2}{x - 4} = \\color{#059669}{0.25}",
+              "note": { "en": "Sides match $\\implies$ limit exists!", "ar": "النهايتان متساويتان $\\implies$ موجودة" }
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-ch2-l1-1",
+          "source": "Concept Check · p.23",
+          "difficulty": "easy",
+          "prompt": { "en": "Determine $\\lim_{x \\to 2} f(x)$ from the one-sided limits:", "ar": "أوجد $\\lim_{x \\to 2} f(x)$ من النهايتين الجانبيتين:" },
+          "math": "\\lim_{x \\to 2^-} f(x) = 5, \\qquad \\lim_{x \\to 2^+} f(x) = 5, \\qquad f(2) = \\text{undefined}",
+          "hint": { "en": "Does $f(2)$ need to be defined for the limit to exist?", "ar": "هل يشترط وجود قيمة $f(2)$ لكي توجد النهاية؟" },
+          "steps": [
+            { "math": "\\lim_{x \\to 2^-} f(x) = \\lim_{x \\to 2^+} f(x) = \\color{#059669}{5}", "note": { "en": "Both sides equal 5; the hole does not matter", "ar": "كلا الطرفين يساوي $5$؛ الفجوة لا تمنع وجود النهاية" } }
+          ],
+          "answer": "5"
+        },
+        {
+          "id": "q-ch2-l1-2",
+          "source": "Table Reading · p.22",
+          "difficulty": "easy",
+          "prompt": { "en": "Estimate $\\lim_{x \\to 3} f(x)$ from these values near the hole at $x = 3$:", "ar": "قدّر $\\lim_{x \\to 3} f(x)$ من القيم التالية قرب الفجوة عند $x = 3$:" },
+          "math": "f(2.999) = 5.999, \\qquad f(3.001) = 6.001",
+          "hint": { "en": "Look at the single number both $5.999$ and $6.001$ close in on.", "ar": "ما الرقم الذي يقترب منه كل من $5.999$ و $6.001$؟" },
+          "steps": [
+            { "math": "\\lim_{x \\to 3^-} f(x) = 6 \\quad \\text{and} \\quad \\lim_{x \\to 3^+} f(x) = 6", "note": { "en": "Left and right both approach 6", "ar": "اليسار واليمين يقتربان من $6$" } },
+            { "math": "\\lim_{x \\to 3} f(x) = \\color{#059669}{6}", "note": { "en": "Limit exists and equals 6", "ar": "النهاية تساوي $6$" } }
+          ],
+          "answer": "6"
+        },
+        {
+          "id": "q-ch2-l1-3",
+          "source": "Existence Check · p.23",
+          "difficulty": "easy",
+          "prompt": { "en": "Does $\\lim_{x \\to 1} g(x)$ exist?", "ar": "هل النهاية $\\lim_{x \\to 1} g(x)$ موجودة؟" },
+          "math": "\\lim_{x \\to 1^-} g(x) = -2, \\qquad \\lim_{x \\to 1^+} g(x) = 4",
+          "hint": { "en": "Compare the left-hand limit ($-2$) with the right-hand limit ($4$).", "ar": "قارن النهاية من اليسار ($-2$) مع النهاية من اليمين ($4$)." },
+          "steps": [
+            { "math": "\\lim_{x \\to 1^-} g(x) = -2 \\neq 4 = \\lim_{x \\to 1^+} g(x)", "note": { "en": "Left and right limits disagree", "ar": "النهاية اليمنى لا تساوي اليسرى" } },
+            { "math": "\\lim_{x \\to 1} g(x) \\; \\color{#e11d48}{\\text{Does Not Exist (DNE)}}", "note": { "en": "Limit does not exist", "ar": "النهاية غير موجودة" } }
+          ],
+          "answer": "\\text{DNE (Does Not Exist)}",
+          "answerText": { "en": "Does Not Exist (DNE) — left ($-2$) $\\neq$ right ($4$)", "ar": "غير موجودة — اليسار ($-2$) $\\neq$ اليمين ($4$)" }
+        }
+      ]
+    },
+    {
+      "id": "ch2-l2",
+      "code": "2.2",
+      "title": { "en": "Limit Laws (Theories)", "ar": "قوانين ونظريات النهايات" },
+      "symbols": [
+        { "math": "\\lim_{x \\to a} c = c", "en": "Constant stays unchanged", "ar": "نهاية الثابت تساوي الثابت نفسه" },
+        { "math": "l, m \\in \\mathbb{R}", "en": "Known limits of f(x) and g(x)", "ar": "النهايات المعطاة للدالتين $f, g$" },
+        { "math": "m \\neq 0", "en": "Denominator limit cannot be 0", "ar": "نهاية المقام لا تساوي صفراً" }
+      ],
+      "rules": [
+        {
+          "id": "rule-limit-constant",
+          "label": { "en": "Law 1: Constant Rule", "ar": "القانون 1: نهاية الثابت" },
+          "formula": "\\lim_{x \\to a} c = \\color{#059669}{c}",
+          "condition": { "en": "For any constant $c \\in \\mathbb{R}$ and any $a$", "ar": "لأي عدد ثابت $c$ مهما كانت قيمة $a$" }
+        },
+        {
+          "id": "rule-limit-laws-all",
+          "label": { "en": "Laws I–VII (Given lim f = l, lim g = m)", "ar": "القوانين I–VII (بمعرفة $\\lim f = l,\\; \\lim g = m$)" },
+          "formula": "\\begin{aligned} &\\text{I) } \\lim [f(x) + g(x)] = l + m &&\\text{II) } \\lim [f(x) - g(x)] = l - m \\\\ &\\text{III) } \\lim [f(x) \\cdot g(x)] = l \\cdot m &&\\text{IV) } \\lim \\frac{f(x)}{g(x)} = \\frac{l}{m} \\; (m \\neq 0) \\\\ &\\text{V) } \\lim [c \\cdot f(x)] = c \\cdot l &&\\text{VI) } \\lim [f(x)]^n = l^n \\\\ &\\text{VII) } \\lim \\sqrt[n]{f(x)} = \\sqrt[n]{l} \\; (l > 0,\\; n \\in \\mathbb{Z}^+) \\end{aligned}",
+          "condition": { "en": "Law V fixed from textbook typo on p.24: $\\lim_{x\\to a} [c\\cdot f(x)] = c \\cdot \\lim_{x\\to a} f(x) = c\\cdot l$", "ar": "تم تصحيح خطأ الطباعة في القانون V من صفحة 24" },
+          "tip": { "en": "Substitute $x \\to a$, $f(x) \\to l$, and $g(x) \\to m$ directly!", "ar": "عوّض مباشرة عن $x \\to a$ و $f(x) \\to l$ و $g(x) \\to m$!" },
+          "fullWidth": true
+        }
+      ],
+      "examples": [
+        {
+          "id": "ex-2-2-1",
+          "source": "Textbook p.23",
+          "methodTag": { "en": "Constant Rule", "ar": "قاعدة الثابت" },
+          "problem": "\\text{(1) } \\lim_{x \\to 2} 7 \\qquad \\text{(2) } \\lim_{x \\to 2\\sqrt{3}} 10",
+          "steps": [
+            { "math": "\\lim_{x \\to 2} 7 = \\color{#059669}{7}", "note": { "en": "No $x$ present $\\to$ constant", "ar": "لا يوجد $x$ $\\to$ نفس الثابت" } },
+            { "math": "\\lim_{x \\to 2\\sqrt{3}} 10 = \\color{#059669}{10}", "note": { "en": "Ignore $2\\sqrt{3}$; stays 10", "ar": "يبقى $10$ كما هو" } }
+          ]
+        },
+        {
+          "id": "ex-2-2-2",
+          "source": "Textbook pp.24–25 (Parts I–V)",
+          "methodTag": { "en": "Basic Limit Laws", "ar": "قوانين الجمع والطرح والضرب والقسمة" },
+          "given": "\\lim_{x \\to 3} f(x) = \\color{#2563eb}{8}, \\qquad \\lim_{x \\to 3} g(x) = \\color{#2563eb}{6}",
+          "problem": "\\text{Find (I) } f+g,\\; \\text{(II) } f-g,\\; \\text{(III) } f\\cdot g,\\; \\text{(IV) } \\frac{f}{g},\\; \\text{(V) } -2f",
+          "steps": [
+            { "math": "\\text{I) } 8 + 6 = \\color{#059669}{14}, \\qquad \\text{II) } 8 - 6 = \\color{#059669}{2}", "note": { "en": "Sum & Difference", "ar": "الجمع والطرح" } },
+            { "math": "\\text{III) } 8 \\cdot 6 = \\color{#059669}{48}, \\qquad \\text{IV) } \\frac{8}{6} = \\color{#059669}{\\frac{4}{3}}", "note": { "en": "Product & Quotient", "ar": "الضرب والقسمة" } },
+            { "math": "\\text{V) } -2 \\cdot \\lim_{x \\to 3} f(x) = -2(8) = \\color{#059669}{-16}", "note": { "en": "Scalar multiple", "ar": "الضرب بثابت" } }
+          ]
+        },
+        {
+          "id": "ex-2-2-3",
+          "source": "Textbook p.25 (Parts VI–X)",
+          "methodTag": { "en": "Powers, Roots & Mixed", "ar": "القوى والجذور والعبارات المركبة" },
+          "given": "\\lim_{x \\to 3} f(x) = \\color{#2563eb}{8}, \\qquad \\lim_{x \\to 3} g(x) = \\color{#2563eb}{6}",
+          "problem": "\\text{Find (VI) } f^3,\\; \\text{(VII) } \\sqrt[3]{f},\\; \\text{(VIII) } 3f-2g,\\; \\text{(IX) } xf-g^2,\\; \\text{(X) } \\frac{x^2-1}{f}+\\sqrt{2g+13}",
+          "steps": [
+            { "math": "\\text{VI) } 8^3 = \\color{#059669}{512}, \\qquad \\text{VII) } \\sqrt[3]{8} = \\color{#059669}{2}", "note": { "en": "Power & Cube root", "ar": "القوى والجذر التكعيبي" } },
+            { "math": "\\text{VIII) } 3(8) - 2(6) = 24 - 12 = \\color{#059669}{12}", "note": { "en": "Linear combination", "ar": "تعويض مباشر" } },
+            { "math": "\\text{IX) } (\\color{#2563eb}{3})(8) - 6^2 = 24 - 36 = \\color{#059669}{-12}", "note": { "en": "Plug $x = 3$ as well!", "ar": "لا تنسَ تعويض $x = 3$!" } },
+            { "math": "\\text{X) } \\frac{3^2 - 1}{8} + \\sqrt{2(6) + 13} = \\frac{8}{8} + \\sqrt{25} = 1 + 5 = \\color{#059669}{6}", "note": { "en": "Evaluate each term cleanly", "ar": "احسب كل حد على حدة" } }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-ch2-l2-1",
+          "source": "Ch.2 Ex Q(1) #1 · p.39",
+          "difficulty": "easy",
+          "given": "\\lim_{x \\to 5} f(x) = 4, \\qquad \\lim_{x \\to 5} g(x) = 10",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} [f(x) + g(x)]",
+          "hint": { "en": "Use Sum Law: $l + m$.", "ar": "استخدم قانون الجمع: $l + m$." },
+          "steps": [
+            { "math": "4 + 10 = \\color{#059669}{14}", "note": { "en": "Sum law", "ar": "قانون الجمع" } }
+          ],
+          "answer": "14"
+        },
+        {
+          "id": "q-ch2-l2-2",
+          "source": "Ch.2 Ex Q(1) #2 · p.39",
+          "difficulty": "easy",
+          "given": "\\lim_{x \\to 5} f(x) = 4, \\qquad \\lim_{x \\to 5} g(x) = 10",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} [f(x) - g(x)]",
+          "hint": { "en": "Use Difference Law: $l - m$ (watch the sign!).", "ar": "استخدم قانون الطرح: $l - m$." },
+          "steps": [
+            { "math": "4 - 10 = \\color{#059669}{-6}", "note": { "en": "Difference law", "ar": "قانون الطرح" } }
+          ],
+          "answer": "-6"
+        },
+        {
+          "id": "q-ch2-l2-3",
+          "source": "Ch.2 Ex Q(1) #3 · p.39",
+          "difficulty": "easy",
+          "given": "\\lim_{x \\to 5} f(x) = 4, \\qquad \\lim_{x \\to 5} g(x) = 10",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} [f(x) \\cdot g(x)]",
+          "hint": { "en": "Use Product Law: $l \\cdot m$.", "ar": "استخدم قانون الضرب: $l \\cdot m$." },
+          "steps": [
+            { "math": "4 \\times 10 = \\color{#059669}{40}", "note": { "en": "Product law", "ar": "قانون الضرب" } }
+          ],
+          "answer": "40"
+        },
+        {
+          "id": "q-ch2-l2-4",
+          "source": "Ch.2 Ex Q(1) #4 · p.39",
+          "difficulty": "easy",
+          "given": "\\lim_{x \\to 5} f(x) = 4, \\qquad \\lim_{x \\to 5} g(x) = 10",
+          "prompt": { "en": "Evaluate (note: ignores incorrect handwritten margin note):", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} \\frac{f(x)}{g(x)}",
+          "hint": { "en": "Divide $l / m = 4 / 10$ and simplify.", "ar": "اقسم $4 / 10$ وبسّط الكسر." },
+          "steps": [
+            { "math": "\\frac{4}{10} = \\color{#059669}{\\frac{2}{5} = 0.4}", "note": { "en": "Quotient law ($10 \\neq 0$)", "ar": "قانون القسمة" } }
+          ],
+          "answer": "\\frac{2}{5} = 0.4"
+        },
+        {
+          "id": "q-ch2-l2-5",
+          "source": "Ch.2 Ex Q(1) #5 · p.39",
+          "difficulty": "easy",
+          "given": "\\lim_{x \\to 5} f(x) = 4, \\qquad \\lim_{x \\to 5} g(x) = 10",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} [-7 f(x)]",
+          "hint": { "en": "Scalar law: $-7 \\cdot \\lim_{x\\to 5} f(x)$.", "ar": "اضرب الثابت $-7$ في نهاية $f(x)$." },
+          "steps": [
+            { "math": "-7 \\times 4 = \\color{#059669}{-28}", "note": { "en": "Scalar rule", "ar": "قاعدة الضرب بثابت" } }
+          ],
+          "answer": "-28"
+        },
+        {
+          "id": "q-ch2-l2-6",
+          "source": "Ch.2 Ex Q(1) #6 · p.39",
+          "difficulty": "easy",
+          "given": "\\lim_{x \\to 5} f(x) = 4, \\qquad \\lim_{x \\to 5} g(x) = 10",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} [f(x)]^4",
+          "hint": { "en": "Power law: $4^4 = 4 \\times 4 \\times 4 \\times 4$.", "ar": "قانون القوى: $4^4$." },
+          "steps": [
+            { "math": "4^4 = 16 \\times 16 = \\color{#059669}{256}", "note": { "en": "Power law", "ar": "قانون القوى" } }
+          ],
+          "answer": "256"
+        },
+        {
+          "id": "q-ch2-l2-7",
+          "source": "Ch.2 Ex Q(1) #7 · p.39",
+          "difficulty": "easy",
+          "given": "\\lim_{x \\to 5} f(x) = 4, \\qquad \\lim_{x \\to 5} g(x) = 10",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} \\sqrt[3]{f(x)}",
+          "hint": { "en": "Root law: $\\sqrt[3]{l}$ where $l = 4 > 0$.", "ar": "قانون الجذر: $\\sqrt[3]{4}$." },
+          "steps": [
+            { "math": "\\sqrt[3]{\\lim_{x \\to 5} f(x)} = \\color{#059669}{\\sqrt[3]{4}}", "note": { "en": "Exact cube root form", "ar": "يبقى بالصيغة الدقيقة $\\sqrt[3]{4}$" } }
+          ],
+          "answer": "\\sqrt[3]{4}"
+        },
+        {
+          "id": "q-ch2-l2-8",
+          "source": "Ch.2 Ex Q(1) #8 · p.39",
+          "difficulty": "easy",
+          "given": "\\lim_{x \\to 5} f(x) = 4, \\qquad \\lim_{x \\to 5} g(x) = 10",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} [2f(x) - 3g(x)]",
+          "hint": { "en": "Substitute $f(x) \\to 4$ and $g(x) \\to 10$.", "ar": "عوّض $f(x) = 4$ و $g(x) = 10$." },
+          "steps": [
+            { "math": "2(4) - 3(10) = 8 - 30 = \\color{#059669}{-22}", "note": { "en": "Scale then subtract", "ar": "اضرب ثم اطرح" } }
+          ],
+          "answer": "-22"
+        },
+        {
+          "id": "q-ch2-l2-9",
+          "source": "Ch.2 Ex Q(1) #9 · p.39",
+          "difficulty": "medium",
+          "given": "\\lim_{x \\to 5} f(x) = 4, \\qquad \\lim_{x \\to 5} g(x) = 10",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} [x f(x) - g^3(x)]",
+          "hint": { "en": "Remember to replace $x$ with $5$, $f(x)$ with $4$, and $g(x)$ with $10$.", "ar": "عوّض $x = 5$ و $f(x) = 4$ و $g(x) = 10$." },
+          "steps": [
+            { "math": "(\\color{#2563eb}{5})(4) - 10^3 = 20 - 1000 = \\color{#059669}{-980}", "note": { "en": "Compute $10^3 = 1000$", "ar": "احسب $10^3 = 1000$ ثم اطرح" } }
+          ],
+          "answer": "-980"
+        },
+        {
+          "id": "q-ch2-l2-10",
+          "source": "Ch.2 Ex Q(1) #10 · p.39",
+          "difficulty": "medium",
+          "given": "\\lim_{x \\to 5} f(x) = 4, \\qquad \\lim_{x \\to 5} g(x) = 10",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} \\left[\\frac{x^2 - 1}{f(x)} + \\sqrt{2g(x) + 16}\\right]",
+          "hint": { "en": "Plug $x = 5$, $f(x) = 4$, and $g(x) = 10$ into both terms.", "ar": "عوّض $x=5$ و $f(x)=4$ و $g(x)=10$ في كلا الحدين." },
+          "steps": [
+            { "math": "\\frac{\\color{#2563eb}{5}^2 - 1}{4} + \\sqrt{2(10) + 16} = \\frac{24}{4} + \\sqrt{36}", "note": { "en": "Substitute all values", "ar": "التعويض المباشر" } },
+            { "math": "= 6 + 6 = \\color{#059669}{12}", "note": { "en": "Simplify fraction & root", "ar": "تبسيط الكسر والجذر" } }
+          ],
+          "answer": "12"
+        }
+      ]
+    },
+    {
+      "id": "ch2-l3",
+      "code": "2.3",
+      "title": { "en": "Direct Substitution vs. 0/0 Form", "ar": "التعويض المباشر مقابل صيغة $0/0$" },
+      "symbols": [
+        { "math": "x = a", "en": "Always plug in first!", "ar": "عوّض بها أولاً دائماً!" },
+        { "math": "\\frac{0}{0}", "en": "Indeterminate (unacceptable)", "ar": "صيغة غير معينة (حل غير مقبول)" },
+        { "math": "(x - a)", "en": "Zero-causing factor to cancel", "ar": "العامل الصفري المطلوب اختصاره" }
+      ],
+      "rules": [
+        {
+          "id": "rule-direct-sub",
+          "label": { "en": "Golden First Step: Always Substitute Directly", "ar": "الخطوة الذهبية الأولى: التعويض المباشر دائماً" },
+          "formula": "\\lim_{x \\to a} \\frac{f(x)}{g(x)} \\xrightarrow{x = a} \\begin{cases} \\color{#059669}{\\text{Finite Real Number}} & \\implies \\text{DONE!} \\\\ \\color{#e11d48}{\\frac{0}{0}} \\; (\\text{Unacceptable}) & \\implies \\text{Simplify (Methods I–VI)} \\end{cases}",
+          "condition": { "en": "Never factor before checking if direct substitution already gives a finite number!", "ar": "لا تبدأ بالتحليل قبل التأكد بالتعويض المباشر من أن الناتج $\\frac{0}{0}$!" },
+          "fullWidth": true
+        }
+      ],
+      "visualizer": "limit-flowchart",
+      "examples": [
+        {
+          "id": "ex-2-3-1",
+          "source": "Textbook p.25 #2",
+          "methodTag": { "en": "Direct Substitution Works!", "ar": "نجاح التعويض المباشر" },
+          "problem": "\\lim_{x \\to 0} \\frac{6x + 4}{x + 1}",
+          "steps": [
+            {
+              "math": "\\frac{6(\\color{#2563eb}{0}) + 4}{\\color{#2563eb}{0} + 1} = \\frac{4}{1} = \\color{#059669}{4}",
+              "note": { "en": "Denominator $\\neq 0 \\implies$ DONE!", "ar": "المقام لا يساوي $0 \\implies$ انتهى الحل!" }
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-ch2-l3-1",
+          "source": "Diagnostic · Direct Sub",
+          "difficulty": "easy",
+          "prompt": { "en": "Test direct substitution: does it finish immediately or give $0/0$?", "ar": "اختبر التعويض المباشر: هل ينتهي الحل فوراً أم يعطي $0/0$؟" },
+          "math": "\\lim_{x \\to 2} \\frac{3x + 5}{x + 1}",
+          "hint": { "en": "Plug $x = 2$ into numerator and denominator.", "ar": "عوّض $x = 2$ في البسط والمقام." },
+          "steps": [
+            { "math": "\\frac{3(\\color{#2563eb}{2}) + 5}{\\color{#2563eb}{2} + 1} = \\color{#059669}{\\frac{11}{3}}", "note": { "en": "Finite real number $\\to$ DONE!", "ar": "عدد حقيقي منتهٍ $\\to$ انتهى الحل!" } }
+          ],
+          "answer": "\\frac{11}{3} \\; (\\text{Direct Substitution})"
+        },
+        {
+          "id": "q-ch2-l3-2",
+          "source": "Diagnostic · Pick Method",
+          "difficulty": "easy",
+          "prompt": { "en": "Check the form at $x = 4$, pick the best algebraic method, and evaluate:", "ar": "تحقق من الصيغة عند $x = 4$، واختر الطريقة المناسبة ثم احسب:" },
+          "math": "\\lim_{x \\to 4} \\frac{\\sqrt{x + 5} - 3}{x - 4}",
+          "hint": { "en": "Notice $\\frac{0}{0}$ with a square root $\\sqrt{x+5}$ $\\to$ Method II (Conjugate) or L'Hôpital.", "ar": "الناتج $0/0$ مع جذر تربيعي $\\to$ الضرب بالمرافق (أو لوبيتال)." },
+          "steps": [
+            { "math": "\\frac{\\sqrt{9} - 3}{4 - 4} = \\color{#e11d48}{\\frac{0}{0}} \\implies \\text{Use Method II (Conjugate)}", "note": { "en": "Square root triggers Conjugate", "ar": "الجذر التربيعي $\\implies$ المرافق" } },
+            { "math": "\\lim_{x \\to 4} \\frac{(x + 5) - 9}{(x - 4)(\\sqrt{x + 5} + 3)} = \\lim_{x \\to 4} \\frac{\\color{#e11d48}{(x - 4)}}{\\color{#e11d48}{(x - 4)}(\\sqrt{x + 5} + 3)} = \\frac{1}{3 + 3} = \\color{#059669}{\\frac{1}{6}}", "note": { "en": "Cancel $(x-4)$ & substitute", "ar": "اختصار $(x-4)$ ثم التعويض" } }
+          ],
+          "answer": "\\frac{1}{6} \\; (\\text{Conjugate})"
+        },
+        {
+          "id": "q-ch2-l3-3",
+          "source": "Diagnostic · Pick Method",
+          "difficulty": "easy",
+          "prompt": { "en": "Check the form at $x = 5$, choose the fastest method, and evaluate:", "ar": "تحقق من الصيغة عند $x = 5$، اختر أسرع طريقة ثم احسب:" },
+          "math": "\\lim_{x \\to 5} \\frac{x^2 - 25}{x - 5}",
+          "hint": { "en": "$x^2 - 25$ is a difference of squares $a^2 - b^2$.", "ar": "$x^2 - 25$ هو فرق بين مربعين." },
+          "steps": [
+            { "math": "\\frac{25 - 25}{5 - 5} = \\color{#e11d48}{\\frac{0}{0}} \\implies \\text{Method I (Factoring)}", "note": { "en": "Polynomial $0/0 \\to$ Factor", "ar": "كثير حدود $0/0 \\to$ التحليل" } },
+            { "math": "\\lim_{x \\to 5} \\frac{\\color{#e11d48}{(x - 5)}(x + 5)}{\\color{#e11d48}{(x - 5)}} = 5 + 5 = \\color{#059669}{10}", "note": { "en": "Cancel $(x-5)$ & plug in 5", "ar": "اختصار $(x-5)$ والتعويض" } }
+          ],
+          "answer": "10 \\; (\\text{Factoring})"
+        }
+      ]
+    },
+    {
+      "id": "ch2-l4",
+      "code": "2.4",
+      "title": { "en": "Method I: Common Factor & Factoring", "ar": "الطريقة الأولى: العامل المشترك والتحليل" },
+      "symbols": [
+        { "math": "\\text{GCF}", "en": "Greatest Common Factor", "ar": "العامل المشترك الأكبر" },
+        { "math": "\\color{#e11d48}{(x - a)}", "en": "Target zero factor to cancel", "ar": "العامل الصفري المراد اختصاره" }
+      ],
+      "rules": [
+        {
+          "id": "rule-factor-strategy",
+          "label": { "en": "Factor & Cancel Strategy", "ar": "استراتيجية التحليل والاختصار" },
+          "formula": "\\lim_{x \\to a} \\frac{P(x)}{Q(x)} = \\frac{0}{0} \\implies \\lim_{x \\to a} \\frac{\\color{#e11d48}{(x - a)} P_1(x)}{\\color{#e11d48}{(x - a)} Q_1(x)} = \\frac{P_1(\\color{#2563eb}{a})}{Q_1(\\color{#2563eb}{a})}",
+          "condition": { "en": "Always look for GCF first, then apply the matching factoring identity below.", "ar": "ابحث دائماً عن العامل المشترك أولاً ثم طبّق إحدى قواعد التحليل أدناه." },
+          "fullWidth": true
+        }
+      ],
+      "referenceGridTitle": { "en": "Factoring Formula Toolbox", "ar": "صندوق قواعد التحليل الجبري" },
+      "referenceGrid": [
+        {
+          "title": { "en": "Difference of Squares", "ar": "الفرق بين مربعين" },
+          "tag": "a² − b²",
+          "math": "a^2 - b^2 = (a - b)(a + b)"
+        },
+        {
+          "title": { "en": "Square-Root Split", "ar": "تحليل الجذر التربيعي" },
+          "tag": "x − a",
+          "math": "x - a = (\\sqrt{x} - \\sqrt{a})(\\sqrt{x} + \\sqrt{a})"
+        },
+        {
+          "title": { "en": "Difference of Cubes", "ar": "الفرق بين مكعبين" },
+          "tag": "a³ − b³",
+          "math": "a^3 - b^3 = (a - b)(a^2 + ab + b^2)"
+        },
+        {
+          "title": { "en": "Sum of Cubes", "ar": "مجموع مكعبين" },
+          "tag": "a³ + b³",
+          "math": "a^3 + b^3 = (a + b)(a^2 - ab + b^2)"
+        },
+        {
+          "title": { "en": "Quadratic Trinomial", "ar": "العبارة التربيعية" },
+          "tag": "x²+bx+c",
+          "math": "x^2 + (r+s)x + rs = (x + r)(x + s)"
+        },
+        {
+          "title": { "en": "Nested Powers", "ar": "القوى المتداخلة" },
+          "tag": "(ab)ⁿ",
+          "math": "(ab)^n = a^n b^n, \\quad (a^m)^n = a^{mn}"
+        }
+      ],
+      "examples": [
+        {
+          "id": "ex-2-4-1",
+          "source": "Textbook pp.25–26 #3, #4, #5",
+          "methodTag": { "en": "Diff of Squares & Root Split", "ar": "الفرق بين مربعين والجذور" },
+          "problem": "\\text{(a) } \\lim_{x \\to 1} \\frac{x^2 - 1}{x - 1}, \\qquad \\text{(b) } \\lim_{x \\to 1} \\frac{x\\sqrt{x} - x}{x - 1}, \\qquad \\text{(c) } \\lim_{x \\to \\sqrt{10}} \\frac{x^2 - 10}{x - \\sqrt{10}}",
+          "steps": [
+            {
+              "math": "\\text{(a) } \\lim_{x \\to 1} \\frac{\\color{#e11d48}{(x - 1)}(x + 1)}{\\color{#e11d48}{(x - 1)}} = 1 + 1 = \\color{#059669}{2}",
+              "note": { "en": "Difference of squares", "ar": "فرق بين مربعين" }
+            },
+            {
+              "math": "\\text{(b) } \\lim_{x \\to 1} \\frac{x\\color{#e11d48}{(\\sqrt{x} - 1)}}{\\color{#e11d48}{(\\sqrt{x} - 1)}(\\sqrt{x} + 1)} = \\frac{1}{\\sqrt{1} + 1} = \\color{#059669}{\\frac{1}{2}}",
+              "note": { "en": "GCF $x$, split $x-1$", "ar": "عامل مشترك $x$ وتحليل $x-1$" }
+            },
+            {
+              "math": "\\text{(c) } \\lim_{x \\to \\sqrt{10}} \\frac{\\color{#e11d48}{(x - \\sqrt{10})}(x + \\sqrt{10})}{\\color{#e11d48}{(x - \\sqrt{10})}} = \\sqrt{10} + \\sqrt{10} = \\color{#059669}{2\\sqrt{10}}",
+              "note": { "en": "$10 = (\\sqrt{10})^2$", "ar": "$10 = (\\sqrt{10})^2$" }
+            }
+          ]
+        },
+        {
+          "id": "ex-2-4-2",
+          "source": "Textbook pp.26–27 #5b, #6, #7",
+          "methodTag": { "en": "Quadratics & GCF", "ar": "التربيعي والعامل المشترك" },
+          "problem": "\\text{(a) } \\lim_{x \\to 4} \\frac{x^2 - 10x + 24}{x - 4}, \\quad \\text{(b) } \\lim_{x \\to -2} \\frac{x^2 - x - 6}{x + 2}, \\quad \\text{(c) } \\lim_{x \\to 4} \\frac{3x - 12}{x^2 - 4x}",
+          "steps": [
+            {
+              "math": "\\text{(a) } \\lim_{x \\to 4} \\frac{\\color{#e11d48}{(x - 4)}(x - 6)}{\\color{#e11d48}{(x - 4)}} = 4 - 6 = \\color{#059669}{-2}",
+              "note": { "en": "Factor quadratic", "ar": "تحليل ثلاثي الحدود" }
+            },
+            {
+              "math": "\\text{(b) } \\lim_{x \\to -2} \\frac{\\color{#e11d48}{(x + 2)}(x - 3)}{\\color{#e11d48}{(x + 2)}} = -2 - 3 = \\color{#059669}{-5}",
+              "note": { "en": "Cancel $(x + 2)$", "ar": "اختصار $(x + 2)$" }
+            },
+            {
+              "math": "\\text{(c) } \\lim_{x \\to 4} \\frac{3\\color{#e11d48}{(x - 4)}}{x\\color{#e11d48}{(x - 4)}} = \\frac{3}{4} = \\color{#059669}{\\frac{3}{4}}",
+              "note": { "en": "GCF 3 top, $x$ bottom", "ar": "عامل مشترك $3$ و $x$" }
+            }
+          ]
+        },
+        {
+          "id": "ex-2-4-3",
+          "source": "Textbook p.27 #8, #10",
+          "methodTag": { "en": "Diff & Sum of Cubes", "ar": "الفرق ومجموع مكعبين" },
+          "problem": "\\text{(a) } \\lim_{x \\to 3} \\frac{x^3 - 27}{x - 3}, \\qquad \\text{(b) } \\lim_{x \\to -4} \\frac{x^3 + 64}{x + 4}",
+          "steps": [
+            {
+              "math": "\\text{(a) } \\lim_{x \\to 3} \\frac{\\color{#e11d48}{(x - 3)}(x^2 + 3x + 9)}{\\color{#e11d48}{(x - 3)}} = 3^2 + 3(3) + 9 = \\color{#059669}{27}",
+              "note": { "en": "$a^3 - b^3$ with $b = 3$", "ar": "فرق بين مكعبين" }
+            },
+            {
+              "math": "\\text{(b) } \\lim_{x \\to -4} \\frac{\\color{#e11d48}{(x + 4)}(x^2 - 4x + 16)}{\\color{#e11d48}{(x + 4)}} = (\\color{#2563eb}{-4})^2 - 4(\\color{#2563eb}{-4}) + 16 = \\color{#059669}{48}",
+              "note": { "en": "Always wrap $(-4)^2 = 16$ in parens!", "ar": "ضع $(-4)^2 = 16$ بين أقواس دائماً!" }
+            }
+          ]
+        },
+        {
+          "id": "ex-2-4-4",
+          "source": "Textbook pp.28–29 #11, #12, Ex",
+          "methodTag": { "en": "Advanced & Nested Powers", "ar": "تحليل متقدم وقوى متداخلة" },
+          "problem": "\\text{(a) } \\lim_{x \\to 2} \\frac{(x+2)^2 - 16}{(x-1)^3 - 1}, \\quad \\text{(b) } \\lim_{x \\to 2} \\frac{x^4 - 16}{x^3 - x^2 - 2x}, \\quad \\text{(c) } \\lim_{x \\to 1} \\frac{(x^2 - 1)^{10}}{(x^2 - 2x + 1)^5}",
+          "steps": [
+            {
+              "math": "\\text{(a) } \\lim_{x \\to 2} \\frac{\\color{#e11d48}{(x - 2)}(x + 6)}{\\color{#e11d48}{(x - 2)}[(x-1)^2 + (x-1) + 1]} = \\frac{2 + 6}{1 + 1 + 1} = \\color{#059669}{\\frac{8}{3}}",
+              "note": { "en": "Diff of squares / cubes", "ar": "فرق مربعين / فرق مكعبين" }
+            },
+            {
+              "math": "\\text{(b) } \\lim_{x \\to 2} \\frac{\\color{#e11d48}{(x - 2)}(x + 2)(x^2 + 4)}{x\\color{#e11d48}{(x - 2)}(x + 1)} = \\frac{(4)(8)}{2(3)} = \\color{#059669}{\\frac{16}{3}}",
+              "note": { "en": "Factor $x^4-16$ twice", "ar": "تحليل $x^4-16$ مرتين" }
+            },
+            {
+              "math": "\\text{(c) } \\lim_{x \\to 1} \\frac{\\color{#e11d48}{(x - 1)^{10}}(x + 1)^{10}}{\\color{#e11d48}{[(x - 1)^2]^5}} = (1 + 1)^{10} = 2^{10} = \\color{#059669}{1024}",
+              "note": { "en": "$[(x-1)^2]^5 = (x-1)^{10}$ cancels!", "ar": "اختصار $(x-1)^{10}$ بالكامل" }
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-ch2-l4-1",
+          "source": "Ch.2 Ex Q(2) #1 (also #4) · p.40",
+          "difficulty": "easy",
+          "prompt": { "en": "Evaluate by factoring (note: #4 in textbook is an exact duplicate of #1):", "ar": "أوجد النهاية بالتحليل (ملاحظة: سؤال #4 في الكتاب مكرر من #1):" },
+          "math": "\\lim_{x \\to 3} \\frac{x^2 - 9x + 18}{x - 3}",
+          "hint": { "en": "Find two numbers that multiply to $+18$ and add to $-9$.", "ar": "عددان ضربهما $+18$ ومجموعهما $-9$." },
+          "steps": [
+            { "math": "\\frac{9 - 27 + 18}{3 - 3} = \\color{#e11d48}{\\frac{0}{0}}", "note": { "en": "Direct sub $\\to 0/0$", "ar": "التعويض المباشر $0/0$" } },
+            { "math": "\\lim_{x \\to 3} \\frac{\\color{#e11d48}{(x - 3)}(x - 6)}{\\color{#e11d48}{(x - 3)}} = \\lim_{x \\to 3} (x - 6) = 3 - 6 = \\color{#059669}{-3}", "note": { "en": "Cancel $(x-3)$ & plug in 3", "ar": "اختصار $(x-3)$ والتعويض" } }
+          ],
+          "answer": "-3"
+        },
+        {
+          "id": "q-ch2-l4-2",
+          "source": "Ch.2 Ex Q(2) #2 · p.40",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate by GCF and root factoring:", "ar": "أوجد النهاية بالعامل المشترك وتحليل الجذر:" },
+          "math": "\\lim_{x \\to 1} \\frac{x\\sqrt{x} - x}{x - 1}",
+          "hint": { "en": "Pull out GCF $x$ on top, and factor $x - 1 = (\\sqrt{x} - 1)(\\sqrt{x} + 1)$.", "ar": "أخرج $x$ عاملاً مشتركاً وحلّل $x - 1 = (\\sqrt{x}-1)(\\sqrt{x}+1)$." },
+          "steps": [
+            { "math": "\\lim_{x \\to 1} \\frac{x\\color{#e11d48}{(\\sqrt{x} - 1)}}{\\color{#e11d48}{(\\sqrt{x} - 1)}(\\sqrt{x} + 1)}", "note": { "en": "GCF $x$ & root split", "ar": "عامل مشترك وتحليل الجذر" } },
+            { "math": "= \\lim_{x \\to 1} \\frac{x}{\\sqrt{x} + 1} = \\frac{1}{\\sqrt{1} + 1} = \\color{#059669}{\\frac{1}{2}}", "note": { "en": "Plug $x = 1$", "ar": "التعويض بـ $x = 1$" } }
+          ],
+          "answer": "\\frac{1}{2}"
+        },
+        {
+          "id": "q-ch2-l4-3",
+          "source": "Ch.2 Ex Q(2) #3 · p.40",
+          "difficulty": "easy",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to \\sqrt{7}} \\frac{x^2 - 7}{x - \\sqrt{7}}",
+          "hint": { "en": "Write $7 = (\\sqrt{7})^2$ and apply difference of squares.", "ar": "اكتب $7 = (\\sqrt{7})^2$ وحلّل فرقاً بين مربعين." },
+          "steps": [
+            { "math": "\\lim_{x \\to \\sqrt{7}} \\frac{\\color{#e11d48}{(x - \\sqrt{7})}(x + \\sqrt{7})}{\\color{#e11d48}{(x - \\sqrt{7})}}", "note": { "en": "Difference of squares", "ar": "الفرق بين مربعين" } },
+            { "math": "= \\sqrt{7} + \\sqrt{7} = \\color{#059669}{2\\sqrt{7}}", "note": { "en": "Substitute $x = \\sqrt{7}$", "ar": "التعويض بـ $x = \\sqrt{7}$" } }
+          ],
+          "answer": "2\\sqrt{7}"
+        },
+        {
+          "id": "q-ch2-l4-4",
+          "source": "Ch.2 Ex Q(2) #4 Variant",
+          "difficulty": "easy",
+          "prompt": { "en": "Evaluate (extra factoring variant replacing duplicate #4):", "ar": "أوجد النهاية (تمرين إضافي بدل السؤال #4 المكرر):" },
+          "math": "\\lim_{x \\to -3} \\frac{x^2 + 5x + 6}{x + 3}",
+          "hint": { "en": "Factor $x^2 + 5x + 6 = (x + 3)(x + 2)$.", "ar": "حلّل $x^2 + 5x + 6 = (x+3)(x+2)$." },
+          "steps": [
+            { "math": "\\lim_{x \\to -3} \\frac{\\color{#e11d48}{(x + 3)}(x + 2)}{\\color{#e11d48}{(x + 3)}} = -3 + 2 = \\color{#059669}{-1}", "note": { "en": "Cancel $(x+3)$ & substitute", "ar": "اختصار $(x+3)$ والتعويض" } }
+          ],
+          "answer": "-1"
+        },
+        {
+          "id": "q-ch2-l4-5",
+          "source": "Ch.2 Ex Q(2) #5 · p.40",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} \\frac{2x^3 - 250}{x - 5}",
+          "hint": { "en": "Pull out GCF $2$ first to get $2(x^3 - 125)$, then use $a^3 - b^3$ with $b = 5$.", "ar": "أخرج $2$ عاملاً مشتركاً لتحصل على $2(x^3 - 125)$ ثم حلّل فرق مكعبين." },
+          "steps": [
+            { "math": "\\lim_{x \\to 5} \\frac{2(x^3 - 125)}{x - 5} = \\lim_{x \\to 5} \\frac{2\\color{#e11d48}{(x - 5)}(x^2 + 5x + 25)}{\\color{#e11d48}{(x - 5)}}", "note": { "en": "GCF 2 + diff of cubes", "ar": "عامل مشترك $2$ + فرق مكعبين" } },
+            { "math": "= 2(5^2 + 5(5) + 25) = 2(75) = \\color{#059669}{150}", "note": { "en": "Substitute $x = 5$", "ar": "التعويض بـ $x = 5$" } }
+          ],
+          "answer": "150"
+        },
+        {
+          "id": "q-ch2-l4-6",
+          "source": "Ch.2 Ex Q(2) #6 · p.40",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 2} \\frac{x^4 - 16}{x^2 - 2x}",
+          "hint": { "en": "Factor $x^4 - 16 = (x^2 - 4)(x^2 + 4) = (x - 2)(x + 2)(x^2 + 4)$ and factor $x$ from denominator.", "ar": "حلّل البسط مرتين وأخرج $x$ من المقام." },
+          "steps": [
+            { "math": "\\lim_{x \\to 2} \\frac{(x^2 - 4)(x^2 + 4)}{x(x - 2)} = \\lim_{x \\to 2} \\frac{\\color{#e11d48}{(x - 2)}(x + 2)(x^2 + 4)}{x\\color{#e11d48}{(x - 2)}}", "note": { "en": "Double diff of squares & GCF", "ar": "فرق مربعين مرتين وعامل مشترك" } },
+            { "math": "= \\frac{(2 + 2)(2^2 + 4)}{2} = \\frac{4 \\times 8}{2} = \\color{#059669}{16}", "note": { "en": "Substitute $x = 2$", "ar": "التعويض بـ $x = 2$" } }
+          ],
+          "answer": "16"
+        }
+      ]
+    },
+    {
+      "id": "ch2-l5",
+      "code": "2.5",
+      "title": { "en": "Method II: Conjugates (Single & Double)", "ar": "الطريقة الثانية: الضرب بالمرافق" },
+      "symbols": [
+        { "math": "\\color{#d97706}{\\sqrt{A} + \\sqrt{B}}", "en": "Conjugate of (sqrt A - sqrt B)", "ar": "مرافق $(\\sqrt{A} - \\sqrt{B})$" },
+        { "math": "\\frac{a - x}{x - a} = -1", "en": "Opposite sign cancellation", "ar": "اختصار معكوس الإشارة يساوي $-1$" }
+      ],
+      "rules": [
+        {
+          "id": "rule-conjugate-single",
+          "label": { "en": "Single Conjugate Identity", "ar": "قاعدة الضرب بالمرافق" },
+          "formula": "(\\sqrt{A} - \\sqrt{B})\\color{#d97706}{(\\sqrt{A} + \\sqrt{B})} = A - B",
+          "condition": { "en": "Multiply BOTH numerator and denominator by the conjugate; leave the non-conjugate side factored!", "ar": "اضرب البسط والمقام بالمرافق؛ ولا تفك الطرف الآخر حتى تختصر $(x-a)$!" }
+        },
+        {
+          "id": "rule-conjugate-double",
+          "label": { "en": "Double Conjugate (Roots in Both Top & Bottom)", "ar": "المرافق المزدوج (جذور في البسط والمقام)" },
+          "formula": "\\frac{\\sqrt{A}-c}{d-\\sqrt{B}} \\cdot \\color{#d97706}{\\frac{\\sqrt{A}+c}{\\sqrt{A}+c}} \\cdot \\color{#2563eb}{\\frac{d+\\sqrt{B}}{d+\\sqrt{B}}} = \\frac{(A - c^2)(d + \\sqrt{B})}{(d^2 - B)(\\sqrt{A} + c)}",
+          "condition": { "en": "Plug $x = a$ into the non-zero conjugate sums right away (e.g. $c+c=2c$) to keep algebra clean!", "ar": "عوّض مباشرة في المرافقات غير الصفرية لتبسيط الحساب!" },
+          "variant": "success"
+        }
+      ],
+      "examples": [
+        {
+          "id": "ex-2-5-1",
+          "source": "Textbook p.29 #1",
+          "methodTag": { "en": "Single Conjugate", "ar": "مرافق واحد" },
+          "problem": "\\lim_{x \\to -3} \\frac{\\sqrt{6 - x} - 3}{x + 3}",
+          "steps": [
+            {
+              "math": "\\lim_{x \\to -3} \\frac{\\sqrt{6 - x} - 3}{x + 3} \\cdot \\color{#d97706}{\\frac{\\sqrt{6 - x} + 3}{\\sqrt{6 - x} + 3}}",
+              "note": { "en": "Multiply by conjugate", "ar": "الضرب بمرافق البسط" }
+            },
+            {
+              "math": "= \\lim_{x \\to -3} \\frac{(6 - x) - 9}{(x + 3)(\\sqrt{6 - x} + 3)} = \\lim_{x \\to -3} \\frac{-\\color{#e11d48}{(x + 3)}}{\\color{#e11d48}{(x + 3)}(\\sqrt{6 - x} + 3)}",
+              "note": { "en": "Factor $-1$ from $-x-3$", "ar": "إخراج $-1$ لاختصار $(x+3)$" }
+            },
+            {
+              "math": "= \\frac{-1}{\\sqrt{6 - (-3)} + 3} = \\frac{-1}{3 + 3} = \\color{#059669}{-\\frac{1}{6}}",
+              "note": { "en": "Substitute $x = -3$", "ar": "التعويض بـ $x = -3$" }
+            }
+          ]
+        },
+        {
+          "id": "ex-2-5-2",
+          "source": "Textbook pp.29–30 #2",
+          "methodTag": { "en": "Denominator Conjugate + Cubes", "ar": "مرافق المقام + مكعبين" },
+          "problem": "\\lim_{x \\to 4} \\frac{4 - x}{x^2 - 8\\sqrt{x}}",
+          "steps": [
+            {
+              "math": "\\lim_{x \\to 4} \\frac{4 - x}{x^2 - 8\\sqrt{x}} \\cdot \\color{#d97706}{\\frac{x^2 + 8\\sqrt{x}}{x^2 + 8\\sqrt{x}}} = \\lim_{x \\to 4} \\frac{(4 - x)(16 + 16)}{x^4 - 64x}",
+              "note": { "en": "Conjugate of denominator", "ar": "الضرب بمرافق المقام" }
+            },
+            {
+              "math": "= \\lim_{x \\to 4} \\frac{32\\color{#e11d48}{(4 - x)}}{x\\color{#e11d48}{(x - 4)}(x^2 + 4x + 16)} = \\frac{-32}{4(16 + 16 + 16)} = \\color{#059669}{-\\frac{1}{6}}",
+              "note": { "en": "$\\frac{4-x}{x-4} = -1$", "ar": "اختصار مع عكس الإشارة" }
+            }
+          ]
+        },
+        {
+          "id": "ex-2-5-3",
+          "source": "Textbook p.30 #3",
+          "methodTag": { "en": "Two Square Roots in Top", "ar": "جذران في البسط" },
+          "problem": "\\lim_{x \\to 2} \\frac{\\sqrt{4 - x} - \\sqrt{x}}{2 - x}",
+          "steps": [
+            {
+              "math": "\\lim_{x \\to 2} \\frac{(4 - x) - x}{(2 - x)\\color{#d97706}{(\\sqrt{4 - x} + \\sqrt{x})}} = \\lim_{x \\to 2} \\frac{2\\color{#e11d48}{(2 - x)}}{\\color{#e11d48}{(2 - x)}(\\sqrt{2} + \\sqrt{2})}",
+              "note": { "en": "Factor $4 - 2x = 2(2 - x)$", "ar": "أخرج $2$ ثم اختصر $(2-x)$" }
+            },
+            {
+              "math": "= \\frac{2}{2\\sqrt{2}} = \\color{#059669}{\\frac{1}{\\sqrt{2}}}",
+              "note": { "en": "Cancel $2$", "ar": "اختصار العدد $2$" }
+            }
+          ]
+        },
+        {
+          "id": "ex-2-5-4",
+          "source": "Textbook p.30 #4",
+          "methodTag": { "en": "Double Conjugate", "ar": "المرافق المزدوج" },
+          "problem": "\\lim_{x \\to 3} \\frac{\\sqrt{x^2 + 7} - 4}{2 - \\sqrt{x + 1}}",
+          "steps": [
+            {
+              "math": "\\lim_{x \\to 3} \\frac{((x^2 + 7) - 16) \\cdot \\color{#2563eb}{(2 + \\sqrt{x + 1})}}{(4 - (x + 1)) \\cdot \\color{#d97706}{(\\sqrt{x^2 + 7} + 4)}} = \\lim_{x \\to 3} \\frac{(x^2 - 9) \\cdot 4}{(3 - x) \\cdot 8}",
+              "note": { "en": "Multiply by BOTH conjugates", "ar": "الضرب بالمرافقين معاً" }
+            },
+            {
+              "math": "= \\lim_{x \\to 3} \\frac{\\color{#e11d48}{(x - 3)}(x + 3)}{2\\color{#e11d48}{(3 - x)}} = \\frac{-(3 + 3)}{2} = \\color{#059669}{-3}",
+              "note": { "en": "$\\frac{x-3}{3-x} = -1$", "ar": "اختصار مع سالب" }
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-ch2-l5-1",
+          "source": "Ch.2 Ex Q(2) #7 · p.40",
+          "difficulty": "easy",
+          "prompt": { "en": "Evaluate using conjugates:", "ar": "أوجد النهاية بالضرب بالمرافق:" },
+          "math": "\\lim_{x \\to 6} \\frac{\\sqrt{x + 3} - 3}{x - 6}",
+          "hint": { "en": "Multiply top and bottom by $\\sqrt{x + 3} + 3$.", "ar": "اضرب البسط والمقام في $\\sqrt{x+3} + 3$." },
+          "steps": [
+            { "math": "\\lim_{x \\to 6} \\frac{(x + 3) - 9}{(x - 6)(\\sqrt{x + 3} + 3)} = \\lim_{x \\to 6} \\frac{\\color{#e11d48}{(x - 6)}}{\\color{#e11d48}{(x - 6)}(\\sqrt{x + 3} + 3)}", "note": { "en": "Apply conjugate & simplify top", "ar": "الضرب بالمرافق وتبسيط البسط" } },
+            { "math": "= \\frac{1}{\\sqrt{9} + 3} = \\color{#059669}{\\frac{1}{6}}", "note": { "en": "Substitute $x = 6$", "ar": "التعويض بـ $x = 6$" } }
+          ],
+          "answer": "\\frac{1}{6}"
+        },
+        {
+          "id": "q-ch2-l5-2",
+          "source": "Ch.2 Ex Q(2) #8 · p.40",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate using conjugates:", "ar": "أوجد النهاية بالضرب بالمرافق:" },
+          "math": "\\lim_{x \\to 4} \\frac{\\sqrt{9 - x} - \\sqrt{5}}{4 - x}",
+          "hint": { "en": "Multiply by $\\frac{\\sqrt{9 - x} + \\sqrt{5}}{\\sqrt{9 - x} + \\sqrt{5}}$; numerator becomes $(9 - x) - 5 = 4 - x$.", "ar": "اضرب بالمرافق؛ البسط يصبح $(9 - x) - 5 = 4 - x$." },
+          "steps": [
+            { "math": "\\lim_{x \\to 4} \\frac{(9 - x) - 5}{(4 - x)(\\sqrt{9 - x} + \\sqrt{5})} = \\lim_{x \\to 4} \\frac{\\color{#e11d48}{(4 - x)}}{\\color{#e11d48}{(4 - x)}(\\sqrt{9 - x} + \\sqrt{5})}", "note": { "en": "Cancel $(4 - x)$ directly", "ar": "اختصار $(4 - x)$ مباشرة" } },
+            { "math": "= \\frac{1}{\\sqrt{5} + \\sqrt{5}} = \\color{#059669}{\\frac{1}{2\\sqrt{5}}}", "note": { "en": "Substitute $x = 4$", "ar": "التعويض بـ $x = 4$" } }
+          ],
+          "answer": "\\frac{1}{2\\sqrt{5}}"
+        },
+        {
+          "id": "q-ch2-l5-3",
+          "source": "Ch.2 Ex Q(2) #9 · p.40",
+          "difficulty": "hard",
+          "prompt": { "en": "Evaluate using DOUBLE conjugates:", "ar": "أوجد النهاية باستخدام المرافق المزدوج:" },
+          "math": "\\lim_{x \\to 4} \\frac{\\sqrt{x^2 + 9} - 5}{\\sqrt{3} - \\sqrt{x - 1}}",
+          "hint": { "en": "Multiply by BOTH $(\\sqrt{x^2+9}+5)$ and $(\\sqrt{3}+\\sqrt{x-1})$; watch the sign flip $(x-4)/(4-x) = -1$.", "ar": "اضرب بكلا المرافقين وانتبه لقلب الإشارة $(x-4)/(4-x) = -1$." },
+          "steps": [
+            { "math": "\\lim_{x \\to 4} \\frac{(x^2 + 9 - 25)\\color{#2563eb}{(\\sqrt{3} + \\sqrt{x - 1})}}{(3 - (x - 1))\\color{#d97706}{(\\sqrt{x^2 + 9} + 5)}} = \\lim_{x \\to 4} \\frac{(x^2 - 16)(\\sqrt{3} + \\sqrt{x - 1})}{(4 - x)(\\sqrt{x^2 + 9} + 5)}", "note": { "en": "Apply both conjugates", "ar": "تطبيق المرافق المزدوج" } },
+            { "math": "= \\lim_{x \\to 4} \\frac{\\color{#e11d48}{(x - 4)}(x + 4)(\\sqrt{3} + \\sqrt{x - 1})}{-\\color{#e11d48}{(x - 4)}(\\sqrt{x^2 + 9} + 5)}", "note": { "en": "Factor $x^2-16$ & pull $-1$ from $4-x$", "ar": "تحليل $x^2-16$ وعكس إشارة $4-x$" } },
+            { "math": "= \\frac{-(4 + 4)(2\\sqrt{3})}{5 + 5} = \\frac{-16\\sqrt{3}}{10} = \\color{#059669}{-\\frac{8\\sqrt{3}}{5}}", "note": { "en": "Substitute $x = 4$ & reduce", "ar": "التعويض والتبسيط" } }
+          ],
+          "answer": "-\\frac{8\\sqrt{3}}{5}"
+        }
+      ]
+    },
+    {
+      "id": "ch2-l6",
+      "code": "2.6",
+      "title": { "en": "Method III: Numerator Segmentation", "ar": "الطريقة الثالثة: تجزئة البسط" },
+      "symbols": [
+        { "math": "\\frac{A + B}{C} = \\frac{A}{C} + \\frac{B}{C}", "en": "Split numerator over shared denom", "ar": "تجزئة البسط على المقام نفسه" }
+      ],
+      "rules": [
+        {
+          "id": "rule-segmentation",
+          "label": { "en": "Numerator Segmentation Strategy", "ar": "خطوات تجزئة البسط" },
+          "formula": "\\lim_{x \\to a} \\frac{x^3 - a x^2 + k x - k a}{(x - a)(x - r)} = \\lim_{x \\to a} \\left(\\frac{x^2\\color{#e11d48}{(x - a)}}{\\color{#e11d48}{(x - a)}(x - r)} + \\frac{k\\color{#e11d48}{(x - a)}}{\\color{#e11d48}{(x - a)}(x - r)}\\right)",
+          "condition": { "en": "Best for 4-term cubics: group pairs that each expose $(x - a)$, split, cancel, then substitute.", "ar": "مثالية لكثير الحدود من 4 حدود: قسّم البسط لمجموعتين تحملان $(x-a)$ ثم اختصر وعوّض." },
+          "fullWidth": true
+        }
+      ],
+      "examples": [
+        {
+          "id": "ex-2-6-1",
+          "source": "Textbook pp.30–31 Ex 1",
+          "methodTag": { "en": "Numerator Segmentation", "ar": "تجزئة البسط" },
+          "problem": "\\lim_{x \\to 3} \\frac{x^3 - 3x^2 + x - 3}{x^2 - 7x + 12}",
+          "steps": [
+            {
+              "math": "\\lim_{x \\to 3} \\left(\\frac{x^3 - 3x^2}{(x - 3)(x - 4)} + \\frac{x - 3}{(x - 3)(x - 4)}\\right)",
+              "note": { "en": "Factor denom & split top", "ar": "تحليل المقام وتجزئة البسط" }
+            },
+            {
+              "math": "= \\lim_{x \\to 3} \\left(\\frac{x^2\\color{#e11d48}{(x - 3)}}{\\color{#e11d48}{(x - 3)}(x - 4)} + \\frac{\\color{#e11d48}{(x - 3)}}{\\color{#e11d48}{(x - 3)}(x - 4)}\\right) = \\lim_{x \\to 3} \\left(\\frac{x^2}{x - 4} + \\frac{1}{x - 4}\\right)",
+              "note": { "en": "Cancel $(x - 3)$ in both", "ar": "اختصار $(x - 3)$ من الحدين" }
+            },
+            {
+              "math": "= \\frac{3^2}{3 - 4} + \\frac{1}{3 - 4} = -9 + (-1) = \\color{#059669}{-10}",
+              "note": { "en": "Substitute $x = 3$", "ar": "التعويض بـ $x = 3$" }
+            }
+          ]
+        },
+        {
+          "id": "ex-2-6-2",
+          "source": "Textbook p.31 Ex 2 (typo fixed: x→4)",
+          "methodTag": { "en": "Numerator Segmentation", "ar": "تجزئة البسط" },
+          "problem": "\\lim_{x \\to 4} \\frac{x^3 - 4x^2 + x - 4}{x^2 + x - 20}",
+          "steps": [
+            {
+              "math": "\\lim_{x \\to 4} \\left(\\frac{x^2\\color{#e11d48}{(x - 4)}}{\\color{#e11d48}{(x - 4)}(x + 5)} + \\frac{\\color{#e11d48}{(x - 4)}}{\\color{#e11d48}{(x - 4)}(x + 5)}\\right)",
+              "note": { "en": "Keep $x \\to 4$ (fixes book typo)", "ar": "الحد هو $x \\to 4$ (تصحيح للكتاب)" }
+            },
+            {
+              "math": "= \\frac{4^2}{4 + 5} + \\frac{1}{4 + 5} = \\frac{16}{9} + \\frac{1}{9} = \\color{#059669}{\\frac{17}{9}}",
+              "note": { "en": "Add both fractions", "ar": "جمع الكسرين" }
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-ch2-l6-1",
+          "source": "Ch.2 Ex Q(2) #12 · p.40",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate using numerator segmentation:", "ar": "أوجد النهاية بتجزئة البسط:" },
+          "math": "\\lim_{x \\to 5} \\frac{x^3 - 5x^2 + x - 5}{x^2 - 2x - 15}",
+          "hint": { "en": "Split numerator into $(x^3 - 5x^2) + (x - 5)$ and factor denominator as $(x - 5)(x + 3)$.", "ar": "جزّئ البسط إلى $(x^3-5x^2)+(x-5)$ وحلّل المقام إلى $(x-5)(x+3)$." },
+          "steps": [
+            { "math": "\\lim_{x \\to 5} \\left(\\frac{x^2\\color{#e11d48}{(x - 5)}}{\\color{#e11d48}{(x - 5)}(x + 3)} + \\frac{\\color{#e11d48}{(x - 5)}}{\\color{#e11d48}{(x - 5)}(x + 3)}\\right)", "note": { "en": "Split & cancel $(x-5)$", "ar": "التجزئة والاختصار" } },
+            { "math": "= \\frac{5^2}{5 + 3} + \\frac{1}{5 + 3} = \\frac{25 + 1}{8} = \\frac{26}{8} = \\color{#059669}{\\frac{13}{4}}", "note": { "en": "Substitute & reduce", "ar": "التعويض والتبسيط" } }
+          ],
+          "answer": "\\frac{13}{4}"
+        },
+        {
+          "id": "q-ch2-l6-2",
+          "source": "Extra Exam Practice",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate using numerator segmentation:", "ar": "أوجد النهاية بتجزئة البسط:" },
+          "math": "\\lim_{x \\to 2} \\frac{x^3 - 2x^2 + x - 2}{x^2 - 5x + 6}",
+          "hint": { "en": "Denominator factors to $(x - 2)(x - 3)$.", "ar": "المقام يتحلل إلى $(x-2)(x-3)$." },
+          "steps": [
+            { "math": "\\lim_{x \\to 2} \\left(\\frac{x^2\\color{#e11d48}{(x - 2)}}{\\color{#e11d48}{(x - 2)}(x - 3)} + \\frac{\\color{#e11d48}{(x - 2)}}{\\color{#e11d48}{(x - 2)}(x - 3)}\\right)", "note": { "en": "Split & cancel $(x - 2)$", "ar": "تجزئة واختصار $(x-2)$" } },
+            { "math": "= \\frac{2^2}{2 - 3} + \\frac{1}{2 - 3} = -4 - 1 = \\color{#059669}{-5}", "note": { "en": "Substitute $x = 2$", "ar": "التعويض بـ $x = 2$" } }
+          ],
+          "answer": "-5"
+        },
+        {
+          "id": "q-ch2-l6-3",
+          "source": "Extra Exam Practice",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate using numerator segmentation:", "ar": "أوجد النهاية بتجزئة البسط:" },
+          "math": "\\lim_{x \\to 1} \\frac{x^3 - x^2 + 2x - 2}{x^2 - 3x + 2}",
+          "hint": { "en": "Group $(x^3 - x^2) + 2(x - 1)$ over $(x - 1)(x - 2)$.", "ar": "قسّم البسط إلى $x^2(x-1) + 2(x-1)$." },
+          "steps": [
+            { "math": "\\lim_{x \\to 1} \\left(\\frac{x^2\\color{#e11d48}{(x - 1)}}{\\color{#e11d48}{(x - 1)}(x - 2)} + \\frac{2\\color{#e11d48}{(x - 1)}}{\\color{#e11d48}{(x - 1)}(x - 2)}\\right)", "note": { "en": "Cancel $(x - 1)$ in both", "ar": "اختصار $(x-1)$" } },
+            { "math": "= \\frac{1^2}{1 - 2} + \\frac{2}{1 - 2} = -1 - 2 = \\color{#059669}{-3}", "note": { "en": "Substitute $x = 1$", "ar": "التعويض بـ $x = 1$" } }
+          ],
+          "answer": "-3"
+        }
+      ]
+    },
+    {
+      "id": "ch2-l7",
+      "code": "2.7",
+      "title": { "en": "Method IV: Replacement Method (Cube Roots)", "ar": "الطريقة الرابعة: طريقة الاستبدال للجذر التكعيبي" },
+      "symbols": [
+        { "math": "y = \\sqrt[3]{x + k}", "en": "Substitute new variable y", "ar": "فرض المتغير الجديد $y$" },
+        { "math": "x = y^3 - k", "en": "Solve for x in terms of y", "ar": "إيجاد $x$ بدلالة $y$" },
+        { "math": "x \\to a \\implies y \\to b", "en": "Update the limit target!", "ar": "تغيير حد النهاية من $x$ إلى $y$" }
+      ],
+      "rules": [
+        {
+          "id": "rule-replacement-4step",
+          "label": { "en": "4-Step Cube Root Replacement Pattern", "ar": "الخطوات الـ 4 للاستبدال مع الجذر التكعيبي" },
+          "formula": "\\text{(1) } y = \\sqrt[3]{x + k} \\;\\to\\; \\text{(2) } x = y^3 - k \\;\\to\\; \\text{(3) } x \\to a \\implies y \\to b \\;\\to\\; \\text{(4) } \\frac{\\color{#e11d48}{(y - b)}}{\\color{#e11d48}{(y - b)}(y^2 + by + b^2)} = \\color{#059669}{\\frac{1}{3b^2}}",
+          "condition": { "en": "Notice the shortcut check: $\\lim_{x\\to a} \\frac{\\sqrt[3]{x+k}-b}{x-a} = \\frac{1}{3b^2}$ when $a + k = b^3$!", "ar": "اختصار للتحقق من الحل: الناتج دائماً يساوي $\\frac{1}{3b^2}$!" },
+          "tip": { "en": "Never forget Step 3: update $x \\to a$ to $y \\to b$!", "ar": "لا تنسَ الخطوة 3: غيّر اتجاه النهاية إلى $y \\to b$!" },
+          "fullWidth": true
+        }
+      ],
+      "examples": [
+        {
+          "id": "ex-2-7-1",
+          "source": "Textbook p.32 Ex 1",
+          "methodTag": { "en": "Replacement Method", "ar": "الاستبدال" },
+          "problem": "\\lim_{x \\to 2} \\frac{\\sqrt[3]{x + 25} - 3}{x - 2}",
+          "steps": [
+            {
+              "math": "\\text{Let } \\color{#2563eb}{y = \\sqrt[3]{x + 25}} \\implies y^3 = x + 25 \\implies x = y^3 - 25",
+              "note": { "en": "Steps 1 & 2: define $y$, solve $x$", "ar": "الخطوتان 1 و 2" }
+            },
+            {
+              "math": "x \\to 2 \\implies y \\to \\sqrt[3]{2 + 25} = \\color{#2563eb}{3}",
+              "note": { "en": "Step 3: update limit to $y \\to 3$", "ar": "الخطوة 3: تحديث النهاية" }
+            },
+            {
+              "math": "\\lim_{y \\to 3} \\frac{y - 3}{(y^3 - 25) - 2} = \\lim_{y \\to 3} \\frac{\\color{#e11d48}{(y - 3)}}{\\color{#e11d48}{(y - 3)}(y^2 + 3y + 9)} = \\frac{1}{9 + 9 + 9} = \\color{#059669}{\\frac{1}{27}}",
+              "note": { "en": "Step 4: factor $y^3 - 27$ & cancel", "ar": "الخطوة 4: تحليل $y^3-27$ والاختصار" }
+            }
+          ]
+        },
+        {
+          "id": "ex-2-7-2",
+          "source": "Textbook pp.32–34 Ex 2, 3, 4",
+          "methodTag": { "en": "3 More Textbook Examples", "ar": "3 أمثلة إضافية من الكتاب" },
+          "problem": "\\text{(a) } \\lim_{x \\to 7} \\frac{\\sqrt[3]{x + 1} - 2}{x - 7}, \\quad \\text{(b) } \\lim_{x \\to 1} \\frac{\\sqrt[3]{x} - 1}{x - 1}, \\quad \\text{(c) } \\lim_{x \\to 4} \\frac{\\sqrt[3]{x + 60} - 4}{x - 4}",
+          "steps": [
+            {
+              "math": "\\text{(a) } y = \\sqrt[3]{x+1} \\to 2:\\; \\lim_{y \\to 2} \\frac{y - 2}{y^3 - 8} = \\frac{1}{2^2 + 2(2) + 4} = \\color{#059669}{\\frac{1}{12}}",
+              "note": { "en": "$x = y^3 - 1 \\implies x - 7 = y^3 - 8$", "ar": "استبدال وتحليل $y^3-8$" }
+            },
+            {
+              "math": "\\text{(b) } y = \\sqrt[3]{x} \\to 1:\\; \\lim_{y \\to 1} \\frac{y - 1}{y^3 - 1} = \\frac{1}{1^2 + 1 + 1} = \\color{#059669}{\\frac{1}{3}}",
+              "note": { "en": "$x = y^3$", "ar": "تعويض $x = y^3$" }
+            },
+            {
+              "math": "\\text{(c) } y = \\sqrt[3]{x+60} \\to 4:\\; \\lim_{y \\to 4} \\frac{y - 4}{y^3 - 64} = \\frac{1}{4^2 + 4(4) + 16} = \\color{#059669}{\\frac{1}{48}}",
+              "note": { "en": "$x = y^3 - 60 \\implies x - 4 = y^3 - 64$", "ar": "تحليل $y^3-64$" }
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-ch2-l7-1",
+          "source": "Ch.2 Ex Q(2) #10 · p.40",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate using the replacement method:", "ar": "أوجد النهاية بطريقة الاستبدال:" },
+          "math": "\\lim_{x \\to 5} \\frac{\\sqrt[3]{x + 120} - 5}{x - 5}",
+          "hint": { "en": "Let $y = \\sqrt[3]{x + 120} \\implies x = y^3 - 120$ and as $x \\to 5,\\; y \\to 5$.", "ar": "افرض $y = \\sqrt[3]{x+120}$ فيكون $x = y^3-120$ و $y \\to 5$." },
+          "steps": [
+            { "math": "y = \\sqrt[3]{x + 120} \\implies x = y^3 - 120, \\quad x \\to 5 \\implies y \\to 5", "note": { "en": "Set up substitution", "ar": "تجهيز الاستبدال" } },
+            { "math": "\\lim_{y \\to 5} \\frac{y - 5}{y^3 - 125} = \\lim_{y \\to 5} \\frac{\\color{#e11d48}{(y - 5)}}{\\color{#e11d48}{(y - 5)}(y^2 + 5y + 25)}", "note": { "en": "Factor $y^3 - 125$", "ar": "تحليل فرق مكعبين" } },
+            { "math": "= \\frac{1}{25 + 25 + 25} = \\color{#059669}{\\frac{1}{75}}", "note": { "en": "Substitute $y = 5$", "ar": "التعويض بـ $y = 5$" } }
+          ],
+          "answer": "\\frac{1}{75}"
+        },
+        {
+          "id": "q-ch2-l7-2",
+          "source": "Extra Exam Practice",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate using the replacement method:", "ar": "أوجد النهاية بطريقة الاستبدال:" },
+          "math": "\\lim_{x \\to 0} \\frac{\\sqrt[3]{x + 8} - 2}{x}",
+          "hint": { "en": "Let $y = \\sqrt[3]{x + 8} \\implies x = y^3 - 8$ and $y \\to 2$.", "ar": "افرض $y = \\sqrt[3]{x+8}$ فيكون $x = y^3 - 8$ و $y \\to 2$." },
+          "steps": [
+            { "math": "\\lim_{y \\to 2} \\frac{y - 2}{y^3 - 8} = \\lim_{y \\to 2} \\frac{\\color{#e11d48}{(y - 2)}}{\\color{#e11d48}{(y - 2)}(y^2 + 2y + 4)}", "note": { "en": "Factor $y^3 - 8$ & cancel", "ar": "تحليل $y^3-8$ والاختصار" } },
+            { "math": "= \\frac{1}{4 + 4 + 4} = \\color{#059669}{\\frac{1}{12}}", "note": { "en": "Substitute $y = 2$", "ar": "التعويض بـ $y = 2$" } }
+          ],
+          "answer": "\\frac{1}{12}"
+        },
+        {
+          "id": "q-ch2-l7-3",
+          "source": "Extra Exam Practice",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate using the replacement method:", "ar": "أوجد النهاية بطريقة الاستبدال:" },
+          "math": "\\lim_{x \\to 3} \\frac{\\sqrt[3]{x + 24} - 3}{x - 3}",
+          "hint": { "en": "Let $y = \\sqrt[3]{x + 24} \\implies x - 3 = y^3 - 27$ with $y \\to 3$.", "ar": "افرض $y = \\sqrt[3]{x+24}$ فيكون $x - 3 = y^3 - 27$ و $y \\to 3$." },
+          "steps": [
+            { "math": "\\lim_{y \\to 3} \\frac{y - 3}{y^3 - 27} = \\lim_{y \\to 3} \\frac{\\color{#e11d48}{(y - 3)}}{\\color{#e11d48}{(y - 3)}(y^2 + 3y + 9)}", "note": { "en": "Factor $y^3 - 27$", "ar": "تحليل $y^3-27$" } },
+            { "math": "= \\frac{1}{9 + 9 + 9} = \\color{#059669}{\\frac{1}{27}}", "note": { "en": "Substitute $y = 3$", "ar": "التعويض بـ $y = 3$" } }
+          ],
+          "answer": "\\frac{1}{27}"
+        }
+      ]
+    },
+    {
+      "id": "ch2-l8",
+      "code": "2.8",
+      "title": { "en": "Method V: Common Denominators", "ar": "الطريقة الخامسة: توحيد المقامات" },
+      "symbols": [
+        { "math": "\\frac{a - x}{x - a} = -1", "en": "Reversed subtraction = -1", "ar": "اختصار معكوس الطرح $= -1$" }
+      ],
+      "rules": [
+        {
+          "id": "rule-fraction-algebra",
+          "label": { "en": "Fraction Algebra Box (Textbook pp. 34–35)", "ar": "صندوق قواعد الكسور" },
+          "formula": "\\frac{A}{B} - \\frac{C}{D} = \\frac{AD - BC}{BD}, \\qquad \\frac{A / B}{C / D} = \\frac{AD}{BC}, \\qquad \\frac{A / B}{C} = \\frac{A}{B \\cdot C}, \\qquad \\frac{a - x}{x - a} = \\color{#e11d48}{-1}",
+          "condition": { "en": "Combine fractions first, convert division to multiplication by reciprocal, cancel $(x - a)$, then substitute.", "ar": "وحّد المقامات أولاً، حوّل القسمة لضرب بالمقلوب، اختصر $(x-a)$ ثم عوّض." },
+          "fullWidth": true
+        }
+      ],
+      "examples": [
+        {
+          "id": "ex-2-8-1",
+          "source": "Textbook pp.34–35 #2, #3",
+          "methodTag": { "en": "Nested Fractions", "ar": "كسور مركبة" },
+          "problem": "\\text{(a) } \\lim_{x \\to 4} \\frac{\\frac{1}{x} - \\frac{1}{4}}{x - 4}, \\qquad \\text{(b) } \\lim_{x \\to 7} \\left(\\frac{1}{x} - \\frac{1}{7}\\right)\\left(\\frac{1}{x - 7}\\right)",
+          "steps": [
+            {
+              "math": "\\text{(a) } \\lim_{x \\to 4} \\frac{4 - x}{4x} \\cdot \\frac{1}{x - 4} = \\lim_{x \\to 4} \\frac{\\color{#e11d48}{-1}}{4x} = \\frac{-1}{4(4)} = \\color{#059669}{-\\frac{1}{16}}",
+              "note": { "en": "$\\frac{4-x}{x-4} = -1$", "ar": "توحيد المقام واختصار $-1$" }
+            },
+            {
+              "math": "\\text{(b) } \\lim_{x \\to 7} \\left(\\frac{7 - x}{7x}\\right)\\left(\\frac{1}{x - 7}\\right) = \\lim_{x \\to 7} \\frac{-1}{7x} = \\color{#059669}{-\\frac{1}{49}}",
+              "note": { "en": "Exact same pattern!", "ar": "نفس النمط بالضبط!" }
+            }
+          ]
+        },
+        {
+          "id": "ex-2-8-2",
+          "source": "Textbook pp.35–36 #4, #5",
+          "methodTag": { "en": "Shifted & Quadratic Denoms", "ar": "توحيد مقامات مع أقواس وتحليل" },
+          "problem": "\\text{(a) } \\lim_{x \\to 0} \\frac{\\frac{1}{x + 3} - \\frac{1}{3}}{x}, \\qquad \\text{(b) } \\lim_{x \\to 2} \\left(\\frac{1}{x - 2} - \\frac{4}{x^2 - 4}\\right)",
+          "steps": [
+            {
+              "math": "\\text{(a) } \\lim_{x \\to 0} \\frac{3 - (x + 3)}{3(x + 3)} \\cdot \\frac{1}{x} = \\lim_{x \\to 0} \\frac{-\\color{#e11d48}{x}}{3(x + 3)\\color{#e11d48}{x}} = \\frac{-1}{3(0 + 3)} = \\color{#059669}{-\\frac{1}{9}}",
+              "note": { "en": "Distribute minus sign carefully!", "ar": "وزّع الإشارة السالبة على $(x+3)$!" }
+            },
+            {
+              "math": "\\text{(b) } \\lim_{x \\to 2} \\frac{(x + 2) - 4}{(x - 2)(x + 2)} = \\lim_{x \\to 2} \\frac{\\color{#e11d48}{(x - 2)}}{\\color{#e11d48}{(x - 2)}(x + 2)} = \\frac{1}{2 + 2} = \\color{#059669}{\\frac{1}{4}}",
+              "note": { "en": "LCD is $(x-2)(x+2)$", "ar": "المقام المشترك $(x-2)(x+2)$" }
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-ch2-l8-1",
+          "source": "Ch.2 Ex Q(2) #11 · p.40",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate using a common denominator:", "ar": "أوجد النهاية بتوحيد المقامات:" },
+          "math": "\\lim_{x \\to 3} \\left(\\frac{1}{x - 3} - \\frac{6}{x^2 - 9}\\right)",
+          "hint": { "en": "Factor $x^2 - 9 = (x - 3)(x + 3)$, so the LCD is $(x - 3)(x + 3)$.", "ar": "حلّل $x^2 - 9 = (x-3)(x+3)$ فيكون المقام المشترك $(x-3)(x+3)$." },
+          "steps": [
+            { "math": "\\lim_{x \\to 3} \\frac{(x + 3) - 6}{(x - 3)(x + 3)} = \\lim_{x \\to 3} \\frac{\\color{#e11d48}{(x - 3)}}{\\color{#e11d48}{(x - 3)}(x + 3)}", "note": { "en": "Combine over LCD & cancel", "ar": "توحيد المقام والاختصار" } },
+            { "math": "= \\frac{1}{3 + 3} = \\color{#059669}{\\frac{1}{6}}", "note": { "en": "Substitute $x = 3$", "ar": "التعويض بـ $x = 3$" } }
+          ],
+          "answer": "\\frac{1}{6}"
+        },
+        {
+          "id": "q-ch2-l8-2",
+          "source": "Extra Exam Practice",
+          "difficulty": "easy",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 5} \\frac{\\frac{1}{x} - \\frac{1}{5}}{x - 5}",
+          "hint": { "en": "Combine $\\frac{1}{x} - \\frac{1}{5} = \\frac{5 - x}{5x}$, then cancel $\\frac{5 - x}{x - 5} = -1$.", "ar": "وحّد الكسر في البسط إلى $\\frac{5-x}{5x}$ ثم اختصر." },
+          "steps": [
+            { "math": "\\lim_{x \\to 5} \\frac{5 - x}{5x(x - 5)} = \\lim_{x \\to 5} \\frac{\\color{#e11d48}{-1}}{5x} = \\color{#059669}{-\\frac{1}{25}}", "note": { "en": "Cancel $-1$ & plug $x = 5$", "ar": "اختصار سالب والتعويض" } }
+          ],
+          "answer": "-\\frac{1}{25}"
+        },
+        {
+          "id": "q-ch2-l8-3",
+          "source": "Extra Exam Practice",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate:", "ar": "أوجد النهاية:" },
+          "math": "\\lim_{x \\to 0} \\frac{\\frac{1}{x + 2} - \\frac{1}{2}}{x}",
+          "hint": { "en": "Numerator becomes $\\frac{2 - (x + 2)}{2(x + 2)} = \\frac{-x}{2(x + 2)}$.", "ar": "البسط يصبح $\\frac{2 - (x+2)}{2(x+2)} = \\frac{-x}{2(x+2)}$." },
+          "steps": [
+            { "math": "\\lim_{x \\to 0} \\frac{2 - (x + 2)}{2(x + 2)} \\cdot \\frac{1}{x} = \\lim_{x \\to 0} \\frac{-\\color{#e11d48}{x}}{2(x + 2)\\color{#e11d48}{x}}", "note": { "en": "Simplify & cancel $x$", "ar": "تبسيط واختصار $x$" } },
+            { "math": "= \\frac{-1}{2(0 + 2)} = \\color{#059669}{-\\frac{1}{4}}", "note": { "en": "Substitute $x = 0$", "ar": "التعويض بـ $x = 0$" } }
+          ],
+          "answer": "-\\frac{1}{4}"
+        }
+      ]
+    },
+    {
+      "id": "ch2-l9",
+      "code": "2.9",
+      "title": { "en": "Method VI: L'Hôpital's Rule", "ar": "الطريقة السادسة: قاعدة لوبيتال" },
+      "symbols": [
+        { "math": "f'(x)", "en": "Derivative of numerator f(x)", "ar": "مشتقة البسط $f(x)$" },
+        { "math": "g'(x)", "en": "Derivative of denominator g(x)", "ar": "مشتقة المقام $g(x)$" }
+      ],
+      "rules": [
+        {
+          "id": "rule-lhopital",
+          "label": { "en": "L'Hôpital's Rule (Shortcut for 0/0)", "ar": "قاعدة لوبيتال (اختصار قوي لصيغة $0/0$)" },
+          "formula": "\\text{If } \\lim_{x \\to a} \\frac{f(x)}{g(x)} = \\frac{0}{0}, \\quad \\text{then } \\lim_{x \\to a} \\frac{f(x)}{g(x)} = \\lim_{x \\to a} \\frac{\\color{#d97706}{f'(x)}}{\\color{#d97706}{g'(x)}}",
+          "condition": { "en": "ONLY valid when direct substitution gives $\\frac{0}{0}$!", "ar": "تُستخدم فقط عندما يعطي التعويض المباشر $\\frac{0}{0}$!" },
+          "tip": { "en": "WARNING: Differentiate numerator and denominator SEPARATELY — do NOT use the quotient rule!", "ar": "تحذير مهم: اشتق البسط وحده والمقام وحده — لا تستخدم قانون مشتقة القسمة!" },
+          "variant": "warning",
+          "fullWidth": true
+        }
+      ],
+      "referenceGridTitle": { "en": "Mini-Derivative Box (Only 4 Rules Needed!)", "ar": "صندوق المشتقات المصغّر (4 قواعد فقط!)" },
+      "referenceGrid": [
+        {
+          "title": { "en": "1. Constant", "ar": "مشتقة الثابت" },
+          "tag": "Rule 1",
+          "math": "(c)' = 0"
+        },
+        {
+          "title": { "en": "2. Power Rule", "ar": "مشتقة القوة" },
+          "tag": "Rule 2",
+          "math": "(x^n)' = n x^{n - 1}"
+        },
+        {
+          "title": { "en": "3. Chain Power", "ar": "مشتقة قوس مرفوع لقوة" },
+          "tag": "Rule 3",
+          "math": "(u^n)' = n u^{n - 1} \\cdot u'"
+        },
+        {
+          "title": { "en": "4. Square Root", "ar": "مشتقة الجذر التربيعي" },
+          "tag": "Rule 4",
+          "math": "(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}"
+        }
+      ],
+      "examples": [
+        {
+          "id": "ex-2-9-1",
+          "source": "Textbook p.37 Ex 1 & Ex 2",
+          "methodTag": { "en": "Polynomial & Square Root", "ar": "كثير حدود وجذر تربيعي" },
+          "problem": "\\text{(1) } \\lim_{x \\to 3} \\frac{x^3 - 27}{x - 3}, \\qquad \\text{(2) } \\lim_{x \\to 7} \\frac{\\sqrt{x + 2} - 3}{x - 7}",
+          "steps": [
+            {
+              "math": "\\text{(1) } \\lim_{x \\to 3} \\frac{\\color{#d97706}{3x^2}}{\\color{#d97706}{1}} = 3(3)^2 = \\color{#059669}{27}",
+              "note": { "en": "Differentiate top & bottom", "ar": "اشتقاق البسط والمقام منفصلين" }
+            },
+            {
+              "math": "\\text{(2) } \\lim_{x \\to 7} \\frac{\\color{#d97706}{\\frac{1}{2\\sqrt{x + 2}}}}{\\color{#d97706}{1}} = \\frac{1}{2\\sqrt{7 + 2}} = \\frac{1}{2(3)} = \\color{#059669}{\\frac{1}{6}}",
+              "note": { "en": "Use $(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$", "ar": "تطبيق قاعدة مشتقة الجذر" }
+            }
+          ]
+        },
+        {
+          "id": "ex-2-9-2",
+          "source": "Textbook pp.37–38 Ex 3 & Ex 4",
+          "methodTag": { "en": "Two Roots & Chain Rule", "ar": "جذران وقاعدة السلسلة" },
+          "problem": "\\text{(3) } \\lim_{x \\to 2} \\frac{\\sqrt{4 - x} - \\sqrt{x}}{2 - x}, \\qquad \\text{(4) } \\lim_{x \\to 2} \\frac{(x + 2)^2 - 16}{(x - 1)^3 - 1}",
+          "steps": [
+            {
+              "math": "\\text{(3) } \\lim_{x \\to 2} \\frac{\\color{#d97706}{\\frac{-1}{2\\sqrt{4 - x}} - \\frac{1}{2\\sqrt{x}}}}{\\color{#d97706}{-1}} = \\frac{\\frac{-2}{2\\sqrt{2}}}{-1} = \\color{#059669}{\\frac{1}{\\sqrt{2}}}",
+              "note": { "en": "Note $(4-x)' = -1$!", "ar": "انتبه: مشتقة $4-x$ هي $-1$!" }
+            },
+            {
+              "math": "\\text{(4) } \\lim_{x \\to 2} \\frac{\\color{#d97706}{2(x + 2)(1)}}{\\color{#d97706}{3(x - 1)^2(1)}} = \\frac{2(4)}{3(1)^2} = \\color{#059669}{\\frac{8}{3}}",
+              "note": { "en": "Chain power rule top & bottom", "ar": "مشتقة القوس في البسط والمقام" }
+            }
+          ]
+        },
+        {
+          "id": "ex-2-9-3",
+          "source": "Textbook p.38 Ex 5 & Ex 6 (typo fixed: x→4)",
+          "methodTag": { "en": "Cubic / Quadratic Shortcut", "ar": "اختصار لوبيتال لتجزئة البسط" },
+          "problem": "\\text{(5) } \\lim_{x \\to 3} \\frac{x^3 - 3x^2 + x - 3}{x^2 - 7x + 12}, \\qquad \\text{(6) } \\lim_{x \\to 4} \\frac{x^3 - 4x^2 + x - 4}{x^2 + x - 20}",
+          "steps": [
+            {
+              "math": "\\text{(5) } \\lim_{x \\to 3} \\frac{\\color{#d97706}{3x^2 - 6x + 1}}{\\color{#d97706}{2x - 7}} = \\frac{27 - 18 + 1}{6 - 7} = \\frac{10}{-1} = \\color{#059669}{-10}",
+              "note": { "en": "2 lines vs segmentation!", "ar": "سطران فقط!" }
+            },
+            {
+              "math": "\\text{(6) } \\lim_{x \\to 4} \\frac{\\color{#d97706}{3x^2 - 8x + 1}}{\\color{#d97706}{2x + 1}} = \\frac{48 - 32 + 1}{8 + 1} = \\color{#059669}{\\frac{17}{9}}",
+              "note": { "en": "Limit stays $x \\to 4$ (fixes book typo)", "ar": "النهاية $x \\to 4$ (تصحيح للكتاب)" }
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-ch2-l9-1",
+          "source": "Exam Practice · Polynomial",
+          "difficulty": "easy",
+          "prompt": { "en": "Evaluate using L'Hôpital's Rule:", "ar": "أوجد النهاية بقاعدة لوبيتال:" },
+          "math": "\\lim_{x \\to 2} \\frac{x^3 - 8}{x^2 - 4}",
+          "hint": { "en": "Verify $0/0$, then differentiate $x^3 - 8$ and $x^2 - 4$ separately.", "ar": "تحقق من $0/0$ ثم اشتق البسط وحده والمقام وحده." },
+          "steps": [
+            { "math": "\\frac{8 - 8}{4 - 4} = \\color{#e11d48}{\\frac{0}{0}} \\implies \\lim_{x \\to 2} \\frac{\\color{#d97706}{3x^2}}{\\color{#d97706}{2x}}", "note": { "en": "Apply L'Hôpital", "ar": "تطبيق لوبيتال" } },
+            { "math": "= \\frac{3(2)^2}{2(2)} = \\frac{12}{4} = \\color{#059669}{3}", "note": { "en": "Substitute $x = 2$", "ar": "التعويض بـ $x = 2$" } }
+          ],
+          "answer": "3"
+        },
+        {
+          "id": "q-ch2-l9-2",
+          "source": "Exam Practice · Square Root",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate using L'Hôpital's Rule:", "ar": "أوجد النهاية بقاعدة لوبيتال:" },
+          "math": "\\lim_{x \\to 5} \\frac{\\sqrt{x + 4} - 3}{x - 5}",
+          "hint": { "en": "Use $(\\sqrt{x + 4})' = \\frac{1}{2\\sqrt{x + 4}}$ and $(x - 5)' = 1$.", "ar": "استخدم مشتقة الجذر $(\\sqrt{x+4})' = \\frac{1}{2\\sqrt{x+4}}$." },
+          "steps": [
+            { "math": "\\frac{\\sqrt{9} - 3}{5 - 5} = \\color{#e11d48}{\\frac{0}{0}} \\implies \\lim_{x \\to 5} \\frac{\\color{#d97706}{\\frac{1}{2\\sqrt{x + 4}}}}{\\color{#d97706}{1}}", "note": { "en": "Differentiate top & bottom", "ar": "اشتقاق البسط والمقام" } },
+            { "math": "= \\frac{1}{2\\sqrt{5 + 4}} = \\frac{1}{2(3)} = \\color{#059669}{\\frac{1}{6}}", "note": { "en": "Substitute $x = 5$", "ar": "التعويض بـ $x = 5$" } }
+          ],
+          "answer": "\\frac{1}{6}"
+        },
+        {
+          "id": "q-ch2-l9-3",
+          "source": "Exam Practice · Binomial Power",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate using L'Hôpital's Rule:", "ar": "أوجد النهاية بقاعدة لوبيتال:" },
+          "math": "\\lim_{x \\to 1} \\frac{(x + 3)^2 - 16}{(x + 1)^3 - 8}",
+          "hint": { "en": "Apply $(u^n)' = n u^{n-1} u'$ to top and bottom.", "ar": "استخدم قاعدة مشتقة القوس للبسط والمقام." },
+          "steps": [
+            { "math": "\\frac{4^2 - 16}{2^3 - 8} = \\color{#e11d48}{\\frac{0}{0}} \\implies \\lim_{x \\to 1} \\frac{\\color{#d97706}{2(x + 3)}}{\\color{#d97706}{3(x + 1)^2}}", "note": { "en": "Chain power rule", "ar": "مشتقة القوس" } },
+            { "math": "= \\frac{2(4)}{3(2)^2} = \\frac{8}{12} = \\color{#059669}{\\frac{2}{3}}", "note": { "en": "Substitute $x = 1$ & simplify", "ar": "التعويض والتبسيط" } }
+          ],
+          "answer": "\\frac{2}{3}"
+        },
+        {
+          "id": "q-ch2-l9-4",
+          "source": "Exam Practice · Cubic/Quadratic",
+          "difficulty": "medium",
+          "prompt": { "en": "Evaluate using L'Hôpital's Rule:", "ar": "أوجد النهاية بقاعدة لوبيتال:" },
+          "math": "\\lim_{x \\to 2} \\frac{x^3 - 2x^2 + 3x - 6}{x^2 + x - 6}",
+          "hint": { "en": "Confirm $0/0$, then differentiate term-by-term: $(x^3-2x^2+3x-6)' = 3x^2-4x+3$.", "ar": "تأكد من $0/0$ ثم اشتق كل حد في البسط والمقام." },
+          "steps": [
+            { "math": "\\frac{8 - 8 + 6 - 6}{4 + 2 - 6} = \\color{#e11d48}{\\frac{0}{0}} \\implies \\lim_{x \\to 2} \\frac{\\color{#d97706}{3x^2 - 4x + 3}}{\\color{#d97706}{2x + 1}}", "note": { "en": "Differentiate top & bottom", "ar": "اشتقاق البسط والمقام" } },
+            { "math": "= \\frac{3(4) - 4(2) + 3}{2(2) + 1} = \\frac{12 - 8 + 3}{5} = \\color{#059669}{\\frac{7}{5}}", "note": { "en": "Substitute $x = 2$", "ar": "التعويض بـ $x = 2$" } }
+          ],
+          "answer": "\\frac{7}{5}"
+        }
+      ]
+    }
+  ]
+}

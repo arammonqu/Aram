@@ -1,0 +1,146 @@
+/* ==========================================================================
+   STRICT BiDi & Always-LTR Math Isolation Rules
+   - Layout stays LTR globally (<html dir="ltr">).
+   - Arabic prose is isolated RTL inside .ar-text.
+   - ALL math, symbols, parentheses, and Western digits stay strictly LTR.
+   ========================================================================== */
+
+/* Arabic prose containers: strictly isolated RTL */
+.ar-text {
+  direction: rtl;
+  unicode-bidi: isolate;
+  text-align: right;
+  font-family: var(--font-ar);
+  line-height: 1.8;
+  color: var(--text-ar);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* English prose containers: explicit LTR isolation */
+.en-text {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+}
+
+/* ALL math containers: strictly forced LTR & isolated */
+.math-block,
+.math-inline,
+.katex,
+.katex-display,
+.katex-html,
+.katex-mathml {
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+  font-feature-settings: "lnum" 1; /* Western 0-9 numerals only */
+}
+
+.math-block {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  text-align: center;
+  padding: 0.75rem 1rem;
+  background: var(--bg-math);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  -webkit-overflow-scrolling: touch;
+}
+
+.math-block .katex-display {
+  margin: 0.15rem 0;
+}
+
+.math-block-plain {
+  background: transparent;
+  border: none;
+  padding: 0.35rem 0.25rem;
+}
+
+.math-block-left {
+  text-align: left;
+}
+
+.math-block-left .katex-display {
+  text-align: left;
+}
+
+.math-block-left .katex-display > .katex {
+  text-align: left;
+}
+
+.math-inline {
+  display: inline-block;
+  margin: 0 0.2em;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+.math-fallback {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  color: var(--accent);
+}
+
+/* Bilingual stacked wrapper */
+.bilingual-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.bilingual-stack .ar-line {
+  font-size: 0.92em;
+  color: var(--text-muted);
+}
+
+/* Global Language Mode Visibility Rules
+   Controlled via <html data-lang="en|both|ar"> and per-card override [data-card-ar="show"] */
+html[data-lang="en"] .lang-ar-only {
+  display: none !important;
+}
+
+html[data-lang="ar"] .lang-en-only {
+  display: none !important;
+}
+
+/* In AR mode, promote Arabic line to full primary contrast */
+html[data-lang="ar"] .bilingual-stack .ar-line {
+  color: var(--text-primary);
+  font-size: 0.98em;
+}
+
+/* Per-card Arabic peek override when global mode is EN */
+html[data-lang="en"] [data-card-ar="show"] .lang-ar-only {
+  display: block !important;
+}
+
+html[data-lang="en"] [data-card-ar="show"] span.lang-ar-only {
+  display: inline-block !important;
+}
+
+/* Ensure KaTeX colored spans stay vivid in dark mode */
+[data-theme="dark"] .katex {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .katex [style*="color:#2563eb"],
+[data-theme="dark"] .katex [style*="color: rgb(37, 99, 235)"] {
+  color: #60a5fa !important;
+}
+
+[data-theme="dark"] .katex [style*="color:#e11d48"],
+[data-theme="dark"] .katex [style*="color: rgb(225, 29, 72)"] {
+  color: #fb7185 !important;
+}
+
+[data-theme="dark"] .katex [style*="color:#059669"],
+[data-theme="dark"] .katex [style*="color: rgb(5, 150, 105)"] {
+  color: #34d399 !important;
+}
+
+[data-theme="dark"] .katex [style*="color:#d97706"],
+[data-theme="dark"] .katex [style*="color: rgb(217, 119, 6)"] {
+  color: #fbbf24 !important;
+}

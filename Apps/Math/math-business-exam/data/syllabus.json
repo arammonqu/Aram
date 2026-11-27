@@ -1,0 +1,62 @@
+{
+  "app": {
+    "title": {
+      "en": "Mathematics for Business — Interactive Exam Prep",
+      "ar": "الرياضيات للأعمال — التحضير التفاعلي للامتحان"
+    },
+    "subtitle": {
+      "en": "Chapter 2 (Limits) & Chapter 3 (Matrices)",
+      "ar": "الفصل الثاني (النهايات) والفصل الثالث (المصفوفات)"
+    },
+    "version": "1.0.0"
+  },
+  "chapters": [
+    {
+      "id": "ch2",
+      "number": 2,
+      "title": { "en": "Limits", "ar": "النهايات" },
+      "dataFile": "data/ch2-limits.json",
+      "lessons": [
+        { "id": "ch2-l1", "code": "2.1", "title": { "en": "Limit Concept, Graph & Existence", "ar": "مفهوم النهاية والرسم وشرط الوجود" } },
+        { "id": "ch2-l2", "code": "2.2", "title": { "en": "Limit Laws (Theories)", "ar": "قوانين ونظريات النهايات" } },
+        { "id": "ch2-l3", "code": "2.3", "title": { "en": "Direct Substitution vs. 0/0 Form", "ar": "التعويض المباشر مقابل صيغة $0/0$" } },
+        { "id": "ch2-l4", "code": "2.4", "title": { "en": "Method I: Common Factor & Factoring", "ar": "الطريقة الأولى: العامل المشترك والتحليل" } },
+        { "id": "ch2-l5", "code": "2.5", "title": { "en": "Method II: Conjugates (Single & Double)", "ar": "الطريقة الثانية: الضرب بالمرافق" } },
+        { "id": "ch2-l6", "code": "2.6", "title": { "en": "Method III: Numerator Segmentation", "ar": "الطريقة الثالثة: تجزئة البسط" } },
+        { "id": "ch2-l7", "code": "2.7", "title": { "en": "Method IV: Replacement Method (Cube Roots)", "ar": "الطريقة الرابعة: طريقة الاستبدال للجذر التكعيبي" } },
+        { "id": "ch2-l8", "code": "2.8", "title": { "en": "Method V: Common Denominators", "ar": "الطريقة الخامسة: توحيد المقامات" } },
+        { "id": "ch2-l9", "code": "2.9", "title": { "en": "Method VI: L'Hôpital's Rule", "ar": "الطريقة السادسة: قاعدة لوبيتال" } }
+      ]
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": { "en": "Matrices", "ar": "المصفوفات" },
+      "dataFile": "data/ch3-matrices.json",
+      "lessons": [
+        { "id": "ch3-l1", "code": "3.1", "title": { "en": "Matrix Definition, Order & Types", "ar": "تعريف المصفوفة والرتبة والأنواع" } },
+        { "id": "ch3-l2", "code": "3.2", "title": { "en": "Addition, Subtraction, Scalar & Matrix Multiplication", "ar": "الجمع والطرح والضرب بعدد وضرب المصفوفات" } },
+        { "id": "ch3-l3", "code": "3.3", "title": { "en": "Transpose of a Matrix & Properties", "ar": "منقول المصفوفة $A^t$ وخصائصه" } },
+        { "id": "ch3-l4", "code": "3.4", "title": { "en": "Determinants (2×2 & 3×3)", "ar": "المحددات ($2 \\times 2$ و $3 \\times 3$)" } },
+        { "id": "ch3-l5", "code": "3.5", "title": { "en": "Properties of Determinants", "ar": "خصائص المحددات" } },
+        { "id": "ch3-l6", "code": "3.6", "title": { "en": "Singular Matrices & Solving for x", "ar": "المصفوفة المنفردة وإيجاد قيمة $x$" } },
+        { "id": "ch3-l7", "code": "3.7", "title": { "en": "Inverse of a 2×2 Matrix & Solving AB = C", "ar": "معكوس مصفوفة $2 \\times 2$ وحل المعادلة $AB = C$" } },
+        { "id": "ch3-l8", "code": "3.8", "title": { "en": "Solving 2×2 Linear Systems (Inverse & Cramer)", "ar": "حل الأنظمة الخطية (المعكوس وكرامر)" } }
+      ]
+    }
+  ],
+  "glossary": [
+    { "math": "\\lim_{x \\to a} f(x)", "en": "Limit of f(x) as x approaches a", "ar": "نهاية $f(x)$ عندما تقترب $x$ من $a$" },
+    { "math": "\\lim_{x \\to a^-} f(x)", "en": "Left-hand limit (x < a)", "ar": "النهاية من اليسار ($x < a$)" },
+    { "math": "\\lim_{x \\to a^+} f(x)", "en": "Right-hand limit (x > a)", "ar": "النهاية من اليمين ($x > a$)" },
+    { "math": "\\frac{0}{0}", "en": "Indeterminate form (must simplify)", "ar": "صيغة غير معينة (حل غير مقبول)" },
+    { "math": "f'(x)", "en": "First derivative of f(x)", "ar": "المشتقة الأولى للدالة $f(x)$" },
+    { "math": "A_{m \\times n}", "en": "Matrix with m rows and n columns", "ar": "مصفوفة ذات $m$ صفاً و $n$ عموداً" },
+    { "math": "a_{ij}", "en": "Entry in row i, column j", "ar": "العنصر في الصف $i$ والعمود $j$" },
+    { "math": "I_n", "en": "Identity matrix of order n x n", "ar": "مصفوفة الوحدة من الرتبة $n \\times n$" },
+    { "math": "A^t", "en": "Transpose of matrix A", "ar": "منقول المصفوفة $A$" },
+    { "math": "|A| = \\det(A)", "en": "Determinant of square matrix A", "ar": "محدد المصفوفة المربعة $A$" },
+    { "math": "\\text{adj}(A)", "en": "Adjoint (adjugate) of matrix A", "ar": "المصفوفة المرافقة للمصفوفة $A$" },
+    { "math": "A^{-1}", "en": "Multiplicative inverse of matrix A", "ar": "معكوس المصفوفة $A$" }
+  ]
+}
