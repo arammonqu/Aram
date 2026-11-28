@@ -1,0 +1,546 @@
+{
+  "version": "1.0",
+  "cycles": {
+    "revenue": {
+      "title": "Revenue Cycle Organization Chart",
+      "subtitle": "Partial Organization Chart for Units Involved in the Revenue Cycle",
+      "slideRef": "12-10, 12-24, 12-32, 12-40",
+      "rootId": "ceo-rev",
+      "nodes": [
+        {
+          "id": "ceo-rev",
+          "label": "CEO",
+          "parentId": null,
+          "branch": "Executive Leadership",
+          "roleType": "Governance",
+          "custodyType": "Overall Executive Oversight",
+          "duties": [
+            "Sets tone at the top and oversees organizational separation across Marketing, Manufacturing, and Finance"
+          ],
+          "documents": ["Managerial performance reports"],
+          "segregateFrom": [],
+          "slideRef": "12-10"
+        },
+        {
+          "id": "vp-mkt",
+          "label": "VP of Marketing",
+          "parentId": "ceo-rev",
+          "branch": "CEO → VP of Marketing",
+          "roleType": "Operations",
+          "custodyType": "Sales & Customer Relations Oversight",
+          "duties": [
+            "Oversees Sales Order Department and Customer Service",
+            "Focuses on revenue growth and customer satisfaction (never credit overrides or cash custody)"
+          ],
+          "documents": ["Sales forecasts", "Customer service ratings"],
+          "segregateFrom": ["Credit Manager (conflict: Sales wants sales volume even to uncreditworthy buyers)", "Cashier (cash custody)"],
+          "slideRef": "12-9, 12-10"
+        },
+        {
+          "id": "vp-mfg-rev",
+          "label": "VP of Manufacturing",
+          "parentId": "ceo-rev",
+          "branch": "CEO → VP of Manufacturing",
+          "roleType": "Custody",
+          "custodyType": "Custody of Physical Inventory",
+          "duties": [
+            "Oversees Warehouse and Shipping functions",
+            "Maintains physical custody of merchandise until transferred to carrier"
+          ],
+          "documents": ["Picking tickets", "Packing slips", "Bills of lading"],
+          "segregateFrom": ["Billing Dept. & Accounts Receivable (recording)", "Sales Order Entry (order initiation)"],
+          "slideRef": "12-23, 12-24"
+        },
+        {
+          "id": "cfo-rev",
+          "label": "CFO",
+          "parentId": "ceo-rev",
+          "branch": "CEO → CFO",
+          "roleType": "Finance Leadership",
+          "custodyType": "Separates Recording (Controller) from Custody/Credit (Treasurer)",
+          "duties": [
+            "Maintains strict separation between accounting/recording (Controller) and treasury/cash custody & credit authorization (Treasurer)"
+          ],
+          "documents": ["Financial statements", "Cash flow budgets"],
+          "segregateFrom": [],
+          "slideRef": "12-10"
+        },
+        {
+          "id": "sales-order",
+          "label": "Sales Order",
+          "parentId": "vp-mkt",
+          "branch": "CEO → VP of Marketing → Sales Order",
+          "roleType": "Initiation",
+          "custodyType": "Order Capture (No Custody of Goods or Cash)",
+          "duties": [
+            "Takes customer orders (store, mail, phone, website, field)",
+            "Performs general credit authorization via customer master file",
+            "Checks inventory availability (on hand, committed, on order) and updates quantity available",
+            "Prints picking ticket for Warehouse and triggers back orders when out of stock"
+          ],
+          "documents": ["Sales Order", "Picking Ticket", "Customer Acknowledgment", "Back Order"],
+          "segregateFrom": ["Credit Manager (specific credit authorization & credit memos)", "Warehouse / Shipping (inventory custody)", "Billing / AR (recording)"],
+          "slideRef": "12-9, 12-10, 12-12, 12-15, 12-17"
+        },
+        {
+          "id": "cust-service",
+          "label": "Customer Service",
+          "parentId": "vp-mkt",
+          "branch": "CEO → VP of Marketing → Customer Service",
+          "roleType": "Service",
+          "custodyType": "Customer Support (No Custody or Accounting Access)",
+          "duties": [
+            "Responds to pre-sale and post-sale customer inquiries",
+            "Uses CRM systems to personalize service and proactively contact customers for reorders",
+            "Monitors customer interaction logs and service ratings"
+          ],
+          "documents": ["CRM interaction records", "Customer service ratings"],
+          "segregateFrom": ["Accounts Receivable (posting credits)", "Cashier (cash custody)"],
+          "slideRef": "12-9, 12-10, 12-18"
+        },
+        {
+          "id": "warehouse",
+          "label": "Warehouse",
+          "parentId": "vp-mfg-rev",
+          "branch": "CEO → VP of Manufacturing → Warehouse",
+          "roleType": "Custody",
+          "custodyType": "Custody of Inventory",
+          "duties": [
+            "Receives picking ticket from Sales Order Entry",
+            "Picks specified products and quantities from storage",
+            "Records picked quantities on picking ticket and transfers goods to Shipping"
+          ],
+          "documents": ["Picking Ticket"],
+          "segregateFrom": ["Inventory recordkeeping / AR / Billing", "Sales Order Entry"],
+          "slideRef": "12-23, 12-24, 12-25"
+        },
+        {
+          "id": "shipping",
+          "label": "Shipping",
+          "parentId": "vp-mfg-rev",
+          "branch": "CEO → VP of Manufacturing → Shipping",
+          "roleType": "Custody",
+          "custodyType": "Custody of Inventory in Dispatch",
+          "duties": [
+            "Compares physical count, picking ticket, and sales order quantities",
+            "Records shipment online to update quantity-on-hand",
+            "Generates packing slip and prepares bill of lading (legal contract with carrier)",
+            "Sends packing slip and bill of lading copies to Billing & AR"
+          ],
+          "documents": ["Packing Slip", "Bill of Lading", "Freight Bill"],
+          "segregateFrom": ["Billing Dept. (prevents unbilled shipments to accomplices)", "Sales Order Entry"],
+          "slideRef": "12-23, 12-24, 12-26, 12-27, 12-38"
+        },
+        {
+          "id": "controller-rev",
+          "label": "Controller",
+          "parentId": "cfo-rev",
+          "branch": "CEO → CFO → Controller",
+          "roleType": "Recording",
+          "custodyType": "Recording & Accounting Oversight (NO Asset Custody)",
+          "duties": [
+            "Oversees Billing Department and Accounts Receivable",
+            "Ensures accurate invoicing, AR posting, and subsidiary-to-GL reconciliation"
+          ],
+          "documents": ["General ledger summaries", "AR reconciliations"],
+          "segregateFrom": ["Treasurer / Cashier (cash custody)", "Credit Manager (credit memo authorization)"],
+          "slideRef": "12-10, 12-32, 12-33"
+        },
+        {
+          "id": "treasurer-rev",
+          "label": "Treasurer",
+          "parentId": "cfo-rev",
+          "branch": "CEO → CFO → Treasurer",
+          "roleType": "Custody / Authorization",
+          "custodyType": "Cash Custody & Credit Risk Oversight",
+          "duties": [
+            "Oversees Cashier (cash custody & deposits) and Credit Manager (credit authorization & write-offs)",
+            "Manages cash flow budgets and banking arrangements (lockboxes, EFT, FEDI)"
+          ],
+          "documents": ["Cash flow budgets", "Bank deposit agreements"],
+          "segregateFrom": ["Controller / Billing / Accounts Receivable (recording)"],
+          "slideRef": "12-10, 12-15, 12-39, 12-40"
+        },
+        {
+          "id": "billing",
+          "label": "Billing Dept.",
+          "parentId": "controller-rev",
+          "branch": "CEO → CFO → Controller → Billing Dept.",
+          "roleType": "Recording",
+          "custodyType": "Information Processing / Recording (No Custody)",
+          "duties": [
+            "Repackages shipping info (items/quantities) and sales order info (prices/terms)",
+            "Creates and sends Sales Invoices to customers",
+            "Reconciles invoices with sales orders, picking tickets, and shipping documents"
+          ],
+          "documents": ["Sales Invoice"],
+          "segregateFrom": ["Shipping (prevents failure to bill or fake shipments)", "Cashier (cash custody)"],
+          "slideRef": "12-31, 12-32, 12-38"
+        },
+        {
+          "id": "ar",
+          "label": "Accounts Receivable",
+          "parentId": "controller-rev",
+          "branch": "CEO → CFO → Controller → Accounts Receivable",
+          "roleType": "Recording",
+          "custodyType": "Customer Ledger Recording (NEVER Touches Cash)",
+          "duties": [
+            "Debits customer accounts for invoices and credits them for payments",
+            "Maintains AR via open-invoice or balance-forward method",
+            "Reconciles batch totals and subsidiary ledger to the general ledger"
+          ],
+          "documents": ["Customer master file", "Remittance advice / Remittance list", "Monthly statements"],
+          "segregateFrom": ["Cashier / Mailroom (prevents cash theft & lapping)", "Credit Manager (prevents unauthorized credit memos/write-offs)"],
+          "slideRef": "12-33, 12-34, 12-35, 12-38, 12-39"
+        },
+        {
+          "id": "credit-mgr",
+          "label": "Credit Manager",
+          "parentId": "treasurer-rev",
+          "branch": "CEO → CFO → Treasurer → Credit Manager",
+          "roleType": "Authorization",
+          "custodyType": "Credit & Adjustment Authorization",
+          "duties": [
+            "Grants specific credit authorization for new customers, past-due accounts, or over-limit orders",
+            "Handles account exceptions: sales returns, allowances for damaged goods, and uncollectible write-offs",
+            "Authorizes credit memos only with return documentation or management approval"
+          ],
+          "documents": ["Specific credit approvals", "Credit Memos", "AR aging reports"],
+          "segregateFrom": ["Sales Order Entry (prevents approving bad credit to earn commissions)", "Accounts Receivable (prevents concealing cash theft with fake write-offs)", "Cashier"],
+          "slideRef": "12-15, 12-36, 12-38, 12-45"
+        },
+        {
+          "id": "cashier-rev",
+          "label": "Cashier",
+          "parentId": "treasurer-rev",
+          "branch": "CEO → CFO → Treasurer → Cashier",
+          "roleType": "Custody",
+          "custodyType": "Custody of Cash & Checks",
+          "duties": [
+            "Handles customer remittances (cash and restrictively endorsed checks)",
+            "Makes daily deposits of all cash receipts into the bank"
+          ],
+          "documents": ["Customer checks (restrictively endorsed)", "Bank deposit slips"],
+          "segregateFrom": ["Accounts Receivable (recording)", "Credit Manager (authorizing credit memos/write-offs)", "Independent Bank Reconciler"],
+          "slideRef": "12-39, 12-40, 12-45"
+        }
+      ]
+    },
+    "expenditure": {
+      "title": "Expenditure Cycle Organization Chart",
+      "subtitle": "Partial Organization Chart for Units Involved in the Expenditure Cycle",
+      "slideRef": "13-55, 13-68, 13-76, 13-83",
+      "rootId": "ceo-exp",
+      "nodes": [
+        {
+          "id": "ceo-exp",
+          "label": "CEO",
+          "parentId": null,
+          "branch": "Executive Leadership",
+          "roleType": "Governance",
+          "custodyType": "Overall Executive Oversight",
+          "duties": [
+            "Oversees separation between Manufacturing/Procurement operations and Financial Recording/Cash Disbursements"
+          ],
+          "documents": ["Budgets", "Audit reports"],
+          "segregateFrom": [],
+          "slideRef": "13-55"
+        },
+        {
+          "id": "vp-mfg-exp",
+          "label": "VP of Manufacturing",
+          "parentId": "ceo-exp",
+          "branch": "CEO → VP of Manufacturing",
+          "roleType": "Operations & Custody",
+          "custodyType": "Purchasing, Receiving, and Inventory Storage",
+          "duties": [
+            "Oversees Purchasing, Receiving, and Inventory Stores (Slide 13-67 notes Receiving & Inventory Stores typically report through a Warehouse Manager under VP of Manufacturing)"
+          ],
+          "documents": ["Purchase Orders", "Receiving Reports", "Inventory transfer records"],
+          "segregateFrom": ["Accounts Payable (invoice approval)", "Cashier (payment issuance)"],
+          "slideRef": "13-55, 13-59, 13-67, 13-68"
+        },
+        {
+          "id": "cfo-exp",
+          "label": "CFO",
+          "parentId": "ceo-exp",
+          "branch": "CEO → CFO",
+          "roleType": "Finance Leadership",
+          "custodyType": "Separates AP Invoice Approval (Controller) from Cash Payment (Treasurer)",
+          "duties": [
+            "Enforces strict segregation between approving supplier invoices (Controller → AP) and issuing vendor payments (Treasurer → Cashier)"
+          ],
+          "documents": ["Cash flow budgets", "Financial statements"],
+          "segregateFrom": [],
+          "slideRef": "13-55, 13-75, 13-82"
+        },
+        {
+          "id": "purchasing",
+          "label": "Purchasing",
+          "parentId": "vp-mfg-exp",
+          "branch": "CEO → VP of Manufacturing → Purchasing",
+          "roleType": "Authorization",
+          "custodyType": "Supplier Selection & Ordering Authorization",
+          "duties": [
+            "Receives purchase requisitions and selects suitable approved suppliers (Price, Quality/ISO 9000, Dependability)",
+            "Issues formal Purchase Orders (contract + promise to pay)",
+            "Resolves receiving exceptions with suppliers and coordinates debit memos"
+          ],
+          "documents": ["Purchase Requisition", "Purchase Order", "Approved Supplier List", "Debit Memo"],
+          "segregateFrom": ["Receiving (prevents approving fictitious deliveries)", "Accounts Payable (invoice approval)", "Cashier (payment)"],
+          "slideRef": "13-55, 13-58, 13-59, 13-61, 13-71"
+        },
+        {
+          "id": "receiving",
+          "label": "Receiving",
+          "parentId": "vp-mfg-exp",
+          "branch": "CEO → VP of Manufacturing → Receiving",
+          "roleType": "Verification",
+          "custodyType": "Temporary Receipt Verification (Separate from Stores Custody)",
+          "duties": [
+            "Decides whether to accept deliveries by checking for a valid open PO",
+            "Counts and inspects deliveries using a Blind PO (ordered quantity hidden)",
+            "Prepares and signs the Receiving Report and documents transfer to Inventory Stores"
+          ],
+          "documents": ["Blind PO", "Receiving Report", "Packing slip (from vendor)"],
+          "segregateFrom": ["Inventory Stores (custody of inventory vs. receiving)", "Purchasing (ordering)", "Accounts Payable"],
+          "slideRef": "13-67, 13-68, 13-69, 13-70, 13-74"
+        },
+        {
+          "id": "inv-stores",
+          "label": "Inventory Stores",
+          "parentId": "vp-mfg-exp",
+          "branch": "CEO → VP of Manufacturing → Inventory Stores",
+          "roleType": "Custody",
+          "custodyType": "Custody of Stored Inventory",
+          "duties": [
+            "Accepts transferred goods from Receiving and acknowledges transfer documentation",
+            "Safeguards physical inventory in restricted-access storage",
+            "Supports periodic physical counts reconciled to recorded quantities"
+          ],
+          "documents": ["Signed inventory transfer logs", "Receiving report acknowledgment"],
+          "segregateFrom": ["Receiving (prevents concealing theft by falsifying receiving counts)", "Inventory Control / Accounting recordkeeping"],
+          "slideRef": "13-67, 13-74, 13-86"
+        },
+        {
+          "id": "controller-exp",
+          "label": "Controller",
+          "parentId": "cfo-exp",
+          "branch": "CEO → CFO → Controller",
+          "roleType": "Recording",
+          "custodyType": "Accounting & Payable Approval Oversight",
+          "duties": [
+            "Oversees Accounts Payable and General Ledger reconciliation",
+            "Ensures liabilities are recorded accurately, including period-end adjusting entries"
+          ],
+          "documents": ["AP-to-GL reconciliations", "Period-end adjusting entries"],
+          "segregateFrom": ["Treasurer / Cashier (check writing & EFT execution)"],
+          "slideRef": "13-75, 13-76, 13-81"
+        },
+        {
+          "id": "treasurer-exp",
+          "label": "Treasurer",
+          "parentId": "cfo-exp",
+          "branch": "CEO → CFO → Treasurer",
+          "roleType": "Custody",
+          "custodyType": "Cash Custody & Disbursement Controls",
+          "duties": [
+            "Oversees Cashier and cash disbursement controls (blank checks, EFT security, ACH blocks, Positive Pay)",
+            "Manages cash flow budgets to capture prompt-payment discounts"
+          ],
+          "documents": ["Cash flow budgets", "Positive Pay & ACH block agreements"],
+          "segregateFrom": ["Controller / Accounts Payable (invoice approval & vendor master maintenance)"],
+          "slideRef": "13-82, 13-83, 13-87, 13-88"
+        },
+        {
+          "id": "ap",
+          "label": "Accounts Payable",
+          "parentId": "controller-exp",
+          "branch": "CEO → CFO → Controller → Accounts Payable",
+          "roleType": "Recording / Approval",
+          "custodyType": "Invoice Verification & Payment Approval (NO Check Writing)",
+          "duties": [
+            "Approves vendor invoices only for goods ordered (PO) and received (Receiving Report)",
+            "Assembles Voucher Package (invoice + PO + receiving report) and prepares Disbursement Voucher",
+            "Posts payables and reconciles detailed AP records to GL control account"
+          ],
+          "documents": ["Supplier Invoice", "Disbursement Voucher", "Voucher Package", "Debit Memo (copy 2)"],
+          "segregateFrom": ["Cashier (check-writing function MUST be separated from AP)", "Purchasing (creating vendors / issuing POs)"],
+          "slideRef": "13-75, 13-76, 13-77, 13-78, 13-81, 13-87"
+        },
+        {
+          "id": "cashier-exp",
+          "label": "Cashier",
+          "parentId": "treasurer-exp",
+          "branch": "CEO → CFO → Treasurer → Cashier",
+          "roleType": "Custody",
+          "custodyType": "Custody of Cash & Payment Execution",
+          "duties": [
+            "Receives approved Voucher Package and issues checks or EFT/FEDI payments to vendors",
+            "Cancels all supporting documents upon payment to prevent duplicate payments",
+            "Secures blank checks/check-signing machine and accounts periodically for sequentially numbered checks"
+          ],
+          "documents": ["Voucher Package (cancelled upon payment)", "Sequentially numbered checks", "EFT / FEDI authorizations"],
+          "segregateFrom": ["Accounts Payable (invoice approval & AP posting)", "Supplier master file maintenance", "Independent Bank Reconciler"],
+          "slideRef": "13-82, 13-83, 13-86, 13-87"
+        }
+      ]
+    }
+  },
+  "sodScenarios": [
+    {
+      "id": "sod-01",
+      "cycle": "revenue",
+      "title": "AR Clerk Opening Customer Mail",
+      "scenario": "To save staff time, an Accounts Receivable clerk opens incoming customer mail, pulls out the checks, credits customer accounts in the AR subsidiary ledger, and walks the checks to the bank.",
+      "isViolation": true,
+      "conflictingUnits": ["Accounts Receivable", "Cashier / Mailroom"],
+      "risk": "Theft of cash concealed through lapping or altering customer AR records.",
+      "fix": "Separate cash handling (Mailroom & Cashier under Treasurer) from AR recording (under Controller). Have two mailroom employees open mail, restrictively endorse checks for the Cashier, and send only remittance advices/lists to AR.",
+      "slideRef": "12-39, 12-41, 12-45"
+    },
+    {
+      "id": "sod-02",
+      "cycle": "revenue",
+      "title": "Sales Rep Overriding Credit Limit",
+      "scenario": "A top salesperson wants to close a quarter-end deal for a customer who is $12,000 over their credit limit and 45 days past due. The Sales Order Manager approves the credit exception so the order ships immediately.",
+      "isViolation": true,
+      "conflictingUnits": ["Sales Order (VP of Marketing)", "Credit Manager (Treasurer)"],
+      "risk": "Uncollectible accounts / bad debt losses caused by sales personnel prioritizing commissions over creditworthiness.",
+      "fix": "Specific credit authorization for new customers, past-due accounts, or over-limit orders must be performed solely by the independent Credit Manager reporting to the Treasurer.",
+      "slideRef": "12-15, 12-20, 12-21"
+    },
+    {
+      "id": "sod-03",
+      "cycle": "revenue",
+      "title": "Shipping Clerk Preparing Customer Invoices",
+      "scenario": "Because the Shipping Department already enters items and quantities shipped into the ERP system, management lets the Shipping Supervisor also generate and release final Sales Invoices directly to customers.",
+      "isViolation": true,
+      "conflictingUnits": ["Shipping (VP of Manufacturing)", "Billing Dept. (Controller)"],
+      "risk": "Failure to bill — Shipping could ship merchandise to an accomplice and deliberately omit generating an invoice.",
+      "fix": "Separate shipping (custody) from billing (recording), and periodically reconcile sales invoices against sales orders, picking tickets, and shipping documents.",
+      "slideRef": "12-24, 12-32, 12-37, 12-38"
+    },
+    {
+      "id": "sod-04",
+      "cycle": "revenue",
+      "title": "AR Clerk Issuing Sales Return Credit Memos",
+      "scenario": "Whenever a customer calls claiming goods arrived damaged, the Accounts Receivable clerk verifies the phone call and immediately issues and posts a credit memo reducing the customer's balance.",
+      "isViolation": true,
+      "conflictingUnits": ["Accounts Receivable", "Credit Manager"],
+      "risk": "Inaccurate or invalid credit memos — an AR clerk could steal customer cash or collude with customers and conceal the shortage via fictitious credit memos.",
+      "fix": "Segregate credit memo authorization (Credit Manager) from both sales order entry and customer account maintenance, and configure the ERP to block credit memos without return documentation or specific management authorization.",
+      "slideRef": "12-36, 12-37, 12-38"
+    },
+    {
+      "id": "sod-05",
+      "cycle": "revenue",
+      "title": "Cashier Preparing Monthly Bank Reconciliation",
+      "scenario": "At month-end, the Revenue Cashier who makes daily deposits also downloads the bank statement and prepares the monthly bank reconciliation to verify all deposits cleared.",
+      "isViolation": true,
+      "conflictingUnits": ["Cashier (Cash Collections)", "Independent Reconciler"],
+      "risk": "Theft of cash can be concealed indefinitely by falsifying deposits-in-transit or omitting stolen receipts on the bank reconciliation.",
+      "fix": "Require regular bank reconciliations to be performed by someone completely independent of cash collection and cash recording procedures.",
+      "slideRef": "12-44, 12-45"
+    },
+    {
+      "id": "sod-06",
+      "cycle": "revenue",
+      "title": "General Credit Check by Sales Order Clerk (Proper Setup)",
+      "scenario": "An existing customer in good standing with zero past-due balance places a $4,000 order well within their $15,000 credit limit. The Sales Order clerk verifies the customer master file and approves the order under general authorization.",
+      "isViolation": false,
+      "conflictingUnits": [],
+      "risk": "No SoD violation: general authorization applies specifically to existing customers within their pre-approved credit limit who have no past-due balances.",
+      "fix": "Controls are operating properly. Escalate to the Credit Manager (specific authorization) only for new customers, past-due accounts, or orders exceeding the credit limit.",
+      "slideRef": "12-14, 12-15"
+    },
+    {
+      "id": "sod-07",
+      "cycle": "expenditure",
+      "title": "Accounts Payable Clerk Printing & Signing Vendor Checks",
+      "scenario": "After matching the vendor invoice to the PO and receiving report, the Accounts Payable clerk creates the disbursement voucher and prints signed checks on the check-signing machine located in the AP office.",
+      "isViolation": true,
+      "conflictingUnits": ["Accounts Payable (Controller)", "Cashier (Treasurer)"],
+      "risk": "Theft of cash via fictitious vendor invoices or duplicate disbursements with no independent check review.",
+      "fix": "Separate the check-writing function (Cashier under Treasurer) from Accounts Payable (under Controller), lock blank checks/signing machines, and require a complete voucher package before payment.",
+      "slideRef": "13-75, 13-82, 13-87"
+    },
+    {
+      "id": "sod-08",
+      "cycle": "expenditure",
+      "title": "Receiving Clerk Also Managing Inventory Stores",
+      "scenario": "At a mid-sized plant, the same employee accepts vendor truck deliveries on the dock, completes the receiving report, and moves the items into locked Inventory Stores where they control the keys.",
+      "isViolation": true,
+      "conflictingUnits": ["Receiving", "Inventory Stores"],
+      "risk": "Theft of inventory — the employee can under-report or over-report receipts and steal stock without a documented handoff check.",
+      "fix": "Enforce segregation of duties between receiving and custody of inventory, restrict physical access to inventory stores, and document every transfer between receiving and inventory employees.",
+      "slideRef": "13-67, 13-73, 13-74"
+    },
+    {
+      "id": "sod-09",
+      "cycle": "expenditure",
+      "title": "Buyer Adding New Vendors & Approving Invoices",
+      "scenario": "A Purchasing Agent can add new one-time vendors directly into the supplier master file, issue POs to them, and approve their invoices for payment when purchases are under $5,000.",
+      "isViolation": true,
+      "conflictingUnits": ["Purchasing", "Supplier Master Data Maintenance", "Accounts Payable"],
+      "risk": "Kickbacks, purchasing from unauthorized or shell suppliers, and fraudulent payments for goods never received.",
+      "fix": "Restrict access to the supplier master file, configure the ERP to permit POs only to approved suppliers, limit who can create/process one-time suppliers, and keep invoice approval strictly inside Accounts Payable.",
+      "slideRef": "13-63, 13-66, 13-81, 13-88"
+    },
+    {
+      "id": "sod-10",
+      "cycle": "expenditure",
+      "title": "Receiving Clerk Given Full PO Copy with Ordered Quantities",
+      "scenario": "To speed up truck unloading, Purchasing sends Receiving a complete copy of the Purchase Order showing exact quantities ordered so receiving clerks can quickly verify the shipment against the number printed.",
+      "isViolation": true,
+      "conflictingUnits": ["Purchasing (PO Qty Data)", "Receiving (Independent Count)"],
+      "risk": "Mistakes in counting — clerks may rubber-stamp the ordered quantity instead of performing an actual physical count.",
+      "fix": "Use a Blind PO (do not inform receiving employees of quantity ordered), require signatures on receiving reports, and configure the ERP to flag discrepancies exceeding tolerance thresholds.",
+      "slideRef": "13-73, 13-74"
+    },
+    {
+      "id": "sod-11",
+      "cycle": "expenditure",
+      "title": "Cashier Returning Uncancelled Voucher Package to AP",
+      "scenario": "After signing and mailing a check to a vendor, the Cashier leaves the original vendor invoice and supporting documents unmarked and places them back in a shared filing tray accessible to Accounts Payable.",
+      "isViolation": true,
+      "conflictingUnits": ["Cashier (Document Cancellation)", "Accounts Payable (Voucher Preparation)"],
+      "risk": "Duplicate payments — unmarked original invoices can be accidentally or fraudulently resubmitted for a second payment.",
+      "fix": "Enforce policy to pay only from original copies of supplier invoices and require the Cashier to cancel/perforate/stamp PAID on all supporting documents immediately upon payment.",
+      "slideRef": "13-85, 13-86, 13-87"
+    },
+    {
+      "id": "sod-12",
+      "cycle": "expenditure",
+      "title": "Independent Disbursement Voucher Workflow (Proper Setup)",
+      "scenario": "Accounts Payable matches the PO, signed Receiving Report, and original supplier invoice to create a pre-numbered Disbursement Voucher, then sends the voucher package to the Cashier (under the Treasurer) who issues the check and stamps the documents paid.",
+      "isViolation": false,
+      "conflictingUnits": [],
+      "risk": "No SoD violation: invoice approval (Controller → AP) is properly separated from payment issuance (Treasurer → Cashier), supported by three-way matching and document cancellation.",
+      "fix": "Controls are properly designed. Pair with dual signatures above threshold, Positive Pay, and independent bank reconciliation.",
+      "slideRef": "13-78, 13-79, 13-82, 13-87"
+    },
+    {
+      "id": "sod-13",
+      "cycle": "expenditure",
+      "title": "Purchasing Agent Resolving Receiving Exception via Debit Memo (Proper Setup)",
+      "scenario": "When Receiving discovers 15 damaged units on a shipment, the Purchasing Agent negotiates a return with the vendor and prepares a 3-copy Debit Memo sent to the Supplier, Accounts Payable, and Shipping.",
+      "isViolation": false,
+      "conflictingUnits": [],
+      "risk": "No SoD violation: per Slide 13-71, the purchasing agent properly resolves receiving exceptions with suppliers and routes the 3-copy debit memo so AP adjusts the payable and Shipping returns the goods.",
+      "fix": "Controls are operating properly. AP should watch for the supplier's acknowledging Credit Memo to confirm the adjustment.",
+      "slideRef": "13-70, 13-71"
+    },
+    {
+      "id": "sod-14",
+      "cycle": "expenditure",
+      "title": "Expenditure Cashier Reconciling Operating Bank Account",
+      "scenario": "The Cashier under the Treasurer issues vendor EFT payments and checks using a dedicated banking PC, and also reconciles the monthly corporate checking statement against the cash disbursements journal.",
+      "isViolation": true,
+      "conflictingUnits": ["Cashier (Cash Disbursements)", "Independent Bank Reconciler"],
+      "risk": "Theft of cash — unauthorized checks or EFTs can be hidden during reconciliation.",
+      "fix": "Maintain the dedicated banking PC and ACH blocks, but assign monthly bank account reconciliation strictly to someone independent of cash disbursement procedures.",
+      "slideRef": "13-85, 13-87"
+    }
+  ]
+}

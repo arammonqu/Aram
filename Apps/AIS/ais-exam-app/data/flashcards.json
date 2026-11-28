@@ -1,0 +1,509 @@
+{
+  "version": "1.0",
+  "cards": [
+    {
+      "id": "fc-01",
+      "chapter": 12,
+      "category": "Documents",
+      "front": "Sales Order",
+      "back": "Paper or electronic document capturing a customer's order (received in store, mail, phone, website, or field). Key fields: item numbers ordered, quantities, prices, and salesperson.",
+      "example": "Triggers inventory check; approved sales orders notify Shipping, Inventory, and Billing.",
+      "slideRef": "12-12"
+    },
+    {
+      "id": "fc-02",
+      "chapter": 12,
+      "category": "Documents",
+      "front": "Picking Ticket",
+      "back": "Document printed by Sales Order Entry that triggers the warehouse pick-and-pack process. Identifies which products to pick and what quantity; warehouse workers record picked quantities on it.",
+      "example": "Reconciled against sales orders and shipping documents to prevent picking wrong items/quantities.",
+      "slideRef": "12-25"
+    },
+    {
+      "id": "fc-03",
+      "chapter": 12,
+      "category": "Documents",
+      "front": "Packing Slip",
+      "back": "Document produced by the Shipping Department when recording a shipment online. Lists the quantity and description of each item included in the shipment.",
+      "example": "Accompanies the physical shipment to the customer; a copy also goes to Billing & AR.",
+      "slideRef": "12-26"
+    },
+    {
+      "id": "fc-04",
+      "chapter": 12,
+      "category": "Documents",
+      "front": "Bill of Lading (BoL)",
+      "back": "Legal contract that defines responsibility for goods in transit. Identifies: (1) carrier, (2) source, (3) destination, (4) special shipping instructions, and (5) who pays for shipping.",
+      "example": "Accompanies shipment alongside packing slip and freight bill (sometimes doubles as the freight bill).",
+      "slideRef": "12-27"
+    },
+    {
+      "id": "fc-05",
+      "chapter": 12,
+      "category": "Documents",
+      "front": "Sales Invoice",
+      "back": "Basic document created by the Billing Department by combining Shipping info (items/quantities shipped) and Sales info (prices/terms). Notifies the customer of the amount to be paid and where to send payment.",
+      "example": "Debited to the customer's account by Accounts Receivable.",
+      "slideRef": "12-31"
+    },
+    {
+      "id": "fc-06",
+      "chapter": 12,
+      "category": "Documents",
+      "front": "Remittance Advice",
+      "back": "Turnaround document used in the open-invoice method: one of the two invoice copies sent to the customer, which the customer returns with payment so AR can credit the exact invoice.",
+      "example": "Mailroom separates checks (to Cashier) from remittance advices (to AR).",
+      "slideRef": "12-34, 12-41"
+    },
+    {
+      "id": "fc-07",
+      "chapter": 12,
+      "category": "Documents",
+      "front": "Monthly Statement",
+      "back": "Primary billing document under the balance-forward method. Lists all transactions since the last statement and the customer's current balance.",
+      "example": "Also serves as a detective billing control against AR posting errors when mailed to customers.",
+      "slideRef": "12-35, 12-38"
+    },
+    {
+      "id": "fc-08",
+      "chapter": 12,
+      "category": "Documents",
+      "front": "Credit Memo (Revenue Cycle)",
+      "back": "Document authorizing a reduction to a customer's AR balance for sales returns, allowances for damaged goods, or uncollectible write-offs. Must be authorized by the Credit Manager.",
+      "example": "ERP should block credit memos unless return documentation or specific management authorization exists.",
+      "slideRef": "12-36, 12-38"
+    },
+    {
+      "id": "fc-09",
+      "chapter": 12,
+      "category": "Documents",
+      "front": "Remittance List",
+      "back": "Listing of all incoming customer payments prepared in the mailroom (by two employees) and forwarded to Accounts Receivable when remittance advices are absent or retained separately.",
+      "example": "Allows AR to post customer credits without ever touching checks or cash.",
+      "slideRef": "12-41, 12-45"
+    },
+    {
+      "id": "fc-10",
+      "chapter": 13,
+      "category": "Documents",
+      "front": "Purchase Requisition",
+      "back": "Internal paper or electronic form requesting goods/services. Identifies requester, delivery location, date needed, item #s/descriptions/quantities/prices, optional suggested supplier, and department/account # to charge.",
+      "example": "Sent by Inventory Control, Production, or departments to a Buyer in Purchasing.",
+      "slideRef": "13-58"
+    },
+    {
+      "id": "fc-11",
+      "chapter": 13,
+      "category": "Documents",
+      "front": "Purchase Order (PO)",
+      "back": "Formal request for a supplier to sell and deliver specified products at specified prices. Acts as BOTH a contract and a promise to pay. Lists supplier, buyer, order/delivery dates, delivery location, shipping method, and item details.",
+      "example": "Copies go to Supplier, Receiving (blind), Accounts Payable, and requesting department.",
+      "slideRef": "13-61"
+    },
+    {
+      "id": "fc-12",
+      "chapter": 13,
+      "category": "Documents",
+      "front": "Blind Purchase Order",
+      "back": "A copy of the Purchase Order sent to the Receiving Department with the ordered quantities intentionally hidden, forcing receiving clerks to physically count delivered goods.",
+      "example": "Key control against 'Mistakes in counting' on Slide 13-74 ('Do not inform receiving employees about quantity ordered').",
+      "slideRef": "13-74"
+    },
+    {
+      "id": "fc-13",
+      "chapter": 13,
+      "category": "Documents",
+      "front": "Receiving Report",
+      "back": "Primary document of the Receiving activity. Records date received, shipper, supplier, PO number, item #/description/unit of measure/quantity, plus space for receiver/inspector signature and comments.",
+      "example": "Matched by Accounts Payable against the PO and supplier invoice before authorizing payment.",
+      "slideRef": "13-70"
+    },
+    {
+      "id": "fc-14",
+      "chapter": 13,
+      "category": "Documents",
+      "front": "Debit Memo (Expenditure Cycle)",
+      "back": "Prepared when goods are damaged or inferior and supplier agrees to a return or discount. 3 copies: (1) Supplier (returns Credit Memo), (2) Accounts Payable (adjusts payable), (3) Shipping (accompanies returned goods).",
+      "example": "Initiated after the Purchasing Agent resolves the exception with the supplier.",
+      "slideRef": "13-71"
+    },
+    {
+      "id": "fc-15",
+      "chapter": 13,
+      "category": "Documents",
+      "front": "Disbursement Voucher",
+      "back": "Document created in a Voucher System when supplier invoices are approved. Identifies the supplier, lists outstanding invoices, and states the net amount payable after discounts and allowances.",
+      "example": "Pre-numbered to simplify audit trail and allows paying multiple invoices with one check.",
+      "slideRef": "13-78, 13-79"
+    },
+    {
+      "id": "fc-16",
+      "chapter": 13,
+      "category": "Documents",
+      "front": "Voucher Package",
+      "back": "Complete set of supporting documents sent to the Cashier: Vendor Invoice + Purchase Order + Receiving Report (plus Disbursement Voucher in a voucher system). Authorizes issuing a check or EFT.",
+      "example": "All documents in the voucher package must be cancelled/stamped PAID upon disbursement to stop duplicate payments.",
+      "slideRef": "13-82, 13-86"
+    },
+    {
+      "id": "fc-17",
+      "chapter": 12,
+      "category": "Acronyms & IT",
+      "front": "Choiceboards",
+      "back": "Interactive online IT tools allowing customers to customize their own orders during Sales Order Entry, improving both efficiency and effectiveness.",
+      "example": "Configuring custom laptop specs or product bundles on a vendor website.",
+      "slideRef": "12-13"
+    },
+    {
+      "id": "fc-18",
+      "chapter": 12,
+      "category": "Acronyms & IT",
+      "front": "CRM (Customer Relationship Management)",
+      "back": "Information systems that organize customer data to enable efficient, personalized service and reveal customer needs/business practices so staff can proactively prompt reorders.",
+      "example": "Primary control against the Sales Order threat 'Loss of customers'.",
+      "slideRef": "12-18, 12-21"
+    },
+    {
+      "id": "fc-19",
+      "chapter": 12,
+      "category": "Acronyms & IT",
+      "front": "RFID (Radio Frequency Identification)",
+      "back": "Wireless tagging technology used in both Shipping and Receiving to improve inventory accuracy, automate data entry, deter theft, and identify shipping delays.",
+      "example": "Used alongside bar-codes to reduce picking errors, counting mistakes, and inventory stockouts.",
+      "slideRef": "12-21, 12-29, 13-65, 13-72, 13-74"
+    },
+    {
+      "id": "fc-20",
+      "chapter": 12,
+      "category": "Acronyms & IT",
+      "front": "Lockbox Arrangement",
+      "back": "Cash collection method where customers mail payments directly to a bank P.O. box. The bank deposits funds immediately and forwards remittance advices, an electronic list, and copies of checks to the company.",
+      "example": "Reduces mail/deposit float and minimizes employee contact with checks.",
+      "slideRef": "12-41, 12-45"
+    },
+    {
+      "id": "fc-21",
+      "chapter": 12,
+      "category": "Acronyms & IT",
+      "front": "Electronic Lockbox",
+      "back": "Enhanced lockbox where the bank receives and scans incoming checks and immediately transmits electronic notification containing the customer account number and amount remitted.",
+      "example": "Accelerates AR updating compared to waiting for mailed paper remittance advices.",
+      "slideRef": "12-42"
+    },
+    {
+      "id": "fc-22",
+      "chapter": 12,
+      "category": "Acronyms & IT",
+      "front": "EFT / ACH (Electronic Funds Transfer / Automated Clearing House)",
+      "back": "Customers send payments electronically to the company's bank via the ACH network, eliminating mailing delays. Limitation: some banks lack both EDI and EFT capabilities, delaying timely AR crediting.",
+      "example": "FEDI solves the bank EDI/EFT separation gap.",
+      "slideRef": "12-42"
+    },
+    {
+      "id": "fc-23",
+      "chapter": 12,
+      "category": "Acronyms & IT",
+      "front": "FEDI (Financial Electronic Data Interchange)",
+      "back": "Integrates EFT with EDI so remittance data and funds transfer instructions travel simultaneously. Requires BOTH buyer and seller to use EDI-capable banks. Used in both Cash Collections and Cash Disbursements.",
+      "example": "Eliminates the lag between receiving bank funds and knowing which customer invoice to credit.",
+      "slideRef": "12-43, 13-84"
+    },
+    {
+      "id": "fc-24",
+      "chapter": 12,
+      "category": "Acronyms & IT",
+      "front": "Credit / Procurement Cards (Revenue Acceptance)",
+      "back": "Accepting customer credit or procurement cards speeds cash collection because issuers usually transfer funds within 2 days, at a typical merchant fee of 2–4% of gross sales price.",
+      "example": "Balances faster cash flow against transaction fee cost.",
+      "slideRef": "12-43"
+    },
+    {
+      "id": "fc-25",
+      "chapter": 13,
+      "category": "Acronyms & IT",
+      "front": "EOQ (Economic Order Quantity)",
+      "back": "Traditional inventory control method aimed at keeping enough stock so production isn't interrupted. Calculates optimal order size by minimizing Ordering + Carrying + Stockout costs, plus the reorder point.",
+      "example": "Contrasts with MRP (forecast-driven) and JIT (actual-sales-driven).",
+      "slideRef": "13-54, 13-56"
+    },
+    {
+      "id": "fc-26",
+      "chapter": 13,
+      "category": "Acronyms & IT",
+      "front": "MRP (Materials Requirements Planning)",
+      "back": "Inventory control method that seeks to reduce inventory levels by improving the accuracy of forecasting techniques and carefully scheduling production and purchasing around that forecast.",
+      "example": "Push-style scheduling around demand forecasts, sitting between EOQ and JIT.",
+      "slideRef": "13-54, 13-57"
+    },
+    {
+      "id": "fc-27",
+      "chapter": 13,
+      "category": "Acronyms & IT",
+      "front": "JIT (Just-In-Time Inventory)",
+      "back": "Inventory system that minimizes or eliminates stock by purchasing or producing ONLY in response to actual (not forecasted) sales, using frequent, small deliveries straight to the production location.",
+      "example": "Makes supplier dependability and ISO 9000 quality certification critical because late/defective parts halt production.",
+      "slideRef": "13-54, 13-57, 13-59"
+    },
+    {
+      "id": "fc-28",
+      "chapter": 13,
+      "category": "Acronyms & IT",
+      "front": "ISO 9000 Certification",
+      "back": "International quality certification recognizing that a supplier maintains adequate quality control processes. Vital during supplier selection, especially for JIT environments.",
+      "example": "Listed as an explicit Ordering control against 'Unreliable suppliers'.",
+      "slideRef": "13-59, 13-66"
+    },
+    {
+      "id": "fc-29",
+      "chapter": 13,
+      "category": "Acronyms & IT",
+      "front": "EDI (Electronic Data Interchange)",
+      "back": "Computer-to-computer exchange of standard business documents (POs, invoices) to cut PO processing costs and speed invoice submission. Requires EDI-specific controls: access, order review, encryption, and policy.",
+      "example": "Major cost driver in purchasing is number of POs processed; EDI cuts PO cost sharply.",
+      "slideRef": "13-62, 13-66, 13-84"
+    },
+    {
+      "id": "fc-30",
+      "chapter": 13,
+      "category": "Acronyms & IT",
+      "front": "VMI (Vendor-Managed Inventory)",
+      "back": "IT-enabled purchasing arrangement where suppliers access buyer sales/inventory data and take responsibility for replenishing stock automatically, slashing the number of purchase orders processed.",
+      "example": "One of 4 IT tools on Slide 13-62 alongside EDI, reverse auctions, and pre-award audits.",
+      "slideRef": "13-62"
+    },
+    {
+      "id": "fc-31",
+      "chapter": 13,
+      "category": "Acronyms & IT",
+      "front": "Reverse Auctions & Pre-Award Audits",
+      "back": "Reverse auctions let competing suppliers bid prices downward to win a contract; pre-award audits verify supplier pricing/bids before awarding major contracts. Both cut purchasing time and cost.",
+      "example": "Helps prevent inflated prices on large procurements.",
+      "slideRef": "13-62"
+    },
+    {
+      "id": "fc-32",
+      "chapter": 13,
+      "category": "Acronyms & IT",
+      "front": "ERS (Evaluated Receipt Settlement)",
+      "back": "Invoiceless payment method: eliminates vendor invoices by matching the PO directly with the Receiving Report and computing Amount Owed = Qty Received (Receiving Report) × Unit Price (PO).",
+      "example": "Eliminates invoice errors and speeds cash disbursements.",
+      "slideRef": "13-81, 13-84"
+    },
+    {
+      "id": "fc-33",
+      "chapter": 13,
+      "category": "Acronyms & IT",
+      "front": "Procurement Cards (P-Cards) & Corporate Travel Cards",
+      "back": "P-cards streamline non-inventory purchases (requiring detailed receipts as a control); corporate credit cards paired with electronic forms streamline travel expenses while controlling unauthorized reimbursements.",
+      "example": "Listed on Slides 13-81, 13-84, and 13-86.",
+      "slideRef": "13-81, 13-84, 13-86"
+    },
+    {
+      "id": "fc-34",
+      "chapter": 13,
+      "category": "Acronyms & IT",
+      "front": "Positive Pay",
+      "back": "Bank arrangement where the company sends a list of all authorized checks (numbers, payees, amounts) to the bank; the bank only honors checks matching the list. Key control against check alteration.",
+      "example": "Paired with check protection machines and special inks/papers on Slide 13-88.",
+      "slideRef": "13-88"
+    },
+    {
+      "id": "fc-35",
+      "chapter": 13,
+      "category": "Acronyms & IT",
+      "front": "ACH Blocks & Dedicated Banking PC",
+      "back": "Cash disbursement controls against EFT/online theft: place ACH blocks on bank accounts not used for payments, and dedicate a separate computer and browser exclusively to online banking.",
+      "example": "Prevents malware or unauthorized ACH debits from draining non-disbursement bank accounts.",
+      "slideRef": "13-87"
+    },
+    {
+      "id": "fc-36",
+      "chapter": 12,
+      "category": "Methods & Comparisons",
+      "front": "General vs. Specific Credit Authorization",
+      "back": "General Authorization: existing customers within credit limit and no past-due balances (checked in master file by Sales Order clerk). Specific Authorization: new customers, past-due accounts, or over-limit orders (approved by Credit Manager under Treasurer).",
+      "example": "Prevents uncollectible accounts without slowing down routine repeat orders.",
+      "slideRef": "12-14, 12-15"
+    },
+    {
+      "id": "fc-37",
+      "chapter": 12,
+      "category": "Methods & Comparisons",
+      "front": "Open-Invoice vs. Balance-Forward AR Methods",
+      "back": "Open-Invoice: pay per invoice using remittance advice turnaround doc; enables early-payment discounts & uniform cash flow, but more complex. Balance-Forward: pay per monthly statement; cheaper/more efficient and convenient for customers.",
+      "example": "Utilities and credit cards typically use balance-forward; B2B wholesalers often use open-invoice.",
+      "slideRef": "12-33, 12-34, 12-35"
+    },
+    {
+      "id": "fc-38",
+      "chapter": 12,
+      "category": "Methods & Comparisons",
+      "front": "Quantity Available vs. Quantity-on-Hand Updates",
+      "back": "Sales Order Entry checks qty on hand, qty committed, and qty on order, then updates QUANTITY AVAILABLE upon approving an order. Shipping updates QUANTITY-ON-HAND when items actually leave the dock.",
+      "example": "Classic exam trap: don't confuse which activity updates quantity available vs. quantity-on-hand!",
+      "slideRef": "12-16, 12-17, 12-26"
+    },
+    {
+      "id": "fc-39",
+      "chapter": 13,
+      "category": "Methods & Comparisons",
+      "front": "Non-Voucher vs. Voucher AP Systems",
+      "back": "Non-Voucher: approved invoices posted to supplier AP file → open-invoice file → paid-invoice file. Voucher System: creates pre-numbered Disbursement Voucher summarizing multiple invoices net of discounts (fewer checks, better audit trail, separates approval & payment).",
+      "example": "One check can settle five invoices from the same vendor under a Voucher System.",
+      "slideRef": "13-77, 13-78, 13-79"
+    },
+    {
+      "id": "fc-40",
+      "chapter": 13,
+      "category": "Methods & Comparisons",
+      "front": "Evaluating Purchasing: Purchase Price vs. Total Cost",
+      "back": "Purchasing should be evaluated and rewarded on minimizing TOTAL COSTS — including purchase prices, rework and scrap costs, and delivery performance — not merely the lowest sticker price.",
+      "example": "Rewarding buyers only on lowest unit price incentivizes buying inferior-quality materials.",
+      "slideRef": "13-60, 13-66"
+    },
+    {
+      "id": "fc-41",
+      "chapter": 13,
+      "category": "Methods & Comparisons",
+      "front": "Imprest Petty Cash Fund & Surprise Audits",
+      "back": "Petty cash is maintained at a fixed balance (cash + receipts always equal the fixed imprest amount) and replenished only upon presenting receipts, paired with surprise audits to deter cash theft.",
+      "example": "Cash disbursement theft control on Slide 13-88.",
+      "slideRef": "13-88"
+    },
+    {
+      "id": "fc-42",
+      "chapter": 13,
+      "category": "Methods & Comparisons",
+      "front": "Freight Audits (Receiving IT/Control)",
+      "back": "Audits of shipping/freight charges that identify opportunities to cut freight costs and ensure suppliers are not billing the buyer for transportation costs the supplier agreed to assume.",
+      "example": "Also paired in AP with verifying freight bills and using approved delivery channels.",
+      "slideRef": "13-72, 13-81"
+    },
+    {
+      "id": "fc-43",
+      "chapter": 12,
+      "category": "Roles & Reporting",
+      "front": "Sales Order Department & Customer Service — Reporting Line",
+      "back": "Both Sales Order and Customer Service report to the VP of Marketing (under the CEO). Sales Order takes orders and checks general credit/inventory; Customer Service handles inquiries via CRM.",
+      "example": "Must NEVER override specific credit limits or authorize credit memos.",
+      "slideRef": "12-9, 12-10, 12-18"
+    },
+    {
+      "id": "fc-44",
+      "chapter": 12,
+      "category": "Roles & Reporting",
+      "front": "Warehouse & Shipping — Reporting Line & Role",
+      "back": "Both Warehouse (picks orders) and Shipping (packs and ships orders) hold CUSTODY of inventory and report to the VP of Manufacturing.",
+      "example": "Must be segregated from Billing to prevent unbilled shipments.",
+      "slideRef": "12-23, 12-24"
+    },
+    {
+      "id": "fc-45",
+      "chapter": 12,
+      "category": "Roles & Reporting",
+      "front": "Billing Dept. & Accounts Receivable — Reporting Line & Role",
+      "back": "Both Billing and Accounts Receivable perform RECORDING functions and report to the Controller (under the CFO). AR debits invoices and credits payments — and must NEVER touch cash or checks.",
+      "example": "Segregated from Treasurer's Cashier and Credit Manager.",
+      "slideRef": "12-32, 12-33, 12-39"
+    },
+    {
+      "id": "fc-46",
+      "chapter": 12,
+      "category": "Roles & Reporting",
+      "front": "Credit Manager & Cashier — Reporting Line & Role",
+      "back": "Both Credit Manager (specific credit approval, returns, damaged-goods allowances, write-offs) and Cashier (handles customer remittances & bank deposits) report to the Treasurer (under the CFO).",
+      "example": "Even though both report to Treasurer, cash handling is segregated from credit functions too (Slide 12-45).",
+      "slideRef": "12-10, 12-15, 12-36, 12-39, 12-40, 12-45"
+    },
+    {
+      "id": "fc-47",
+      "chapter": 13,
+      "category": "Roles & Reporting",
+      "front": "Purchasing Department (Buyer) — Reporting Line & Role",
+      "back": "In manufacturing companies, Purchasing reports to the VP of Manufacturing. Selects approved suppliers, issues Purchase Orders, and resolves receiving exceptions with suppliers.",
+      "example": "Evaluated on total cost including rework/scrap; subject to gift training, conflict disclosures, and job rotation.",
+      "slideRef": "13-55, 13-59, 13-71"
+    },
+    {
+      "id": "fc-48",
+      "chapter": 13,
+      "category": "Roles & Reporting",
+      "front": "Receiving & Inventory Stores — Reporting Line & Role",
+      "back": "Both normally report to the Warehouse Manager, who reports to the VP of Manufacturing. Receiving verifies valid POs and counts/inspects deliveries; Inventory Stores holds physical custody. Must be segregated from each other!",
+      "example": "All transfers between Receiving and Inventory Stores must be documented.",
+      "slideRef": "13-67, 13-68, 13-74"
+    },
+    {
+      "id": "fc-49",
+      "chapter": 13,
+      "category": "Roles & Reporting",
+      "front": "Accounts Payable — Reporting Line & Role",
+      "back": "Reports to the Controller (under the CFO). Objective: authorize payment ONLY for goods/services ordered (PO) and actually received (Receiving Report). Must be separated from check writing.",
+      "example": "Assembles the voucher package and posts payables reconciled to the GL control account.",
+      "slideRef": "13-75, 13-76, 13-77, 13-87"
+    },
+    {
+      "id": "fc-50",
+      "chapter": 13,
+      "category": "Roles & Reporting",
+      "front": "Expenditure Cashier — Reporting Line & Role",
+      "back": "Reports to the Treasurer (under the CFO). Receives the approved voucher package, issues checks/EFTs to vendors, cancels supporting documents, secures blank checks, and accounts for check sequence.",
+      "example": "Separated from AP invoice approval and independent bank reconciliation.",
+      "slideRef": "13-82, 13-83, 13-87"
+    },
+    {
+      "id": "fc-51",
+      "chapter": 12,
+      "category": "Key Exceptions",
+      "front": "Back Order Routing: Manufacturing vs. Retail",
+      "back": "When inventory is insufficient to fill a customer's sales order, initiate a back order: Manufacturing companies notify the PRODUCTION department; Retail companies notify the PURCHASING department.",
+      "example": "Links Revenue Cycle directly to Production Cycle or Expenditure Cycle.",
+      "slideRef": "12-17"
+    },
+    {
+      "id": "fc-52",
+      "chapter": 12,
+      "category": "Key Exceptions",
+      "front": "AR Exception Procedures (Returns, Allowances, Write-Offs)",
+      "back": "Customer account adjustments for returns, allowances for damaged goods, and write-offs as uncollectible are handled by the Credit Manager — NOT AR or Sales Order Entry.",
+      "example": "System blocks credit memos without return documentation or specific management authorization.",
+      "slideRef": "12-36, 12-38"
+    },
+    {
+      "id": "fc-53",
+      "chapter": 13,
+      "category": "Key Exceptions",
+      "front": "Three Receiving Exceptions & Resolution",
+      "back": "Exceptions: (1) quantity differs from ordered, (2) damaged goods, (3) inferior quality. Resolved by the Purchasing Agent with the supplier; damaged/inferior goods trigger a 3-copy Debit Memo (Supplier, AP, Shipping).",
+      "example": "Supplier sends back a Credit Memo acknowledging the Debit Memo.",
+      "slideRef": "13-70, 13-71"
+    },
+    {
+      "id": "fc-54",
+      "chapter": 13,
+      "category": "Key Exceptions",
+      "front": "AP Legal Obligation vs. Payment Timing Gap",
+      "back": "The legal obligation to pay arises WHEN GOODS ARE RECEIVED, yet most companies record/pay only after receiving and approving the supplier invoice — requiring adjusting entries at fiscal period-end.",
+      "example": "Goods received Dec 30 with invoice arriving Jan 4 require an accrual adjusting entry at year-end.",
+      "slideRef": "13-75"
+    },
+    {
+      "id": "fc-55",
+      "chapter": 13,
+      "category": "Key Exceptions",
+      "front": "Kickbacks (Ordering Threat No. 6)",
+      "back": "Gifts from suppliers to purchasing agents to influence supplier selection. Causes inflated prices, unneeded purchases, and inferior quality. Controls: financial/personal interest disclosures, gift-response training, job rotation & mandatory vacations, supplier audits.",
+      "example": "Spotlighted on Slide 13-64 because it triggers three other ordering threats simultaneously.",
+      "slideRef": "13-64, 13-66"
+    },
+    {
+      "id": "fc-56",
+      "chapter": 13,
+      "category": "Key Exceptions",
+      "front": "Preventing Duplicate Payments",
+      "back": "Three exact controls on Slides 13-86/13-87: (1) Require a complete voucher package for all payments, (2) Pay ONLY from original copies of supplier invoices, and (3) Cancel all supporting documents when payment is made.",
+      "example": "Cancelling/stamping PAID prevents the same original invoice from being paid twice.",
+      "slideRef": "13-85, 13-86, 13-87"
+    }
+  ]
+}

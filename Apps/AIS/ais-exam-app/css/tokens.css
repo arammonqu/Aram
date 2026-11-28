@@ -1,0 +1,177 @@
+/* ==========================================================================
+   Design Tokens — AIS Exam & Study App (Chapters 12 & 13)
+   Inspired by Pearson AIS Slide Theme — Accessible Light & Dark Modes
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-sans-ar: "Segoe UI", Tahoma, "Noto Sans Arabic", "Geeza Pro", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+  /* Type scale */
+  --fs-root: 16px;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --lh-tight: 1.25;
+  --lh-normal: 1.55;
+  --lh-relaxed: 1.7;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 999px;
+
+  /* Layout dimensions */
+  --sidebar-width: 256px;
+  --topbar-height: 58px;
+  --bottomnav-height: 64px;
+  --content-max: 860px;
+  --content-wide: 1120px;
+
+  /* Z-index layers */
+  --z-sticky: 20;
+  --z-nav: 30;
+  --z-drawer-backdrop: 45;
+  --z-drawer: 50;
+  --z-modal-backdrop: 60;
+  --z-modal: 70;
+  --z-toast: 80;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-med: 240ms;
+  --dur-slow: 360ms;
+
+  /* Light Mode Palette */
+  --color-navy: #0B2239;
+  --color-navy-soft: #133454;
+  --color-accent: #1D6FA5;
+  --color-accent-hover: #155785;
+  --color-accent-soft: #E0F2FE;
+  --color-accent-border: #BAE6FD;
+  --color-accent-text: #0C4A6E;
+
+  --color-bg: #F4F7FA;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #EEF3F8;
+  --color-surface-hover: #E6EEF6;
+  --color-border: #D4DFE9;
+  --color-border-strong: #B6C6D6;
+
+  --color-text: #1E293B;
+  --color-text-strong: #0B2239;
+  --color-text-muted: #52637A;
+  --color-text-on-accent: #FFFFFF;
+  --color-text-on-navy: #F8FAFC;
+
+  /* Semantic Status Colors */
+  --color-correct: #15803D;
+  --color-correct-bg: #DCFCE7;
+  --color-correct-border: #86EFAC;
+  --color-correct-text: #14532D;
+
+  --color-incorrect: #B91C1C;
+  --color-incorrect-bg: #FEE2E2;
+  --color-incorrect-border: #FCA5A5;
+  --color-incorrect-text: #7F1D1D;
+
+  --color-warning: #B45309;
+  --color-warning-bg: #FEF3C7;
+  --color-warning-border: #FCD34D;
+  --color-warning-text: #78350F;
+
+  --color-purple: #6D28D9;
+  --color-purple-bg: #EDE9FE;
+  --color-purple-border: #C4B5FD;
+
+  /* Chapter Badges */
+  --ch12-color: #1D6FA5;
+  --ch12-bg: #E0F2FE;
+  --ch13-color: #0F766E;
+  --ch13-bg: #CCFBF1;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(11, 34, 57, 0.06);
+  --shadow-sm: 0 2px 6px rgba(11, 34, 57, 0.07), 0 1px 2px rgba(11, 34, 57, 0.05);
+  --shadow-md: 0 6px 20px rgba(11, 34, 57, 0.10), 0 2px 6px rgba(11, 34, 57, 0.06);
+  --shadow-lg: 0 16px 40px rgba(11, 34, 57, 0.18);
+  --focus-ring: 0 0 0 3px rgba(29, 111, 165, 0.38);
+}
+
+/* Font scale overrides */
+html[data-font-scale="sm"] { --fs-root: 14.5px; }
+html[data-font-scale="md"] { --fs-root: 16px; }
+html[data-font-scale="lg"] { --fs-root: 17.5px; }
+html[data-font-scale="xl"] { --fs-root: 19px; }
+
+/* Dark Mode Palette */
+html[data-theme="dark"] {
+  --color-navy: #0D192B;
+  --color-navy-soft: #162844;
+  --color-accent: #38BDF8;
+  --color-accent-hover: #7DD3FC;
+  --color-accent-soft: rgba(56, 189, 248, 0.15);
+  --color-accent-border: rgba(56, 189, 248, 0.35);
+  --color-accent-text: #BAE6FD;
+
+  --color-bg: #0B1320;
+  --color-surface: #132033;
+  --color-surface-subtle: #1A2B44;
+  --color-surface-hover: #213654;
+  --color-border: #273D5C;
+  --color-border-strong: #37537A;
+
+  --color-text: #E2E8F0;
+  --color-text-strong: #F8FAFC;
+  --color-text-muted: #94A3B8;
+  --color-text-on-accent: #071524;
+  --color-text-on-navy: #F1F5F9;
+
+  --color-correct: #4ADE80;
+  --color-correct-bg: rgba(21, 128, 61, 0.22);
+  --color-correct-border: rgba(74, 222, 128, 0.45);
+  --color-correct-text: #BBF7D0;
+
+  --color-incorrect: #F87171;
+  --color-incorrect-bg: rgba(185, 28, 28, 0.24);
+  --color-incorrect-border: rgba(248, 113, 113, 0.45);
+  --color-incorrect-text: #FECACA;
+
+  --color-warning: #FBBF24;
+  --color-warning-bg: rgba(217, 119, 6, 0.22);
+  --color-warning-border: rgba(251, 191, 36, 0.45);
+  --color-warning-text: #FDE68A;
+
+  --color-purple: #C4B5FD;
+  --color-purple-bg: rgba(109, 40, 217, 0.24);
+  --color-purple-border: rgba(196, 181, 253, 0.4);
+
+  --ch12-color: #7DD3FC;
+  --ch12-bg: rgba(56, 189, 248, 0.16);
+  --ch13-color: #5EEAD4;
+  --ch13-bg: rgba(20, 184, 166, 0.18);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.56);
+  --focus-ring: 0 0 0 3px rgba(56, 189, 248, 0.45);
+}

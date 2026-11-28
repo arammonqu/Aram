@@ -1,0 +1,5044 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "ch12-ov-01",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "What is the primary objective of the Revenue Cycle?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Minimize the total cost of acquiring and maintaining inventories and services"
+        },
+        {
+          "id": "b",
+          "text": "Provide the right product in the right place at the right time for the right price"
+        },
+        {
+          "id": "c",
+          "text": "Maximize unit sales volume regardless of credit risk"
+        },
+        {
+          "id": "d",
+          "text": "Eliminate all inventory carrying costs using Just-in-Time delivery"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Provide the right product in the right place at the right time for the right price",
+      "explanation": "Slide 12-4 explicitly defines the primary objective of the Revenue Cycle as providing the right product, in the right place, at the right time, for the right price.",
+      "distractorNotes": {
+        "a": "Minimizing total cost of acquiring/maintaining inventory and services is the primary objective of the Expenditure Cycle (Slide 13-49).",
+        "c": "Ignoring credit risk violates core sales order credit controls (Slides 12-14, 12-20).",
+        "d": "JIT is an Expenditure Cycle inventory control method (Slide 13-57)."
+      },
+      "studyTip": "Think of the 4 'Rights' for Revenue: Right Product, Right Place, Right Time, Right Price.",
+      "slideRef": "12-4",
+      "tags": [
+        "overview",
+        "objectives"
+      ]
+    },
+    {
+      "id": "ch12-ov-02",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "In the Revenue Cycle, the primary external exchange of information occurs with which party?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Suppliers (vendors)"
+        },
+        {
+          "id": "b",
+          "text": "Customers"
+        },
+        {
+          "id": "c",
+          "text": "External auditors"
+        },
+        {
+          "id": "d",
+          "text": "Production supervisors"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Customers",
+      "explanation": "Customers are the primary external trading partner of the Revenue Cycle, sending inquiries, orders, and payments and receiving responses, goods, and invoices.",
+      "distractorNotes": {
+        "a": "Suppliers/vendors are the primary external exchange in the Expenditure Cycle (Slide 13-50).",
+        "c": "External auditors review controls periodically rather than transacting operationally.",
+        "d": "Production is an internal accounting cycle, not an external entity."
+      },
+      "studyTip": "Revenue Cycle ↔ Customers; Expenditure Cycle ↔ Vendors/Suppliers.",
+      "slideRef": "12-3, 12-4",
+      "tags": [
+        "overview",
+        "external-exchange"
+      ]
+    },
+    {
+      "id": "ch12-ov-03",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Why does sales transaction information flow from the Revenue Cycle to the Human Resources / Payroll Cycle?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To schedule warehouse overtime shifts"
+        },
+        {
+          "id": "b",
+          "text": "To calculate sales commissions and bonuses"
+        },
+        {
+          "id": "c",
+          "text": "To approve specific credit limits for new customers"
+        },
+        {
+          "id": "d",
+          "text": "To initiate back orders with raw-material vendors"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "To calculate sales commissions and bonuses",
+      "explanation": "Slide 12-5 notes that the HR/Payroll cycle uses information about sales from the Revenue Cycle specifically to calculate commissions and bonuses.",
+      "distractorNotes": {
+        "a": "Overtime scheduling is not the inter-cycle flow shown on Slides 12-3 and 12-5.",
+        "c": "Credit approval is done internally by Sales Order or the Credit Manager (Slide 12-15).",
+        "d": "Back orders flow to the Expenditure and Production cycles, not HR/Payroll (Slide 12-5)."
+      },
+      "studyTip": "Remember the 3 inter-cycle flows on Slide 12-5: Expenditure/Production (inventory/back orders), HR/Payroll (commissions/bonuses), GL/Reporting (financial statements).",
+      "slideRef": "12-3, 12-5",
+      "tags": [
+        "overview",
+        "inter-cycle"
+      ]
+    },
+    {
+      "id": "ch12-ov-04",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Which sequence accurately lists the four basic activities of the Revenue Cycle in order?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Billing → Sales Order Entry → Shipping → Cash Collections"
+        },
+        {
+          "id": "b",
+          "text": "Sales Order Entry → Shipping → Billing → Cash Collections"
+        },
+        {
+          "id": "c",
+          "text": "Sales Order Entry → Billing → Shipping → Cash Collections"
+        },
+        {
+          "id": "d",
+          "text": "Ordering → Receiving → Approving Invoices → Cash Disbursements"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Sales Order Entry → Shipping → Billing → Cash Collections",
+      "explanation": "Slide 12-6 presents the four sequential Revenue Cycle activities: (1.0) Sales order entry, (2.0) Shipping, (3.0) Billing, and (4.0) Cash collections.",
+      "distractorNotes": {
+        "a": "Billing cannot happen before an order is taken and shipped.",
+        "c": "Goods must be shipped before Billing repackages shipping & sales info to invoice the customer (Slide 12-31).",
+        "d": "Those are the four Expenditure Cycle activities (Slide 13-51)."
+      },
+      "studyTip": "Order → Ship → Bill → Collect!",
+      "slideRef": "12-6",
+      "tags": [
+        "overview",
+        "activities"
+      ]
+    },
+    {
+      "id": "ch12-ov-05",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Select ALL four General Revenue Cycle Threats listed on Slide 12-7.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inaccurate or invalid master data"
+        },
+        {
+          "id": "b",
+          "text": "Unauthorized disclosure of sensitive information"
+        },
+        {
+          "id": "c",
+          "text": "Loss or destruction of master data"
+        },
+        {
+          "id": "d",
+          "text": "Poor performance"
+        },
+        {
+          "id": "e",
+          "text": "Check alteration"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "Inaccurate/invalid master data, Unauthorized disclosure, Loss/destruction of master data, and Poor performance",
+      "explanation": "Slide 12-7 identifies those exact four general threats affecting the entire revenue cycle. Check alteration is an Expenditure Cycle Cash Disbursements threat (Slide 13-85).",
+      "studyTip": "The exact same 4 general threats appear in Chapter 13 on Slide 13-52!",
+      "slideRef": "12-7",
+      "tags": [
+        "general-threats",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch12-ov-06",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Which of the following are General Revenue Cycle Controls specifically addressing 'Unauthorized disclosure of sensitive information'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Access controls"
+        },
+        {
+          "id": "b",
+          "text": "Encryption"
+        },
+        {
+          "id": "c",
+          "text": "Managerial reports"
+        },
+        {
+          "id": "d",
+          "text": "Backup and disaster recovery procedures"
+        }
+      ],
+      "correct": [
+        "a",
+        "b"
+      ],
+      "answerSummary": "Access controls and Encryption",
+      "explanation": "On Slide 12-8, Access controls and Encryption mitigate unauthorized disclosure of sensitive information. Managerial reports address poor performance, and backup/disaster recovery addresses loss or destruction of master data.",
+      "studyTip": "Disclosure = Access controls + Encryption. Loss/Destruction = Backup & Disaster Recovery.",
+      "slideRef": "12-7, 12-8",
+      "tags": [
+        "general-controls",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch12-ov-07",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Which General Revenue Cycle Control directly addresses the threat of 'Poor performance'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Encryption"
+        },
+        {
+          "id": "b",
+          "text": "Managerial reports"
+        },
+        {
+          "id": "c",
+          "text": "Restrictive endorsement of checks"
+        },
+        {
+          "id": "d",
+          "text": "Backup and disaster recovery procedures"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Managerial reports",
+      "explanation": "Managerial reports give supervisors visibility into cycle efficiency, sales metrics, and operational bottlenecks to detect and correct poor performance.",
+      "distractorNotes": {
+        "a": "Encryption prevents unauthorized disclosure of sensitive data (Slide 12-8).",
+        "c": "Restrictive endorsement is a Cash Collections control against cash theft (Slide 12-45).",
+        "d": "Backup and disaster recovery counters loss or destruction of master data (Slide 12-8)."
+      },
+      "studyTip": "Poor performance → Managerial reports.",
+      "slideRef": "12-7, 12-8",
+      "tags": [
+        "general-controls"
+      ]
+    },
+    {
+      "id": "ch12-ov-08",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "tf",
+      "difficulty": "easy",
+      "prompt": "True or False: In the Revenue Cycle context diagram (Slide 12-3), the Carrier receives both the Packing Slip and the Bill of Lading from the Revenue Cycle and delivers them to the Customer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "True",
+      "explanation": "Slide 12-3 and Slide 12-6 show 'Bill of Lading' and 'Packing Slip' flowing from the Revenue Cycle (2.0 Shipping) to the Carrier and onward to the Customer.",
+      "studyTip": "Invoices go directly from Billing to the Customer; Packing Slip & BoL travel with the Carrier.",
+      "slideRef": "12-3, 12-6",
+      "tags": [
+        "overview",
+        "dfd"
+      ]
+    },
+    {
+      "id": "ch12-ov-09",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "According to the Revenue Cycle Level-0 DFD (Slide 12-6), which data store is updated directly by BOTH Billing (3.0) and Cash Collections (4.0)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inventory"
+        },
+        {
+          "id": "b",
+          "text": "Customer"
+        },
+        {
+          "id": "c",
+          "text": "Sales Orders"
+        },
+        {
+          "id": "d",
+          "text": "Cash Receipts"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Customer",
+      "explanation": "Billing (3.0) debits the Customer (AR) data store for invoices, and Cash Collections (4.0) updates the Customer data store to credit customer balances upon payment.",
+      "distractorNotes": {
+        "a": "Inventory is accessed by Sales Order Entry (1.0) and updated by Shipping (2.0).",
+        "c": "Sales Orders is created by 1.0 and updated by 2.0 Shipping.",
+        "d": "Cash Receipts is updated by 4.0 Cash Collections only."
+      },
+      "studyTip": "Billing debits Customer AR; Cash Collections (via remittance data to AR) credits Customer AR.",
+      "slideRef": "12-6, 12-33",
+      "tags": [
+        "dfd",
+        "overview"
+      ]
+    },
+    {
+      "id": "ch12-ov-10",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "An unauthorized clerk edits a customer's price tier in the master file to grant a 40% discount to a friend's company, and nobody notices for six months. Which combination of General Revenue Cycle Controls failed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Encryption and backup/disaster recovery procedures"
+        },
+        {
+          "id": "b",
+          "text": "Restriction of access to master data and review of all changes to master data"
+        },
+        {
+          "id": "c",
+          "text": "Lockbox arrangements and daily cash deposits"
+        },
+        {
+          "id": "d",
+          "text": "Blind purchase orders and three-way matching"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Restriction of access to master data and review of all changes to master data",
+      "explanation": "Restricting access to master data prevents unauthorized edits upfront, while reviewing a report of all changes to master data detects improper modifications immediately.",
+      "distractorNotes": {
+        "a": "Encryption protects confidentiality in transit/storage, and backups recover lost data—neither stops an authorized insider from altering prices.",
+        "c": "Lockboxes and daily deposits protect cash collections, not master pricing records.",
+        "d": "Blind POs and three-way matching are Expenditure Cycle controls."
+      },
+      "studyTip": "Always pair preventive access restriction with detective review of all master-data changes.",
+      "slideRef": "12-7, 12-8",
+      "tags": [
+        "scenario",
+        "general-controls"
+      ]
+    },
+    {
+      "id": "ch12-ov-11",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "On the Revenue Cycle Partial Organization Chart (Slide 12-10), which three senior executives report directly to the CEO?",
+      "options": [
+        {
+          "id": "a",
+          "text": "VP of Marketing, VP of Manufacturing, and CFO"
+        },
+        {
+          "id": "b",
+          "text": "Controller, Treasurer, and VP of Sales"
+        },
+        {
+          "id": "c",
+          "text": "VP of Purchasing, Warehouse Manager, and CFO"
+        },
+        {
+          "id": "d",
+          "text": "Credit Manager, Controller, and VP of Marketing"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "VP of Marketing, VP of Manufacturing, and CFO",
+      "explanation": "Slide 12-10 shows CEO at the top branching into three executives: VP of Marketing (Sales Order, Customer Service), VP of Manufacturing (Warehouse, Shipping), and CFO (Controller and Treasurer).",
+      "distractorNotes": {
+        "b": "Controller and Treasurer report to the CFO, not directly to the CEO.",
+        "c": "Purchasing is in the Expenditure Cycle under VP of Manufacturing (Slide 13-55).",
+        "d": "Credit Manager reports to the Treasurer under the CFO."
+      },
+      "studyTip": "Revenue CEO has 3 branches: Marketing, Manufacturing, CFO. (Expenditure partial chart shows 2: Manufacturing & CFO.)",
+      "slideRef": "12-10",
+      "tags": [
+        "org-chart",
+        "overview"
+      ]
+    },
+    {
+      "id": "ch12-ov-12",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "topic": "Revenue Cycle Overview & General Controls",
+      "type": "short-recall",
+      "difficulty": "medium",
+      "prompt": "List the four General Revenue Cycle Threats and name at least one matching control for each threat.",
+      "options": [],
+      "correct": [],
+      "modelAnswerPoints": [
+        "1. Inaccurate or invalid master data → Data processing integrity controls; restriction of access to master data; review of all changes to master data.",
+        "2. Unauthorized disclosure of sensitive information → Access controls; encryption.",
+        "3. Loss or destruction of master data → Backup and disaster recovery procedures.",
+        "4. Poor performance → Managerial reports."
+      ],
+      "answerSummary": "Master data inaccuracy (integrity/access/change review), Unauthorized disclosure (access/encryption), Data loss (backups/DR), Poor performance (managerial reports).",
+      "explanation": "Slides 12-7 and 12-8 establish these 4 overarching threats and 7 controls that protect the entire Revenue Cycle before diving into activity-specific risks.",
+      "studyTip": "Memorize the acronym D-U-L-P: Data accuracy, Unauthorized disclosure, Loss of data, Poor performance.",
+      "slideRef": "12-7, 12-8",
+      "tags": [
+        "short-recall",
+        "general-threats"
+      ]
+    },
+    {
+      "id": "ch12-ord-01",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "To which executive does the Sales Order Department typically report?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Controller"
+        },
+        {
+          "id": "b",
+          "text": "Treasurer"
+        },
+        {
+          "id": "c",
+          "text": "VP of Marketing"
+        },
+        {
+          "id": "d",
+          "text": "VP of Manufacturing"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "answerSummary": "VP of Marketing",
+      "explanation": "Slides 12-9 and 12-10 place both Sales Order and Customer Service under the VP of Marketing.",
+      "distractorNotes": {
+        "a": "Controller oversees Billing Dept. and Accounts Receivable (Slide 12-32).",
+        "b": "Treasurer oversees Credit Manager and Cashier (Slide 12-40).",
+        "d": "VP of Manufacturing oversees Warehouse and Shipping (Slide 12-24)."
+      },
+      "studyTip": "VP of Marketing = Sales Order + Customer Service.",
+      "slideRef": "12-9, 12-10",
+      "tags": [
+        "org-chart",
+        "sales-order"
+      ]
+    },
+    {
+      "id": "ch12-ord-02",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "multi",
+      "difficulty": "easy",
+      "prompt": "Which four fields are explicitly listed on Slide 12-12 as indicated on a Sales Order (paper or electronic)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Item numbers ordered"
+        },
+        {
+          "id": "b",
+          "text": "Quantities"
+        },
+        {
+          "id": "c",
+          "text": "Prices"
+        },
+        {
+          "id": "d",
+          "text": "Salesperson"
+        },
+        {
+          "id": "e",
+          "text": "Carrier freight charges"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "Item numbers ordered, Quantities, Prices, and Salesperson",
+      "explanation": "Slide 12-12 specifies that a sales order indicates item numbers ordered, quantities, prices, and salesperson (needed for HR/Payroll commissions). Carrier freight terms appear on the Bill of Lading (Slide 12-27).",
+      "studyTip": "Sales Order = Items, Quantities, Prices, Salesperson (needed for commission calculation!).",
+      "slideRef": "12-12",
+      "tags": [
+        "documents",
+        "sales-order",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch12-ord-03",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Which IT tool in Sales Order Entry allows customers to customize their own orders interactively?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Evaluated Receipt Settlement (ERS)"
+        },
+        {
+          "id": "b",
+          "text": "Choiceboards"
+        },
+        {
+          "id": "c",
+          "text": "Reverse auctions"
+        },
+        {
+          "id": "d",
+          "text": "Positive Pay"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Choiceboards",
+      "explanation": "Slide 12-13 highlights three IT improvements in Sales Order Entry: online routing straight to warehouse, sales history to customize solicitations, and choiceboards to customize orders.",
+      "distractorNotes": {
+        "a": "ERS is an Expenditure Cycle invoiceless payment method (Slide 13-81).",
+        "c": "Reverse auctions are an Expenditure Cycle purchasing IT tool (Slide 13-62).",
+        "d": "Positive Pay is a bank check-alteration control in Cash Disbursements (Slide 13-88)."
+      },
+      "studyTip": "Choiceboards = interactive order customization during Sales Order Entry.",
+      "slideRef": "12-13",
+      "tags": [
+        "it",
+        "sales-order"
+      ]
+    },
+    {
+      "id": "ch12-ord-04",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Under what exact condition is 'General authorization' permitted for approving a credit sale?",
+      "options": [
+        {
+          "id": "a",
+          "text": "For any new customer whose first order is under $1,000"
+        },
+        {
+          "id": "b",
+          "text": "For existing customers below their credit limit who do not have past-due balances"
+        },
+        {
+          "id": "c",
+          "text": "For existing customers with small past-due balances if approved by the salesperson"
+        },
+        {
+          "id": "d",
+          "text": "Whenever a customer pays with a procurement card"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "For existing customers below their credit limit who do not have past-due balances",
+      "explanation": "Slide 12-15 states that general authorization applies ONLY to existing customers below their credit limit who don't have past-due balances, verified by checking the customer master file.",
+      "distractorNotes": {
+        "a": "New customers always require Specific Authorization by the Credit Manager.",
+        "c": "Any past-due balance triggers Specific Authorization, and salespeople must never override credit.",
+        "d": "Procurement/credit cards are cash collection methods, not credit-limit authorization rules."
+      },
+      "studyTip": "Specific Authorization triggers = N-P-E: New customer, Past-due balance, or Exceeds credit limit.",
+      "slideRef": "12-15",
+      "tags": [
+        "credit",
+        "sales-order"
+      ]
+    },
+    {
+      "id": "ch12-ord-05",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Who performs Specific Credit Authorization, and to whom does that person report?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sales Order Supervisor → VP of Marketing"
+        },
+        {
+          "id": "b",
+          "text": "Credit Manager → Treasurer"
+        },
+        {
+          "id": "c",
+          "text": "Credit Manager → Controller"
+        },
+        {
+          "id": "d",
+          "text": "Accounts Receivable Manager → Controller"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Credit Manager → Treasurer",
+      "explanation": "Slide 12-15 and Slide 12-10 explicitly establish that Specific Authorization is done by the Credit Manager, who reports to the Treasurer (under the CFO).",
+      "distractorNotes": {
+        "a": "Sales personnel have an incentive to sell even to uncreditworthy customers.",
+        "c": "Controller oversees Billing and AR (recording), not Credit Manager.",
+        "d": "AR records transactions and must be segregated from credit authorization."
+      },
+      "studyTip": "Treasurer has 2 direct reports on the Revenue Org Chart: Credit Manager & Cashier.",
+      "slideRef": "12-10, 12-15",
+      "tags": [
+        "org-chart",
+        "credit"
+      ]
+    },
+    {
+      "id": "ch12-ord-06",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "When checking inventory availability (Slide 12-16), which three inventory quantities are typically displayed on the sales order clerk's screen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quantity on hand"
+        },
+        {
+          "id": "b",
+          "text": "Quantity already committed to others"
+        },
+        {
+          "id": "c",
+          "text": "Quantity on order"
+        },
+        {
+          "id": "d",
+          "text": "Quantity scrapped in rework"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerSummary": "Quantity on hand, Quantity already committed to others, and Quantity on order",
+      "explanation": "Slide 12-16 lists those exact three quantities so the clerk can confirm stock sufficiency and advise the customer of an accurate delivery date.",
+      "studyTip": "On Hand − Committed = Available Now; plus On Order tells you when more arrives!",
+      "slideRef": "12-16",
+      "tags": [
+        "inventory",
+        "sales-order",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch12-ord-07",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "When there ARE sufficient inventory units to fill a customer's order during Sales Order Entry, which inventory field is updated immediately?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quantity-on-hand"
+        },
+        {
+          "id": "b",
+          "text": "Quantity available"
+        },
+        {
+          "id": "c",
+          "text": "Reorder point"
+        },
+        {
+          "id": "d",
+          "text": "Economic order quantity"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Quantity available",
+      "explanation": "Slide 12-17 specifies that Sales Order Entry updates the 'quantity available' field (reserving stock for the order), whereas Shipping updates 'quantity-on-hand' once goods physically leave (Slide 12-26).",
+      "distractorNotes": {
+        "a": "Quantity-on-hand is updated later during Shipping when items are physically shipped (Slide 12-26).",
+        "c": "Reorder point is an EOQ parameter in the Expenditure Cycle (Slide 13-56).",
+        "d": "EOQ is a purchasing order-size formula (Slide 13-56)."
+      },
+      "studyTip": "EXAM TRAP: Sales Order Entry updates Quantity AVAILABLE; Shipping updates Quantity ON HAND!",
+      "slideRef": "12-17, 12-26",
+      "tags": [
+        "inventory",
+        "exam-trap"
+      ]
+    },
+    {
+      "id": "ch12-ord-08",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "If there is NOT enough inventory to fill a customer order, a back order is initiated. Who is notified in a manufacturing company vs. a retail company?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Manufacturing notifies Purchasing; Retail notifies Production"
+        },
+        {
+          "id": "b",
+          "text": "Manufacturing notifies Production; Retail notifies Purchasing"
+        },
+        {
+          "id": "c",
+          "text": "Both notify Accounts Payable"
+        },
+        {
+          "id": "d",
+          "text": "Both notify the Credit Manager"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Manufacturing notifies Production; Retail notifies Purchasing",
+      "explanation": "Slide 12-17 explains that on a back order, manufacturing companies notify the Production department to manufacture more units, while retail companies notify Purchasing to buy more units.",
+      "distractorNotes": {
+        "a": "Reversed — manufacturers produce goods, retailers purchase finished goods for resale.",
+        "c": "AP approves vendor invoices after goods are received, not during customer back orders.",
+        "d": "Credit Manager handles credit risk and adjustments, not inventory replenishment."
+      },
+      "studyTip": "Manufacturers MAKE (Production); Retailers BUY (Purchasing).",
+      "slideRef": "12-17",
+      "tags": [
+        "back-order",
+        "sales-order"
+      ]
+    },
+    {
+      "id": "ch12-ord-09",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Which control directly prevents the Sales Order Entry threat of 'Invalid orders' (e.g., orders never genuinely authorized by the customer)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aging of accounts receivable"
+        },
+        {
+          "id": "b",
+          "text": "Digital signatures or written signatures"
+        },
+        {
+          "id": "c",
+          "text": "Perpetual inventory control system"
+        },
+        {
+          "id": "d",
+          "text": "CRM systems"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Digital signatures or written signatures",
+      "explanation": "Slide 12-21 lists digital signatures (for electronic orders) or written signatures (for paper orders) as the primary control proving an order's validity.",
+      "distractorNotes": {
+        "a": "Aging of AR addresses uncollectible accounts.",
+        "c": "Perpetual inventory addresses stockouts or excess inventory.",
+        "d": "CRM systems address loss of customers."
+      },
+      "studyTip": "Invalid orders → Digital or written signatures (authenticates the customer!).",
+      "slideRef": "12-20, 12-21",
+      "tags": [
+        "threats-controls",
+        "sales-order"
+      ]
+    },
+    {
+      "id": "ch12-ord-10",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "tf",
+      "difficulty": "easy",
+      "prompt": "True or False: Responding to customer inquiries only takes place after a customer order has been shipped.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "False",
+      "explanation": "Slide 12-18 explicitly states that customer inquiries may occur BEFORE or AFTER the order is placed, and CRM systems even enable proactive contact about reordering.",
+      "studyTip": "Customer service spans pre-order inquiries, post-order status, AND proactive reorder reminders via CRM.",
+      "slideRef": "12-18",
+      "tags": [
+        "crm",
+        "sales-order"
+      ]
+    },
+    {
+      "id": "ch12-ord-11",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "scenario",
+      "difficulty": "medium",
+      "prompt": "A wholesale distributor suffers repeated stockouts of fast-moving items while simultaneously overstocking slow-moving items because clerks enter wrong item codes and inventory counts are rarely verified. Which set of Slide 12-21 controls best mitigates this threat?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perpetual inventory system, bar-codes/RFID, training, periodic physical counts, and sales forecasts/activity reports"
+        },
+        {
+          "id": "b",
+          "text": "Credit limits, specific credit authorization, and aging of accounts receivable"
+        },
+        {
+          "id": "c",
+          "text": "Digital signatures and written customer signatures"
+        },
+        {
+          "id": "d",
+          "text": "Lockboxes, EFT, and prompt-payment discounts"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Perpetual inventory system, bar-codes/RFID, training, periodic physical counts, and sales forecasts/activity reports",
+      "explanation": "Slide 12-21 lists all five of these controls directly against the Sales Order threat 'Stockouts or excess inventory'.",
+      "distractorNotes": {
+        "b": "These three controls mitigate uncollectible accounts.",
+        "c": "Signatures mitigate invalid orders.",
+        "d": "These mitigate cash flow problems in Cash Collections (Slide 12-45)."
+      },
+      "studyTip": "Stockouts/Excess Inventory has 5 controls: Perpetual system, Bar-code/RFID, Training, Physical counts, Sales forecasts.",
+      "slideRef": "12-20, 12-21",
+      "tags": [
+        "scenario",
+        "threats-controls"
+      ]
+    },
+    {
+      "id": "ch12-ord-12",
+      "chapter": 12,
+      "module": "ch12-order",
+      "topic": "Sales Order Entry",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "An e-commerce company notices falling repeat sales despite competitive prices. Customers complain they cannot find product specs online and support reps don't know their order history. Per Slides 12-18 to 12-21, what threat is occurring and what controls address it?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Threat: Invalid orders → Control: Written signatures"
+        },
+        {
+          "id": "b",
+          "text": "Threat: Loss of customers → Control: CRM systems, self-help Web sites, website traffic/interaction review, and evaluation of customer service ratings"
+        },
+        {
+          "id": "c",
+          "text": "Threat: Failure to bill → Control: Separation of billing and shipping"
+        },
+        {
+          "id": "d",
+          "text": "Threat: Uncollectible accounts → Control: AR aging schedule"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Threat: Loss of customers → CRM, self-help websites, interaction/traffic analysis, and customer service ratings",
+      "explanation": "Slides 12-18, 12-19, and 12-21 explain that poorly designed websites create customer ill will; CRM systems, self-help websites, reviewing interaction records/website traffic, and evaluating service ratings prevent loss of customers.",
+      "distractorNotes": {
+        "a": "Invalid orders relate to unauthenticated orders, not customer churn from poor service.",
+        "c": "Failure to bill is a Billing threat (Slide 12-37).",
+        "d": "Uncollectible accounts relate to bad credit risk."
+      },
+      "studyTip": "Website design isn't just IT—analyzing traffic also reveals products of greatest interest (Slide 12-19).",
+      "slideRef": "12-18, 12-19, 12-20, 12-21",
+      "tags": [
+        "scenario",
+        "crm",
+        "website"
+      ]
+    },
+    {
+      "id": "ch12-sh-01",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "In the Shipping activity, which department typically picks the order, which packs and ships it, and to whom do both ultimately report?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Warehouse picks; Shipping packs & ships; both report to VP of Manufacturing"
+        },
+        {
+          "id": "b",
+          "text": "Shipping picks; Warehouse packs & ships; both report to VP of Marketing"
+        },
+        {
+          "id": "c",
+          "text": "Warehouse picks; Billing packs & ships; both report to Controller"
+        },
+        {
+          "id": "d",
+          "text": "Sales Order picks; Shipping packs & ships; both report to Treasurer"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Warehouse picks; Shipping packs & ships; both report to VP of Manufacturing",
+      "explanation": "Slides 12-23 and 12-24 specify that Warehouse picks, Shipping packs and ships, and both functions involve custody of inventory and report to the VP of Manufacturing.",
+      "distractorNotes": {
+        "b": "Roles are swapped and VP of Marketing oversees Sales Order & Customer Service.",
+        "c": "Billing is a recording function under the Controller and must NOT have inventory custody.",
+        "d": "Treasurer oversees cash custody and credit, not warehouse inventory."
+      },
+      "studyTip": "Both Warehouse and Shipping hold inventory CUSTODY under VP of Manufacturing.",
+      "slideRef": "12-23, 12-24",
+      "tags": [
+        "org-chart",
+        "shipping"
+      ]
+    },
+    {
+      "id": "ch12-sh-02",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Which document is printed by Sales Order Entry to trigger the warehouse pick-and-pack process?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Packing slip"
+        },
+        {
+          "id": "b",
+          "text": "Picking ticket"
+        },
+        {
+          "id": "c",
+          "text": "Bill of lading"
+        },
+        {
+          "id": "d",
+          "text": "Receiving report"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Picking ticket",
+      "explanation": "Slide 12-25 states that a picking ticket is printed by Sales Order Entry, identifies which products and quantities to pick, and triggers the pick-and-pack process.",
+      "distractorNotes": {
+        "a": "Packing slip is generated later by Shipping to accompany the shipment (Slide 12-26).",
+        "c": "Bill of lading is the legal carrier contract prepared during shipping (Slide 12-27).",
+        "d": "Receiving report is an Expenditure Cycle document (Slide 13-70)."
+      },
+      "studyTip": "Picking Ticket (trigger to pick) → Packing Slip (what's inside the box) → Bill of Lading (legal carrier contract).",
+      "slideRef": "12-25",
+      "tags": [
+        "documents",
+        "shipping"
+      ]
+    },
+    {
+      "id": "ch12-sh-03",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Before shipping an order (Slide 12-26), the Shipping Department compares which THREE quantities?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Physical count of inventory"
+        },
+        {
+          "id": "b",
+          "text": "Quantities indicated on the picking ticket"
+        },
+        {
+          "id": "c",
+          "text": "Quantities on the sales order"
+        },
+        {
+          "id": "d",
+          "text": "Quantities on the customer's monthly statement"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerSummary": "Physical count, Picking ticket quantities, and Sales order quantities",
+      "explanation": "Slide 12-26 requires comparing the physical count of picked goods against both the picking ticket and the original sales order to catch picking discrepancies before dispatch.",
+      "studyTip": "Think of Shipping's 3-way check: Physical goods = Picking Ticket = Sales Order.",
+      "slideRef": "12-26",
+      "tags": [
+        "shipping",
+        "controls",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch12-sh-04",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "When the shipping clerk records the sales order number, item numbers, and quantities shipped online (Slide 12-26), what TWO outputs/updates occur?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Updates quantity available and generates a picking ticket"
+        },
+        {
+          "id": "b",
+          "text": "Updates quantity-on-hand in the inventory master file and produces a packing slip"
+        },
+        {
+          "id": "c",
+          "text": "Debits customer AR and generates a remittance advice"
+        },
+        {
+          "id": "d",
+          "text": "Updates vendor payables and produces a debit memo"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Updates quantity-on-hand and produces a packing slip",
+      "explanation": "Slide 12-26 specifies that recording the shipment online updates the quantity-on-hand field in the inventory master file and produces the packing slip listing quantity and description of each item shipped.",
+      "distractorNotes": {
+        "a": "Quantity available and picking ticket happen earlier in Sales Order Entry (Slides 12-17, 12-25).",
+        "c": "Debiting AR and creating invoices/remittance advices occur in Billing (Slides 12-31 to 12-34).",
+        "d": "Payables and debit memos belong to the Expenditure Cycle."
+      },
+      "studyTip": "Shipping online entry = −Qty-on-Hand + Packing Slip.",
+      "slideRef": "12-26",
+      "tags": [
+        "shipping",
+        "documents"
+      ]
+    },
+    {
+      "id": "ch12-sh-05",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Which shipping document is a legal contract defining responsibility for goods in transit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Packing slip"
+        },
+        {
+          "id": "b",
+          "text": "Picking ticket"
+        },
+        {
+          "id": "c",
+          "text": "Bill of lading"
+        },
+        {
+          "id": "d",
+          "text": "Sales invoice"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "answerSummary": "Bill of lading",
+      "explanation": "Slide 12-27 defines the Bill of Lading as a legal contract that defines responsibility for goods in transit between shipper, carrier, and recipient.",
+      "distractorNotes": {
+        "a": "The packing slip simply lists quantities and descriptions of items inside the shipment.",
+        "b": "The picking ticket is an internal warehouse instruction.",
+        "d": "The sales invoice notifies the customer of the amount owed and payment address."
+      },
+      "studyTip": "Bill of Lading = LEGAL CONTRACT for goods in transit.",
+      "slideRef": "12-27",
+      "tags": [
+        "documents",
+        "shipping"
+      ]
+    },
+    {
+      "id": "ch12-sh-06",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Select ALL details identified on a Bill of Lading according to Slide 12-27.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The carrier"
+        },
+        {
+          "id": "b",
+          "text": "The source and destination"
+        },
+        {
+          "id": "c",
+          "text": "Special shipping instructions"
+        },
+        {
+          "id": "d",
+          "text": "Who pays for the shipping"
+        },
+        {
+          "id": "e",
+          "text": "Customer's credit limit"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "Carrier, Source, Destination, Special shipping instructions, and Who pays for shipping",
+      "explanation": "Slide 12-27 lists five items on a Bill of Lading: carrier, source, destination, special shipping instructions, and who pays for shipping. Credit limits are confidential master data not printed on carrier paperwork.",
+      "studyTip": "BoL 5 items: Carrier, Source, Destination, Special instructions, Who pays.",
+      "slideRef": "12-27",
+      "tags": [
+        "documents",
+        "shipping",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch12-sh-07",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Which three documents typically accompany a physical shipment (Slide 12-27)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Picking ticket, sales order, and remittance advice"
+        },
+        {
+          "id": "b",
+          "text": "Packing slip, copy of the bill of lading, and freight bill"
+        },
+        {
+          "id": "c",
+          "text": "Sales invoice, credit memo, and monthly statement"
+        },
+        {
+          "id": "d",
+          "text": "Purchase order, receiving report, and debit memo"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Packing slip, copy of the bill of lading, and freight bill",
+      "explanation": "Slide 12-27 notes that a shipment is accompanied by the packing slip, a copy of the bill of lading, and the freight bill (noting that sometimes the bill of lading doubles as the freight bill).",
+      "distractorNotes": {
+        "a": "Picking tickets stay internal; remittance advices accompany invoices, not cargo.",
+        "c": "Billing/AR documents go directly from Billing to the customer, not in the freight box.",
+        "d": "Expenditure cycle documents."
+      },
+      "studyTip": "In the box/truck: Packing Slip + BoL + Freight Bill (sometimes BoL = Freight Bill).",
+      "slideRef": "12-27",
+      "tags": [
+        "documents",
+        "shipping"
+      ]
+    },
+    {
+      "id": "ch12-sh-08",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Which Shipping control on Slide 12-29 is specifically designed to detect shipping DELAYS?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Configuration of ERP system to prevent duplicate shipments"
+        },
+        {
+          "id": "b",
+          "text": "Use RFID systems to identify delays"
+        },
+        {
+          "id": "c",
+          "text": "Restriction of physical access to inventory"
+        },
+        {
+          "id": "d",
+          "text": "Documentation of all inventory transfers"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Use RFID systems to identify delays",
+      "explanation": "Slide 12-29 specifically cites using RFID systems to identify delays as a control under Shipping Errors (delay or failure to ship, wrong quantities, items, addresses, duplication).",
+      "distractorNotes": {
+        "a": "ERP configuration prevents duplicate shipments, not delays.",
+        "c": "Physical access restriction prevents theft of inventory.",
+        "d": "Transfer documentation prevents theft of inventory."
+      },
+      "studyTip": "RFID plays triple duty in Shipping: accuracy in picking, anti-theft tracking, and spotting shipping delays!",
+      "slideRef": "12-28, 12-29",
+      "tags": [
+        "threats-controls",
+        "rfid"
+      ]
+    },
+    {
+      "id": "ch12-sh-09",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "How does an ERP system help prevent sending the same customer order twice?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By requiring dual signatures on bills of lading"
+        },
+        {
+          "id": "b",
+          "text": "By configuring the ERP system to prevent duplicate shipments"
+        },
+        {
+          "id": "c",
+          "text": "By mailing monthly statements to customers"
+        },
+        {
+          "id": "d",
+          "text": "By eliminating picking tickets altogether"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Configuration of ERP system to prevent duplicate shipments",
+      "explanation": "Slide 12-29 specifically names configuring the ERP system to prevent duplicate shipments (blocking a second shipment against an already-fulfilled sales order).",
+      "distractorNotes": {
+        "a": "Dual signatures apply to large checks in Cash Disbursements (Slide 13-87).",
+        "c": "Monthly statements detect AR posting errors (Slide 12-38).",
+        "d": "Picking tickets are essential controls triggering warehouse picking (Slide 12-25)."
+      },
+      "studyTip": "Duplicate Shipments → ERP Configuration; Duplicate Payments → Voucher package + Original invoice + Cancel docs.",
+      "slideRef": "12-28, 12-29",
+      "tags": [
+        "threats-controls",
+        "erp"
+      ]
+    },
+    {
+      "id": "ch12-sh-10",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "tf",
+      "difficulty": "easy",
+      "prompt": "True or False: Sometimes the Bill of Lading doubles as the freight bill.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "True",
+      "explanation": "Slide 12-27 explicitly notes in parentheses: '(Sometimes bill of lading doubles as freight bill).'",
+      "studyTip": "Watch for parenthetical details on slides—professors love testing them in True/False!",
+      "slideRef": "12-27",
+      "tags": [
+        "documents",
+        "tf"
+      ]
+    },
+    {
+      "id": "ch12-sh-11",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "scenario",
+      "difficulty": "medium",
+      "prompt": "During year-end inventory count, an electronics distributor discovers $85,000 in missing headphones. Warehouse doors remain unlocked during shifts, goods move from Warehouse to Shipping without signatures, and physical counts happen only every two years. Which threat and controls apply?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Threat: Theft of inventory → Controls: Restrict physical access, document all inventory transfers, use RFID/bar-codes, and conduct periodic physical counts reconciled to recorded quantities"
+        },
+        {
+          "id": "b",
+          "text": "Threat: Picking wrong items → Controls: Credit limits and AR aging"
+        },
+        {
+          "id": "c",
+          "text": "Threat: Shipping duplication → Controls: Positive Pay"
+        },
+        {
+          "id": "d",
+          "text": "Threat: Billing errors → Controls: Automatic pricing entry"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Theft of inventory → Restrict access, document transfers, RFID/bar-codes, periodic physical counts reconciled to records",
+      "explanation": "Slide 12-29 lists all four of those controls specifically to prevent and detect Theft of inventory in Shipping/Warehouse.",
+      "distractorNotes": {
+        "b": "Credit limits and AR aging address uncollectible accounts.",
+        "c": "Positive Pay prevents check alteration in Cash Disbursements.",
+        "d": "Automatic pricing prevents billing errors."
+      },
+      "studyTip": "Inventory Theft (Ch 12 Shipping AND Ch 13 Receiving) always needs: Physical restriction + Transfer documentation + Physical counts reconciled to records!",
+      "slideRef": "12-28, 12-29",
+      "tags": [
+        "scenario",
+        "theft",
+        "shipping"
+      ]
+    },
+    {
+      "id": "ch12-sh-12",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "topic": "Shipping",
+      "type": "scenario",
+      "difficulty": "medium",
+      "prompt": "A shipping clerk manually keys customer shipping addresses and quantities into a terminal without barcode scanning, causing frequent wrong-address deliveries and miscounted shipments. Which Slide 12-29 controls directly fix this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Data entry via bar-code scanners/RFID, data entry edit controls on terminals, and reconciling shipping docs with sales orders, picking lists, and packing slips"
+        },
+        {
+          "id": "b",
+          "text": "Requiring written customer signatures on every picking ticket"
+        },
+        {
+          "id": "c",
+          "text": "Using a lockbox and restrictive endorsement"
+        },
+        {
+          "id": "d",
+          "text": "Switching from open-invoice to balance-forward billing"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Bar-code/RFID data entry, terminal data entry edit controls, and reconciling shipping docs to sales orders/picking lists/packing slips",
+      "explanation": "Slide 12-29 specifically prescribes bar-code/RFID data entry, data entry edit controls (if shipping data is entered on terminals), and reconciling shipping documents with sales orders, picking lists, and packing slips to curb shipping errors.",
+      "distractorNotes": {
+        "b": "Customers do not sign internal picking tickets.",
+        "c": "Cash collection controls do not fix shipping terminal errors.",
+        "d": "AR maintenance methods do not fix warehouse/shipping errors."
+      },
+      "studyTip": "If data is still entered on terminals in Shipping, Data Entry Edit Controls are mandatory!",
+      "slideRef": "12-28, 12-29",
+      "tags": [
+        "scenario",
+        "shipping",
+        "controls"
+      ]
+    },
+    {
+      "id": "ch12-bl-01",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Billing is an information processing activity that combines information from which two departments to create a Sales Invoice?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Shipping (items & quantities shipped) and Sales (prices & sales terms)"
+        },
+        {
+          "id": "b",
+          "text": "Warehouse (credit limits) and Cashier (bank deposits)"
+        },
+        {
+          "id": "c",
+          "text": "Purchasing (PO prices) and Receiving (receiving reports)"
+        },
+        {
+          "id": "d",
+          "text": "Credit Manager (write-offs) and Customer Service (CRM ratings)"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Shipping (items & quantities shipped) and Sales (prices & sales terms)",
+      "explanation": "Slide 12-31 explains that Billing repackages Shipping's record of items/quantities shipped with Sales' record of prices/sales terms to generate the Sales Invoice.",
+      "distractorNotes": {
+        "b": "Warehouse does not set credit limits and Cashier handles cash after billing.",
+        "c": "Purchasing + Receiving inputs go to Accounts Payable in the Expenditure Cycle (Slide 13-77).",
+        "d": "Neither generates standard sales invoice data."
+      },
+      "studyTip": "Billing merges: Shipping (WHAT shipped) + Sales (AT WHAT PRICE).",
+      "slideRef": "12-31",
+      "tags": [
+        "billing",
+        "documents"
+      ]
+    },
+    {
+      "id": "ch12-bl-02",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "To whom do both the Billing Department and Accounts Receivable report?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Treasurer"
+        },
+        {
+          "id": "b",
+          "text": "Controller"
+        },
+        {
+          "id": "c",
+          "text": "VP of Marketing"
+        },
+        {
+          "id": "d",
+          "text": "VP of Manufacturing"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Controller",
+      "explanation": "Slides 12-32 and 12-33 show Billing Dept. and Accounts Receivable reporting to the Controller (under the CFO), cleanly separated from cash custody and credit under the Treasurer.",
+      "distractorNotes": {
+        "a": "Treasurer oversees Credit Manager and Cashier.",
+        "c": "VP of Marketing oversees Sales Order and Customer Service.",
+        "d": "VP of Manufacturing oversees Warehouse and Shipping."
+      },
+      "studyTip": "Controller = Recording (Billing + AR in Ch 12; AP in Ch 13).",
+      "slideRef": "12-32, 12-33",
+      "tags": [
+        "org-chart",
+        "billing"
+      ]
+    },
+    {
+      "id": "ch12-bl-03",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "What are the two basic tasks performed by the Accounts Receivable function (Slide 12-33)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Picking inventory and preparing bills of lading"
+        },
+        {
+          "id": "b",
+          "text": "Debiting customer accounts for invoices and crediting customer accounts for payments"
+        },
+        {
+          "id": "c",
+          "text": "Depositing customer checks and reconciling bank statements"
+        },
+        {
+          "id": "d",
+          "text": "Setting credit limits and approving sales returns"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Debiting customer accounts for invoices and crediting them for payments",
+      "explanation": "Slide 12-33 states AR performs two basic tasks: debits customer accounts for invoiced amounts and credits customer accounts for customer payments.",
+      "distractorNotes": {
+        "a": "Warehouse and Shipping tasks.",
+        "c": "Cashier deposits checks; an independent person reconciles the bank account.",
+        "d": "Credit Manager tasks (Slides 12-15, 12-36)."
+      },
+      "studyTip": "AR = Debit invoices, Credit payments — NEVER touch checks!",
+      "slideRef": "12-33",
+      "tags": [
+        "billing",
+        "ar"
+      ]
+    },
+    {
+      "id": "ch12-bl-04",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Under the open-invoice method of maintaining accounts receivable, what is the turnaround document returned by the customer with payment called?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Packing slip"
+        },
+        {
+          "id": "b",
+          "text": "Remittance advice"
+        },
+        {
+          "id": "c",
+          "text": "Bill of lading"
+        },
+        {
+          "id": "d",
+          "text": "Disbursement voucher"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Remittance advice",
+      "explanation": "Slide 12-34 explains that two copies of the sales invoice are sent to the customer under the open-invoice method; the copy returned with payment is a turnaround document called a remittance advice.",
+      "distractorNotes": {
+        "a": "Packing slips accompany shipped goods and list quantities/descriptions (Slide 12-26).",
+        "c": "Bill of lading is a legal contract with the carrier for goods in transit (Slide 12-27).",
+        "d": "Disbursement voucher is used in the Expenditure Cycle voucher system (Slide 13-78)."
+      },
+      "studyTip": "Open-invoice = pay per invoice + Remittance Advice turnaround doc + early-payment discounts.",
+      "slideRef": "12-34",
+      "tags": [
+        "documents",
+        "billing",
+        "turnaround-document"
+      ]
+    },
+    {
+      "id": "ch12-bl-05",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Which of the following are ADVANTAGES of the Open-Invoice method compared to the Balance-Forward method (Slide 12-34)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conducive to offering early-payment discounts"
+        },
+        {
+          "id": "b",
+          "text": "Results in a more uniform flow of cash collections"
+        },
+        {
+          "id": "c",
+          "text": "Simpler and less complex to maintain"
+        },
+        {
+          "id": "d",
+          "text": "Eliminates billing for each individual sale"
+        }
+      ],
+      "correct": [
+        "a",
+        "b"
+      ],
+      "answerSummary": "Conducive to early-payment discounts and produces a more uniform flow of cash collections",
+      "explanation": "Slide 12-34 lists early-payment discounts and more uniform cash flow as advantages of open-invoice, while noting it is MORE complex to maintain. Avoiding per-sale billing is an advantage of the balance-forward method (Slide 12-35).",
+      "studyTip": "Open-Invoice = Discounts + Uniform cash (Con: complex). Balance-Forward = Lower cost + Customer convenience.",
+      "slideRef": "12-34, 12-35",
+      "tags": [
+        "billing",
+        "comparison",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch12-bl-06",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Under the Balance-Forward method, how do customers remit payments?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By paying each individual sales invoice using a remittance advice"
+        },
+        {
+          "id": "b",
+          "text": "According to the amount shown on their monthly statement"
+        },
+        {
+          "id": "c",
+          "text": "Only via Evaluated Receipt Settlement (ERS)"
+        },
+        {
+          "id": "d",
+          "text": "By sending a debit memo with every order"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "According to the amount shown on their monthly statement",
+      "explanation": "Slide 12-35 states that under the balance-forward method, customers pay according to the amount on their monthly statement (listing transactions since the last statement and current balance), which cuts billing costs and gives customers one convenient monthly payment.",
+      "distractorNotes": {
+        "a": "That describes the open-invoice method (Slide 12-34).",
+        "c": "ERS is an Expenditure Cycle vendor payment approach (Slide 13-81).",
+        "d": "Debit memos are used in Receiving returns (Slide 13-71)."
+      },
+      "studyTip": "Balance-Forward = Monthly Statement (cheaper for company, convenient for customer).",
+      "slideRef": "12-35",
+      "tags": [
+        "billing",
+        "ar"
+      ]
+    },
+    {
+      "id": "ch12-bl-07",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Who handles customer account exception adjustments for returns, allowances for damaged goods, and write-offs as uncollectible (Slide 12-36)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Billing Clerk"
+        },
+        {
+          "id": "b",
+          "text": "Accounts Receivable Clerk"
+        },
+        {
+          "id": "c",
+          "text": "Credit Manager"
+        },
+        {
+          "id": "d",
+          "text": "Sales Representative"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "answerSummary": "Credit Manager",
+      "explanation": "Slide 12-36 explicitly assigns account adjustments for returns, allowances for damaged goods, and uncollectible write-offs to the Credit Manager, preserving SoD from AR and Sales.",
+      "distractorNotes": {
+        "a": "Billing creates invoices, not credit-memo write-offs.",
+        "b": "Letting AR authorize write-offs/credit memos invites concealing cash theft.",
+        "d": "Sales reps could grant unauthorized allowances to inflate sales or favor friends."
+      },
+      "studyTip": "Credit Manager handles BOTH Specific Credit Authorization AND AR Exceptions (returns, allowances, write-offs).",
+      "slideRef": "12-36, 12-38",
+      "tags": [
+        "exceptions",
+        "credit-manager"
+      ]
+    },
+    {
+      "id": "ch12-bl-08",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Which two controls on Slide 12-38 directly mitigate the Billing threat 'Failure to bill'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Separation of billing and shipping functions; periodic reconciliation of invoices with sales orders, picking tickets, and shipping documents"
+        },
+        {
+          "id": "b",
+          "text": "Automatic pricing entry; restriction of access to pricing master data"
+        },
+        {
+          "id": "c",
+          "text": "Reconciliation of batch totals; mailing monthly statements to customers"
+        },
+        {
+          "id": "d",
+          "text": "Blocking credit memos without return documentation"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Separation of billing and shipping functions + periodic reconciliation of invoices with sales orders, picking tickets, and shipping documents",
+      "explanation": "Separating billing from shipping stops shipping clerks from sending free goods to accomplices, and reconciling shipping docs against invoices detects any shipped order that was never billed.",
+      "distractorNotes": {
+        "b": "Controls against Billing errors (wrong prices/amounts).",
+        "c": "Controls against Posting errors in accounts receivable.",
+        "d": "Control against Inaccurate or invalid credit memos."
+      },
+      "studyTip": "Failure to bill = Separate Billing & Shipping + Reconcile invoices to shipping docs.",
+      "slideRef": "12-37, 12-38",
+      "tags": [
+        "threats-controls",
+        "billing"
+      ]
+    },
+    {
+      "id": "ch12-bl-09",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Which controls on Slide 12-38 mitigate 'Posting errors in accounts receivable'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Data entry controls"
+        },
+        {
+          "id": "b",
+          "text": "Reconciliation of batch totals"
+        },
+        {
+          "id": "c",
+          "text": "Mailing of monthly statements to customers"
+        },
+        {
+          "id": "d",
+          "text": "Reconciliation of subsidiary accounts to general ledger"
+        },
+        {
+          "id": "e",
+          "text": "Positive Pay with the bank"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "Data entry controls, batch total reconciliation, mailing monthly statements, and reconciling subsidiary AR to GL",
+      "explanation": "Slide 12-38 lists all four controls against AR posting errors—including mailing monthly statements so customers report discrepancies. Positive Pay is a Cash Disbursements check-alteration control (Slide 13-88).",
+      "studyTip": "Customers act as free auditors when you mail them Monthly Statements!",
+      "slideRef": "12-37, 12-38",
+      "tags": [
+        "threats-controls",
+        "billing",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch12-bl-10",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "tf",
+      "difficulty": "medium",
+      "prompt": "True or False: Configuring an ERP system to automatically pull pricing from the master file is sufficient to prevent billing errors even if all sales clerks have write access to the pricing master data.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "False",
+      "explanation": "Slide 12-38 explicitly pairs automatic pricing entry WITH restriction of access to pricing master data—otherwise unauthorized users could simply alter master prices before the system pulls them.",
+      "studyTip": "Automated master-file lookups are only as trustworthy as your master-data access controls!",
+      "slideRef": "12-38",
+      "tags": [
+        "billing",
+        "tf",
+        "controls"
+      ]
+    },
+    {
+      "id": "ch12-bl-11",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "An internal audit discovers that an Accounts Receivable clerk wrote off $18,000 across four customer accounts as 'damaged returns' even though the receiving dock never logged any returned merchandise. Which ERP system configuration control from Slide 12-38 would have prevented this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Configuring the ERP to prevent duplicate shipments"
+        },
+        {
+          "id": "b",
+          "text": "Configuring the system to block credit memos unless there is corresponding documentation of returned damaged goods or specific management authorization (plus segregating credit memo authorization from AR)"
+        },
+        {
+          "id": "c",
+          "text": "Implementing Evaluated Receipt Settlement (ERS)"
+        },
+        {
+          "id": "d",
+          "text": "Installing ACH blocks on customer deposit accounts"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Block credit memos without return documentation or specific management authorization + segregate credit memo authorization from AR",
+      "explanation": "Slide 12-38 specifies both segregating credit memo authorization from sales order entry and AR maintenance, AND configuring the system to block credit memos lacking return documentation or specific management authorization.",
+      "distractorNotes": {
+        "a": "Addresses duplicate shipments in Shipping (Slide 12-29).",
+        "c": "ERS pays suppliers without vendor invoices in Ch. 13 (Slide 13-81).",
+        "d": "ACH blocks prevent unauthorized bank debits in Cash Disbursements (Slide 13-87)."
+      },
+      "studyTip": "No receiving dock return report + no management override = ERP blocks the credit memo!",
+      "slideRef": "12-37, 12-38",
+      "tags": [
+        "scenario",
+        "credit-memo",
+        "sod"
+      ]
+    },
+    {
+      "id": "ch12-bl-12",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "topic": "Billing & Accounts Receivable",
+      "type": "short-recall",
+      "difficulty": "medium",
+      "prompt": "Compare the Open-Invoice method and the Balance-Forward method of maintaining Accounts Receivable, including each method's key document and advantages.",
+      "options": [],
+      "correct": [],
+      "modelAnswerPoints": [
+        "Open-Invoice Method (Slide 12-34): Customers pay per individual invoice. Two copies sent; customer returns one turnaround copy (Remittance Advice) with payment. Advantages: conducive to early-payment discounts and more uniform cash flow. Disadvantage: more complex to maintain.",
+        "Balance-Forward Method (Slide 12-35): Customers pay according to a Monthly Statement summarizing recent transactions and current balance. Advantages: more efficient / lower cost (no per-sale billing) and more convenient for customers (one monthly payment)."
+      ],
+      "answerSummary": "Open-Invoice (per invoice + remittance advice; discounts & uniform cash, complex) vs. Balance-Forward (monthly statement; lower cost & customer convenience).",
+      "explanation": "Slides 12-34 and 12-35 contrast these two AR maintenance designs on cash-flow timing, discount flexibility, administrative cost, and customer convenience.",
+      "studyTip": "Know BOTH pros AND cons of Open-Invoice vs. Balance-Forward!",
+      "slideRef": "12-34, 12-35",
+      "tags": [
+        "short-recall",
+        "billing"
+      ]
+    },
+    {
+      "id": "ch12-cc-01",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Who handles customer remittances and deposits them in the bank, and to whom does that role report?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cashier → Treasurer"
+        },
+        {
+          "id": "b",
+          "text": "Cashier → Controller"
+        },
+        {
+          "id": "c",
+          "text": "Accounts Receivable Clerk → Controller"
+        },
+        {
+          "id": "d",
+          "text": "Billing Supervisor → Treasurer"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Cashier → Treasurer",
+      "explanation": "Slides 12-39 and 12-40 establish that the Cashier, reporting to the Treasurer, handles customer remittances and deposits them in the bank, while AR personnel must never have access to cash or checks.",
+      "distractorNotes": {
+        "b": "Controller oversees recording (Billing and AR), never cash custody.",
+        "c": "Slide 12-39 explicitly prohibits AR personnel from accessing cash or checks.",
+        "d": "Billing reports to the Controller and does not handle cash."
+      },
+      "studyTip": "Cashier ALWAYS reports to the Treasurer in BOTH Chapters 12 and 13!",
+      "slideRef": "12-39, 12-40",
+      "tags": [
+        "org-chart",
+        "cash-collections"
+      ]
+    },
+    {
+      "id": "ch12-cc-02",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "When the mailroom opens customer payment envelopes (Slide 12-41), what items may it forward to Accounts Receivable (instead of the checks)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remittance advices"
+        },
+        {
+          "id": "b",
+          "text": "Photocopies of remittance advices"
+        },
+        {
+          "id": "c",
+          "text": "A remittance list prepared in the mailroom"
+        },
+        {
+          "id": "d",
+          "text": "The original customer checks"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerSummary": "Remittance advices, photocopies of remittance advices, or a mailroom-prepared remittance list",
+      "explanation": "Slide 12-41 lists all three paper/list options sent to AR so AR can credit customer accounts without ever handling checks (which go to the Cashier).",
+      "studyTip": "Checks → Cashier (Treasurer). Remittance advice / list → AR (Controller).",
+      "slideRef": "12-39, 12-41",
+      "tags": [
+        "cash-collections",
+        "documents",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch12-cc-03",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "In a traditional Lockbox arrangement (Slide 12-41), where do customers mail their payments, and what does the bank send back to the company?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To the company's AR department; the bank sends monthly statements"
+        },
+        {
+          "id": "b",
+          "text": "To a bank P.O. box; the bank sends remittance advices, an electronic list of remittances, and copies of checks"
+        },
+        {
+          "id": "c",
+          "text": "To the company's mailroom; the bank picks up checks weekly"
+        },
+        {
+          "id": "d",
+          "text": "To the Federal Reserve ACH hub; the bank sends paper bills of lading"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Customers mail to a bank P.O. box; bank sends remittance advices, electronic remittance list, and check copies",
+      "explanation": "Slide 12-41 describes lockbox arrangements: customers remit directly to a bank P.O. box, improving cash flow and eliminating employee handling of checks, while the bank sends remittance advices, an electronic remittance list, and check copies.",
+      "distractorNotes": {
+        "a": "Customers never mail checks to AR.",
+        "c": "Lockboxes bypass the company mailroom entirely.",
+        "d": "ACH is electronic funds transfer, not a physical mail lockbox."
+      },
+      "studyTip": "Lockbox solves TWO problems at once: reduces theft (employees don't touch checks) AND speeds cash flow!",
+      "slideRef": "12-41, 12-45",
+      "tags": [
+        "cash-collections",
+        "lockbox"
+      ]
+    },
+    {
+      "id": "ch12-cc-04",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Upon receiving and scanning checks in an Electronic Lockbox (Slide 12-42), what two pieces of data does the bank immediately transmit electronically to the company?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Customer account number and amount remitted"
+        },
+        {
+          "id": "b",
+          "text": "Salesperson ID and commission rate"
+        },
+        {
+          "id": "c",
+          "text": "Inventory quantity-on-hand and back-order date"
+        },
+        {
+          "id": "d",
+          "text": "Carrier name and freight bill number"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Customer account number and amount remitted",
+      "explanation": "Slide 12-42 specifies that in electronic lockboxes, upon receiving and scanning checks, the bank immediately sends electronic notification containing the customer account number and amount remitted.",
+      "distractorNotes": {
+        "b": "Banks do not track internal salesperson commissions.",
+        "c": "Inventory metrics belong to the company's ERP, not the lockbox bank.",
+        "d": "Shipping carrier details belong on a Bill of Lading."
+      },
+      "studyTip": "Electronic Lockbox immediate feed = Customer Account # + Amount Remitted.",
+      "slideRef": "12-42",
+      "tags": [
+        "cash-collections",
+        "lockbox"
+      ]
+    },
+    {
+      "id": "ch12-cc-05",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "mcq",
+      "difficulty": "hard",
+      "prompt": "What is the key operational PROBLEM with plain Electronic Funds Transfer (EFT/ACH) bill payment noted on Slide 12-42?",
+      "options": [
+        {
+          "id": "a",
+          "text": "EFT requires paying a 2–4% merchant fee on gross sales"
+        },
+        {
+          "id": "b",
+          "text": "Some banks lack both EDI and EFT capabilities, complicating timely crediting of the customer's account"
+        },
+        {
+          "id": "c",
+          "text": "EFT increases physical mail delays compared to paper lockboxes"
+        },
+        {
+          "id": "d",
+          "text": "EFT prohibits daily deposits into corporate bank accounts"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Some banks lack both EDI and EFT capabilities, complicating timely crediting of the customer's account",
+      "explanation": "Slide 12-42 highlights that while EFT via ACH eliminates mail delays, not all banks support both EDI and EFT—so cash can arrive separately from remittance details, delaying accurate AR posting.",
+      "distractorNotes": {
+        "a": "The 2–4% fee applies to credit cards / procurement cards (Slide 12-43).",
+        "c": "EFT eliminates mailing delays rather than increasing them.",
+        "d": "EFT deposits funds electronically right into the bank account."
+      },
+      "studyTip": "EFT problem = Bank EDI/EFT gap. Solution = FEDI (if BOTH banks are EDI-capable!).",
+      "slideRef": "12-42, 12-43",
+      "tags": [
+        "eft",
+        "fedi",
+        "cash-collections"
+      ]
+    },
+    {
+      "id": "ch12-cc-06",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "How does Financial Electronic Data Interchange (FEDI) solve the EFT remittance problem, and what is its key prerequisite (Slide 12-43)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Integrates EFT with EDI so remittance data and funds travel simultaneously; requires BOTH buyer and seller to use EDI-capable banks"
+        },
+        {
+          "id": "b",
+          "text": "Converts checks into credit card payments; requires only the seller's bank to support ACH"
+        },
+        {
+          "id": "c",
+          "text": "Eliminates customer invoices using ERS; requires RFID tags on packages"
+        },
+        {
+          "id": "d",
+          "text": "Routes checks through a bank P.O. box; requires two mailroom clerks"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Integrates EFT + EDI simultaneously; requires both buyer and seller to use EDI-capable banks",
+      "explanation": "Slide 12-43 defines FEDI as integrating EFT with EDI so remittance data and funds transfer instructions travel together—requiring that both buyer and seller use EDI-capable banks.",
+      "distractorNotes": {
+        "b": "FEDI does not use credit cards and requires BOTH banks to be EDI-capable.",
+        "c": "ERS is an Expenditure Cycle invoicing bypass, not FEDI.",
+        "d": "That describes lockboxes and mailroom opening."
+      },
+      "studyTip": "FEDI = EFT + EDI together (Prerequisite: BOTH sides need EDI-capable banks!).",
+      "slideRef": "12-43",
+      "tags": [
+        "fedi",
+        "cash-collections"
+      ]
+    },
+    {
+      "id": "ch12-cc-07",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "According to Slide 12-43, how quickly does a credit card issuer typically transfer funds, and what is the typical fee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Within 2 days; typically costs 2–4% of gross sales price"
+        },
+        {
+          "id": "b",
+          "text": "Within 10 days; typically costs 0.5% of net profit"
+        },
+        {
+          "id": "c",
+          "text": "Within 30 days; typically costs 5–8% of gross sales price"
+        },
+        {
+          "id": "d",
+          "text": "Instantly; no transaction fee"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Within 2 days; typically costs 2–4% of gross sales price",
+      "explanation": "Slide 12-43 states accepting credit or procurement cards speeds collection because issuers usually transfer funds within two days, at a typical cost of 2–4% of gross sales price.",
+      "distractorNotes": {
+        "b": "Incorrect turnaround time and fee.",
+        "c": "Incorrect turnaround time and fee.",
+        "d": "Card processors charge merchant fees (2–4%)."
+      },
+      "studyTip": "Easy memory hook for Credit Cards: '2 days, 2–4%'.",
+      "slideRef": "12-43",
+      "tags": [
+        "cash-collections",
+        "numbers"
+      ]
+    },
+    {
+      "id": "ch12-cc-08",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Select ALL controls listed on Slide 12-45 that specifically mitigate the threat of 'Cash flow problems' in Cash Collections.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lockbox arrangements, EFT, or credit cards"
+        },
+        {
+          "id": "b",
+          "text": "Discounts for prompt payment by customers"
+        },
+        {
+          "id": "c",
+          "text": "Cash flow budgets"
+        },
+        {
+          "id": "d",
+          "text": "Having two people open all incoming mail"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerSummary": "Lockbox/EFT/credit cards, prompt-payment discounts, and cash flow budgets",
+      "explanation": "Slide 12-45 pairs three controls with Cash flow problems: Lockboxes/EFT/credit cards, prompt-payment discounts, and cash flow budgets. Dual mail opening prevents theft of cash.",
+      "studyTip": "Cash Collections has ONLY 2 threats: (1) Theft of cash (7 controls) and (2) Cash flow problems (3 controls).",
+      "slideRef": "12-44, 12-45",
+      "tags": [
+        "threats-controls",
+        "cash-collections",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch12-cc-09",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Why should all customer checks receive a 'prompt, restrictive endorsement' as soon as mail is opened (Slide 12-45)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To qualify for early-payment discounts"
+        },
+        {
+          "id": "b",
+          "text": "To prevent anyone from cashing or depositing the check into an unauthorized account (mitigating theft of cash)"
+        },
+        {
+          "id": "c",
+          "text": "To automatically credit the customer's AR subsidiary ledger"
+        },
+        {
+          "id": "d",
+          "text": "To replace the need for bank reconciliations"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Prevents cashing or depositing checks into unauthorized accounts (mitigates theft of cash)",
+      "explanation": "Stamping 'For Deposit Only to [Company Account]' immediately upon opening mail prevents stolen checks from being cashed or diverted to personal accounts.",
+      "distractorNotes": {
+        "a": "Discounts are payment-term incentives, unrelated to check endorsement.",
+        "c": "AR credits customer accounts from remittance advices/lists, not check stamps.",
+        "d": "Independent bank reconciliations remain mandatory alongside restrictive endorsement."
+      },
+      "studyTip": "Mailroom duo opens mail → promptly stamps 'For Deposit Only' → checks to Cashier, remittance list to AR.",
+      "slideRef": "12-45",
+      "tags": [
+        "controls",
+        "cash-collections"
+      ]
+    },
+    {
+      "id": "ch12-cc-10",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "tf",
+      "difficulty": "easy",
+      "prompt": "True or False: Having two employees jointly open all incoming mail likely to contain customer payments is an explicit control against theft of cash on Slide 12-45.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "True",
+      "explanation": "Slide 12-45 specifically requires 'Having two people open all mail likely to contain customer payments' so neither clerk can pocket a check before it is logged on the remittance list.",
+      "studyTip": "Two sets of eyes in the mailroom = dual custody from the moment envelopes arrive!",
+      "slideRef": "12-45",
+      "tags": [
+        "controls",
+        "tf"
+      ]
+    },
+    {
+      "id": "ch12-cc-11",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "At a small services firm, one office administrator opens customer payment envelopes alone, keeps checks in a desk drawer until Friday afternoon deposits, posts payments to customer AR records, and reconciles the monthly bank statement. Which Slide 12-45 controls are violated?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only daily cash deposits"
+        },
+        {
+          "id": "b",
+          "text": "Dual mail opening, daily deposits, separation of cash handling from AR, and independent bank reconciliation"
+        },
+        {
+          "id": "c",
+          "text": "Blind purchase orders and check protection machines"
+        },
+        {
+          "id": "d",
+          "text": "Specific credit authorization and picking-ticket reconciliation"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Dual mail opening, daily deposits, SoD between cash handling and AR, and independent bank reconciliation",
+      "explanation": "Four Slide 12-45 anti-theft controls fail simultaneously here: (1) two people must open payment mail, (2) cash receipts must be deposited daily (not Fridays), (3) cash handling must be segregated from AR, and (4) bank reconciliations must be performed independently.",
+      "distractorNotes": {
+        "a": "Far more than just deposit timing is broken here.",
+        "c": "Expenditure Cycle controls (Slides 13-74, 13-88).",
+        "d": "Sales Order Entry and Shipping controls."
+      },
+      "studyTip": "Spot EVERY broken Cash Collection control in audit scenarios: 2-person mail, restrictive endorsement, daily deposits, SoD from AR/Credit, independent bank rec.",
+      "slideRef": "12-39, 12-44, 12-45",
+      "tags": [
+        "scenario",
+        "sod",
+        "cash-collections"
+      ]
+    },
+    {
+      "id": "ch12-cc-12",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "topic": "Cash Collections",
+      "type": "short-recall",
+      "difficulty": "medium",
+      "prompt": "List the 7 controls from Slide 12-45 designed to prevent 'Theft of cash' in Cash Collections.",
+      "options": [],
+      "correct": [],
+      "modelAnswerPoints": [
+        "1. Separation of cash handling from accounts receivable and credit functions.",
+        "2. Regular bank account reconciliation by someone independent of cash collections procedures.",
+        "3. Use of EFT, FEDI, and lockboxes to minimize employee handling of customer payments.",
+        "4. Prompt, restrictive endorsement of all customer checks.",
+        "5. Having two people open all mail likely to contain customer payments.",
+        "6. Use of cash registers.",
+        "7. Daily deposit of all cash receipts."
+      ],
+      "answerSummary": "SoD (cash vs AR/credit), independent bank rec, EFT/FEDI/lockboxes, restrictive endorsement, two people opening mail, cash registers, daily deposits.",
+      "explanation": "Slide 12-45 provides this comprehensive 7-control defense-in-depth package against skimming, lapping, and cash theft.",
+      "studyTip": "Group them into 3 buckets: Eliminate Touch (EFT/FEDI/Lockbox), Physical Handling (2-person mail, stamp, registers, daily deposit), Separation & Audit (SoD + independent bank rec).",
+      "slideRef": "12-44, 12-45",
+      "tags": [
+        "short-recall",
+        "cash-collections"
+      ]
+    },
+    {
+      "id": "ch13-ov-01",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "What is the primary objective of the Expenditure Cycle (Slide 13-49)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Provide the right product in the right place at the right time for the right price"
+        },
+        {
+          "id": "b",
+          "text": "Minimize the total cost of acquiring and maintaining inventories, supplies, and the various services the organization needs to function"
+        },
+        {
+          "id": "c",
+          "text": "Always select the supplier offering the lowest sticker price regardless of quality"
+        },
+        {
+          "id": "d",
+          "text": "Eliminate all accounts payable liabilities at fiscal period-end"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Minimize total cost of acquiring and maintaining inventories, supplies, and services",
+      "explanation": "Slide 13-49 explicitly states the Expenditure Cycle's primary objective is to minimize the total cost of acquiring and maintaining inventories, supplies, and services the organization needs to function.",
+      "distractorNotes": {
+        "a": "That is the Revenue Cycle's primary objective (Slide 12-4).",
+        "c": "Slide 13-60 emphasizes minimizing TOTAL cost (including rework/scrap and delivery), not merely lowest purchase price.",
+        "d": "Legitimate liabilities still exist at period-end and may even require adjusting entries (Slide 13-75)."
+      },
+      "studyTip": "Expenditure Primary Objective = Minimize TOTAL COST (acquiring + maintaining).",
+      "slideRef": "13-49",
+      "tags": [
+        "overview",
+        "objectives"
+      ]
+    },
+    {
+      "id": "ch13-ov-02",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Who is the primary external exchange partner in the Expenditure Cycle (Slide 13-50)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Customers"
+        },
+        {
+          "id": "b",
+          "text": "Suppliers (vendors)"
+        },
+        {
+          "id": "c",
+          "text": "Banks"
+        },
+        {
+          "id": "d",
+          "text": "Shareholders"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Suppliers (vendors)",
+      "explanation": "Slide 13-50 states that the primary external exchange of information in the Expenditure Cycle is with suppliers (vendors): POs and payments flow out; goods/services and invoices flow in (Slide 13-48).",
+      "distractorNotes": {
+        "a": "Customers are the Revenue Cycle external trading partner (Slide 12-4).",
+        "c": "Banks support payment clearing but aren't the primary external exchange.",
+        "d": "Shareholders belong to the financing cycle."
+      },
+      "studyTip": "Mirror check: Revenue ↔ Customers; Expenditure ↔ Vendors/Suppliers.",
+      "slideRef": "13-48, 13-50",
+      "tags": [
+        "overview",
+        "external-exchange"
+      ]
+    },
+    {
+      "id": "ch13-ov-03",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "According to Slides 13-48 and 13-50, which internal units/cycles send purchasing needs TO the Expenditure Cycle (and receive 'Receipt of goods' notifications back)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Revenue cycle (back orders)"
+        },
+        {
+          "id": "b",
+          "text": "Inventory control (purchase needs)"
+        },
+        {
+          "id": "c",
+          "text": "Various departments (purchase needs)"
+        },
+        {
+          "id": "d",
+          "text": "Production cycle (raw material needs)"
+        },
+        {
+          "id": "e",
+          "text": "General ledger and reporting system"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "Revenue cycle, Inventory control, Various departments, and Production cycle",
+      "explanation": "Slides 13-48 and 13-50 show those four sources sending purchase/back-order/raw-material needs into the Expenditure Cycle and receiving 'Receipt of goods' notifications back. GL/Reporting only receives outbound 'Purchase and payments data'.",
+      "studyTip": "4 Inbound Requestors: Revenue (back orders), Inventory Control, Various Depts, Production (raw materials).",
+      "slideRef": "13-48, 13-50",
+      "tags": [
+        "overview",
+        "dfd",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-ov-04",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Which activity in the Expenditure Cycle directly mirrors 'Billing' in the Revenue Cycle (Slide 13-51)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordering materials, supplies, and services"
+        },
+        {
+          "id": "b",
+          "text": "Receiving materials, supplies, and services"
+        },
+        {
+          "id": "c",
+          "text": "Approving supplier invoices"
+        },
+        {
+          "id": "d",
+          "text": "Cash disbursements"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "answerSummary": "Approving supplier invoices",
+      "explanation": "Slide 13-51 highlights that the 4 Expenditure Cycle activities directly mirror the 4 Revenue Cycle activities: (1) Sales Order ↔ Ordering, (2) Shipping ↔ Receiving, (3) Billing/AR ↔ Approving Supplier Invoices/AP, (4) Cash Collections ↔ Cash Disbursements.",
+      "distractorNotes": {
+        "a": "Ordering mirrors Sales Order Entry.",
+        "b": "Receiving mirrors Shipping.",
+        "d": "Cash disbursements mirrors Cash collections."
+      },
+      "studyTip": "3rd Activity Mirror: Revenue = Billing/AR (Controller) ↔ Expenditure = Approving Invoices/AP (Controller).",
+      "slideRef": "13-51",
+      "tags": [
+        "mirror",
+        "overview"
+      ]
+    },
+    {
+      "id": "ch13-ov-05",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Which THREE General Controls are explicitly listed on Slide 13-53 for the Expenditure Cycle?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Data processing integrity controls"
+        },
+        {
+          "id": "b",
+          "text": "Restriction of access to master data"
+        },
+        {
+          "id": "c",
+          "text": "Review of all changes to master data"
+        },
+        {
+          "id": "d",
+          "text": "Positive Pay arrangements"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerSummary": "Data processing integrity controls, Restriction of access to master data, and Review of all changes to master data",
+      "explanation": "Slide 13-53 lists exactly those three general controls (matching the master-data integrity controls of Ch. 12). Positive Pay is a Cash Disbursement control (Slide 13-88).",
+      "studyTip": "Slide 13-52 has 4 General Threats; Slide 13-53 prints 3 General Controls (integrity, access restriction, change review).",
+      "slideRef": "13-52, 13-53",
+      "tags": [
+        "general-controls",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-ov-06",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "On the Expenditure Cycle Partial Organization Chart (Slide 13-55), which three units appear under the VP of Manufacturing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sales Order, Warehouse, and Shipping"
+        },
+        {
+          "id": "b",
+          "text": "Purchasing, Receiving, and Inventory Stores"
+        },
+        {
+          "id": "c",
+          "text": "Purchasing, Accounts Payable, and Cashier"
+        },
+        {
+          "id": "d",
+          "text": "Receiving, Controller, and Treasurer"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Purchasing, Receiving, and Inventory Stores",
+      "explanation": "Slide 13-55 shows VP of Manufacturing overseeing Purchasing, Receiving, and Inventory Stores (while Slide 13-67 notes Receiving & Inventory Stores normally report via a Warehouse Manager under VP of Manufacturing).",
+      "distractorNotes": {
+        "a": "Those are Revenue Cycle units (Sales Order is under VP of Marketing).",
+        "c": "AP reports to Controller and Cashier reports to Treasurer (both under CFO).",
+        "d": "Controller and Treasurer report to the CFO."
+      },
+      "studyTip": "Expenditure VP of Mfg = Purchasing + Receiving + Inventory Stores; CFO = Controller (AP) + Treasurer (Cashier).",
+      "slideRef": "13-55, 13-67",
+      "tags": [
+        "org-chart",
+        "overview"
+      ]
+    },
+    {
+      "id": "ch13-ov-07",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "In the Expenditure Cycle Level-0 DFD (Slide 13-51), what flows from '3.0 Approve Supplier Invoices' to '4.0 Cash Disbursements'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Purchase Requisition"
+        },
+        {
+          "id": "b",
+          "text": "Receiving Report"
+        },
+        {
+          "id": "c",
+          "text": "Voucher Package"
+        },
+        {
+          "id": "d",
+          "text": "Bill of Lading"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "answerSummary": "Voucher Package",
+      "explanation": "Slide 13-51 (DFD) and Slide 13-82 show the approved Voucher Package flowing from 3.0 Approve Supplier Invoices to 4.0 Cash Disbursements to authorize payment.",
+      "distractorNotes": {
+        "a": "Purchase requisitions flow into 1.0 Ordering.",
+        "b": "Receiving reports flow from 2.0 Receiving through Inventory Stores to 3.0 Approve Supplier Invoices.",
+        "d": "Bills of lading are Revenue Cycle carrier contracts (Slide 12-27)."
+      },
+      "studyTip": "Expenditure DFD handoffs: Req → 1.0 PO → 2.0 Receiving Report → 3.0 Voucher Package → 4.0 Payment.",
+      "slideRef": "13-51, 13-82",
+      "tags": [
+        "dfd",
+        "documents"
+      ]
+    },
+    {
+      "id": "ch13-ov-08",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "tf",
+      "difficulty": "easy",
+      "prompt": "True or False: Both the Revenue Cycle and the Expenditure Cycle list the exact same four categories of General Threats (inaccurate/invalid master data, unauthorized disclosure, loss/destruction of data, and poor performance).",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "True",
+      "explanation": "Comparing Slide 12-7 and Slide 13-52 confirms identical four general threat categories across both cycles.",
+      "studyTip": "Learn the 4 general threats once—they apply to BOTH Ch. 12 and Ch. 13!",
+      "slideRef": "12-7, 13-52",
+      "tags": [
+        "mirror",
+        "tf"
+      ]
+    },
+    {
+      "id": "ch13-ov-09",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Which cross-cycle document pair represents true mirrors between the Revenue Cycle and the Expenditure Cycle?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Picking Ticket (Rev) ↔ Disbursement Voucher (Exp)"
+        },
+        {
+          "id": "b",
+          "text": "Sales Order (Rev) ↔ Purchase Order (Exp)"
+        },
+        {
+          "id": "c",
+          "text": "Bill of Lading (Rev) ↔ Purchase Requisition (Exp)"
+        },
+        {
+          "id": "d",
+          "text": "Remittance Advice (Rev) ↔ Blind Purchase Order (Exp)"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Sales Order (Rev) ↔ Purchase Order (Exp)",
+      "explanation": "One firm's outgoing Purchase Order (Expenditure Activity 1) becomes the supplier's incoming Sales Order (Revenue Activity 1).",
+      "distractorNotes": {
+        "a": "Picking Ticket triggers warehouse picking; Disbursement Voucher authorizes vendor payment.",
+        "c": "Bill of Lading is a shipping contract; Purchase Requisition is an internal buying request.",
+        "d": "Remittance Advice accompanies customer payment; Blind PO hides ordered quantities from receiving clerks."
+      },
+      "studyTip": "Buyer's PO = Seller's Sales Order; Seller's Sales Invoice = Buyer's Supplier Invoice.",
+      "slideRef": "12-12, 13-51, 13-61",
+      "tags": [
+        "mirror",
+        "documents"
+      ]
+    },
+    {
+      "id": "ch13-ov-10",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "An attacker compromises a clerk's credentials and alters a legitimate vendor's bank routing number inside the supplier master file so next week's ACH payment diverts to the attacker's account. Which General Expenditure Cycle Controls from Slide 13-53 address this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Restriction of access to master data and review of all changes to master data"
+        },
+        {
+          "id": "b",
+          "text": "EOQ reorder point calculation and JIT deliveries"
+        },
+        {
+          "id": "c",
+          "text": "Blind purchase orders and RFID scanning"
+        },
+        {
+          "id": "d",
+          "text": "Cash registers and two people opening customer mail"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Restriction of access to master data and review of all changes to master data",
+      "explanation": "Vendor bank-routing fraud is a classic 'Inaccurate or invalid master data' threat. Restricting master-data access prevents unauthorized edits, and mandatory independent review of all master-data changes catches altered routing numbers before payments run.",
+      "distractorNotes": {
+        "b": "Inventory control methods do not protect supplier master file integrity.",
+        "c": "Receiving dock controls do not inspect vendor bank routing changes.",
+        "d": "Revenue Cycle cash collection controls."
+      },
+      "studyTip": "Supplier master file changes (especially bank accounts!) MUST trigger independent change reviews.",
+      "slideRef": "13-52, 13-53, 13-88",
+      "tags": [
+        "scenario",
+        "general-controls"
+      ]
+    },
+    {
+      "id": "ch13-ov-11",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "In both the Revenue Cycle and Expenditure Cycle org charts, why are Accounting (AR / AP) and Cash Custody (Cashier) placed under different executives beneath the CFO?",
+      "options": [
+        {
+          "id": "a",
+          "text": "So Controller (recording) is segregated from Treasurer (cash custody), preventing employees from stealing cash and hiding it in accounting records"
+        },
+        {
+          "id": "b",
+          "text": "Because the Controller reports to VP of Manufacturing while Treasurer reports to CEO"
+        },
+        {
+          "id": "c",
+          "text": "To eliminate the need for monthly bank reconciliations"
+        },
+        {
+          "id": "d",
+          "text": "So AP clerks can sign checks faster"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Segregates Controller (recording) from Treasurer (cash custody) so cash theft cannot be concealed in records",
+      "explanation": "Both Slide 12-10 and Slide 13-55 split CFO into Controller (Recording: Billing/AR/AP) and Treasurer (Cashier + Credit Manager) to enforce core Segregation of Duties between custody and recording.",
+      "distractorNotes": {
+        "b": "Both Controller and Treasurer report to the CFO.",
+        "c": "Independent bank reconciliations remain mandatory.",
+        "d": "AP clerks must NEVER write or sign checks (Slide 13-87)."
+      },
+      "studyTip": "CFO splits Recording (Controller) from Custody (Treasurer) in BOTH chapters!",
+      "slideRef": "12-10, 13-55",
+      "tags": [
+        "org-chart",
+        "sod",
+        "mirror"
+      ]
+    },
+    {
+      "id": "ch13-ov-12",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "topic": "Expenditure Cycle Overview & General Controls",
+      "type": "short-recall",
+      "difficulty": "medium",
+      "prompt": "Map each of the four Expenditure Cycle activities to its Revenue Cycle mirror activity and name the primary department performing each Expenditure activity.",
+      "options": [],
+      "correct": [],
+      "modelAnswerPoints": [
+        "1. Ordering materials, supplies, and services (Purchasing Dept. → VP of Manufacturing) ↔ Mirrors Sales Order Entry.",
+        "2. Receiving materials, supplies, and services (Receiving & Inventory Stores → Warehouse Mgr → VP of Manufacturing) ↔ Mirrors Shipping.",
+        "3. Approving supplier invoices (Accounts Payable → Controller) ↔ Mirrors Billing & AR.",
+        "4. Cash disbursements (Cashier → Treasurer) ↔ Mirrors Cash Collections."
+      ],
+      "answerSummary": "Ordering (Purchasing) ↔ Sales Order; Receiving (Receiving/Stores) ↔ Shipping; Approving Invoices (AP) ↔ Billing/AR; Cash Disbursements (Cashier) ↔ Cash Collections.",
+      "explanation": "Slide 13-51 explicitly highlights that the four expenditure activities mirror the revenue cycle, and Slides 13-55, 13-68, 13-76, and 13-83 map each activity onto the org chart.",
+      "studyTip": "Knowing the 4-way mirror lets you cross-check every org-chart and document question instantly!",
+      "slideRef": "13-51, 13-55, 13-68, 13-76, 13-83",
+      "tags": [
+        "short-recall",
+        "mirror"
+      ]
+    },
+    {
+      "id": "ch13-ord-01",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Under Economic Order Quantity (EOQ), the optimal order size minimizes the sum of which three costs (Slide 13-56)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordering costs, carrying costs, and stockout costs"
+        },
+        {
+          "id": "b",
+          "text": "Freight costs, rework costs, and sales commission costs"
+        },
+        {
+          "id": "c",
+          "text": "Manufacturing labor, advertising, and bad-debt costs"
+        },
+        {
+          "id": "d",
+          "text": "Credit card fees, lockbox fees, and audit fees"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Ordering costs, carrying costs, and stockout costs",
+      "explanation": "Slide 13-56 defines EOQ as the traditional approach minimizing ordering costs + carrying costs + stockout costs, and also calculating the reorder point.",
+      "distractorNotes": {
+        "b": "Rework costs are tracked in supplier performance evaluation (Slide 13-60), not the EOQ formula.",
+        "c": "Unrelated operating costs.",
+        "d": "Cash collection banking fees (Chapter 12)."
+      },
+      "studyTip": "EOQ minimizes O-C-S: Ordering + Carrying + Stockout costs (and sets Reorder Point!).",
+      "slideRef": "13-56",
+      "tags": [
+        "eoq",
+        "inventory"
+      ]
+    },
+    {
+      "id": "ch13-ord-02",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "What is the fundamental difference between MRP and JIT inventory control systems (Slide 13-57)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "MRP schedules purchasing around improved sales FORECASTS; JIT purchases/produces only in response to ACTUAL sales with frequent small deliveries"
+        },
+        {
+          "id": "b",
+          "text": "JIT relies heavily on long-range forecasts; MRP relies only on actual customer receipts"
+        },
+        {
+          "id": "c",
+          "text": "MRP eliminates all inventory; JIT stores large safety buffers"
+        },
+        {
+          "id": "d",
+          "text": "Both MRP and JIT ignore delivery dependability"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "MRP schedules around forecasts; JIT responds to actual sales with frequent small deliveries directly to production",
+      "explanation": "Slide 13-57 contrasts MRP (reduces inventory via improved forecasting and scheduling) against JIT (minimizes/eliminates inventory by buying/producing only in response to actual sales via frequent, small deliveries straight to production).",
+      "distractorNotes": {
+        "b": "Reversed—MRP is forecast-driven, JIT is actual-sales-driven.",
+        "c": "Reversed—JIT tries to eliminate inventory; EOQ keeps enough buffer stock so production isn't interrupted.",
+        "d": "Slide 13-59 stresses that dependability is ESPECIALLY critical in JIT systems."
+      },
+      "studyTip": "EOQ = Buffer stock; MRP = Forecast-driven schedule; JIT = Actual sales + small frequent deliveries.",
+      "slideRef": "13-56, 13-57",
+      "tags": [
+        "mrp",
+        "jit",
+        "comparison"
+      ]
+    },
+    {
+      "id": "ch13-ord-03",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Which pieces of information are identified on a Purchase Requisition according to Slide 13-58?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Who is requesting the goods, where they should be delivered, and when they're needed"
+        },
+        {
+          "id": "b",
+          "text": "Item numbers, descriptions, quantities, and prices"
+        },
+        {
+          "id": "c",
+          "text": "Possibly a suggested supplier"
+        },
+        {
+          "id": "d",
+          "text": "Department number and account number to be charged"
+        },
+        {
+          "id": "e",
+          "text": "Receiving clerk's inspection signature"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "Requester, delivery location/date, item details/prices, optional suggested supplier, and department/account # to charge",
+      "explanation": "Slide 13-58 lists all four groups of fields on a purchase requisition. The receiving clerk's inspection signature belongs on the Receiving Report (Slide 13-70).",
+      "studyTip": "Purchase Requisition = internal request (includes dept/account # to charge!).",
+      "slideRef": "13-58",
+      "tags": [
+        "documents",
+        "ordering",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-ord-04",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "What are the three key criteria for selecting a supplier, and what does ISO 9000 certification indicate (Slide 13-59)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Price, Quality, Dependability; ISO 9000 recognizes that the supplier has adequate quality control processes"
+        },
+        {
+          "id": "b",
+          "text": "Size, Proximity, Credit Terms; ISO 9000 guarantees the lowest unit price"
+        },
+        {
+          "id": "c",
+          "text": "Speed, EDI support, Discounts; ISO 9000 verifies bank solvency"
+        },
+        {
+          "id": "d",
+          "text": "Rework, Scrap, Carrying Cost; ISO 9000 certifies tax compliance"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Price, Quality, Dependability; ISO 9000 confirms adequate supplier quality control processes",
+      "explanation": "Slide 13-59 identifies Price, Quality, and Dependability (especially vital in JIT) and defines ISO 9000 certification as recognizing adequate supplier quality control processes.",
+      "distractorNotes": {
+        "b": "ISO 9000 measures quality control processes, not lowest price.",
+        "c": "ISO 9000 has nothing to do with bank solvency.",
+        "d": "ISO 9000 is a quality standard, not tax compliance."
+      },
+      "studyTip": "Supplier Selection = P-Q-D (Price, Quality, Dependability) + ISO 9000 for Quality!",
+      "slideRef": "13-59",
+      "tags": [
+        "ordering",
+        "iso-9000"
+      ]
+    },
+    {
+      "id": "ch13-ord-05",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "On what basis should the Purchasing function be evaluated and rewarded (Slide 13-60)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Minimizing the unit purchase price of goods only"
+        },
+        {
+          "id": "b",
+          "text": "Minimizing TOTAL costs (including purchase prices, rework/scrap costs, and delivery performance)"
+        },
+        {
+          "id": "c",
+          "text": "Maximizing the number of purchase orders issued per month"
+        },
+        {
+          "id": "d",
+          "text": "Switching to a brand-new supplier on every order"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Minimizing TOTAL costs (including purchase prices, rework/scrap, and delivery performance)",
+      "explanation": "Slide 13-60 stresses evaluating purchasing on minimizing total costs—tracking purchase prices, rework/scrap costs, and delivery performance—not just initial purchase price (which encourages buying cheap, defective goods).",
+      "distractorNotes": {
+        "a": "Slide 13-60 explicitly warns NOT to evaluate solely on purchase price.",
+        "c": "Number of POs processed is the major COST DRIVER of purchasing (Slide 13-62)—more POs mean higher cost!",
+        "d": "Selected suppliers should be stored in the product inventory master file so selection isn't repeated every time."
+      },
+      "studyTip": "Hold purchasing managers accountable for REWORK & SCRAP costs (Slide 13-60, 13-66)!",
+      "slideRef": "13-60, 13-66",
+      "tags": [
+        "ordering",
+        "performance"
+      ]
+    },
+    {
+      "id": "ch13-ord-06",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Legally, what dual role does a Purchase Order (PO) serve (Slide 13-61)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both a receiving report and a debit memo"
+        },
+        {
+          "id": "b",
+          "text": "Both a contract and a promise to pay"
+        },
+        {
+          "id": "c",
+          "text": "Both a bill of lading and a freight bill"
+        },
+        {
+          "id": "d",
+          "text": "Both a turnaround document and a monthly statement"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Both a contract and a promise to pay",
+      "explanation": "Slide 13-61 explicitly states: 'The PO is both a contract and a promise to pay,' formally requesting a supplier to sell and deliver specified products at specified prices.",
+      "distractorNotes": {
+        "a": "Receiving reports verify receipt; debit memos adjust for returns/discounts.",
+        "c": "Bill of lading is a legal contract with the carrier in Ch. 12.",
+        "d": "Remittance advice and monthly statements are Revenue Cycle billing documents."
+      },
+      "studyTip": "PO = Contract + Promise to Pay. BoL = Legal contract for goods in transit.",
+      "slideRef": "13-61",
+      "tags": [
+        "documents",
+        "ordering"
+      ]
+    },
+    {
+      "id": "ch13-ord-07",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "The major cost driver in purchasing is the number of purchase orders processed. Which FOUR IT/procurement tools on Slide 13-62 cut purchasing time and cost?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Using EDI to transmit purchase orders"
+        },
+        {
+          "id": "b",
+          "text": "Using vendor-managed inventory (VMI) systems"
+        },
+        {
+          "id": "c",
+          "text": "Reverse auctions"
+        },
+        {
+          "id": "d",
+          "text": "Pre-award audits"
+        },
+        {
+          "id": "e",
+          "text": "Electronic lockboxes"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "EDI PO transmission, Vendor-Managed Inventory (VMI), Reverse auctions, and Pre-award audits",
+      "explanation": "Slide 13-62 lists exactly those four tools to cut purchasing time and cost. Electronic lockboxes belong to Chapter 12 Cash Collections (Slide 12-42).",
+      "studyTip": "Slide 13-62 IT Quad: EDI, VMI, Reverse Auctions, Pre-Award Audits!",
+      "slideRef": "13-62",
+      "tags": [
+        "it",
+        "ordering",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-ord-08",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Why does Slide 13-64 spotlight Kickbacks (Threat No. 6) as an especially dangerous Ordering threat?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because kickbacks cause duplicate customer shipments"
+        },
+        {
+          "id": "b",
+          "text": "Because gifts to buyers to influence supplier selection typically trigger inflated prices, unneeded purchases, and inferior quality"
+        },
+        {
+          "id": "c",
+          "text": "Because kickbacks eliminate the need for approved supplier lists"
+        },
+        {
+          "id": "d",
+          "text": "Because kickbacks only occur in Balance-Forward billing"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Kickbacks typically trigger inflated prices, buying unneeded items, and buying goods of inferior quality",
+      "explanation": "Slide 13-64 explains that kickbacks—gifts from suppliers to purchasing agents to influence vendor choice—result in multiple preceding threats: paying inflated prices, buying unneeded items, and buying inferior-quality goods.",
+      "distractorNotes": {
+        "a": "Duplicate shipments are a Revenue Cycle shipping error.",
+        "c": "Approved supplier lists are needed even MORE to prevent kickback-driven vendor choices.",
+        "d": "Unrelated to AR billing methods."
+      },
+      "studyTip": "Kickbacks = 'Multiplier Threat' causing Inflated Prices + Unneeded Items + Inferior Quality!",
+      "slideRef": "13-64",
+      "tags": [
+        "kickbacks",
+        "threats-controls"
+      ]
+    },
+    {
+      "id": "ch13-ord-09",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Select ALL FOUR controls listed on Slide 13-66 specifically to combat Kickbacks.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Requiring purchasing agents to disclose financial and personal interests in suppliers"
+        },
+        {
+          "id": "b",
+          "text": "Training employees in how to respond to offers of gifts from suppliers"
+        },
+        {
+          "id": "c",
+          "text": "Job rotation and mandatory vacations"
+        },
+        {
+          "id": "d",
+          "text": "Supplier audits"
+        },
+        {
+          "id": "e",
+          "text": "Blind purchase orders"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "Conflict-of-interest disclosures, gift-offer training, job rotation & mandatory vacations, and supplier audits",
+      "explanation": "Slide 13-66 lists those exact four anti-kickback controls. Blind POs are a Receiving control against counting mistakes (Slide 13-74).",
+      "studyTip": "Anti-Kickback 4: Disclose interests, Gift training, Job rotation/mandatory vacations, Supplier audits.",
+      "slideRef": "13-64, 13-66",
+      "tags": [
+        "kickbacks",
+        "controls",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-ord-10",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "tf",
+      "difficulty": "medium",
+      "prompt": "True or False: Once a supplier is selected for a frequently ordered item, their identity should be stored in the product inventory master file (alongside alternates) so the full supplier-selection process does not have to be repeated every time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "True",
+      "explanation": "Slide 13-60 explains that storing the chosen supplier and potential alternates in the product inventory master file avoids repeating selection on routine orders (whereas seldom-ordered items may repeat the selection process each time).",
+      "studyTip": "Frequent items → store preferred supplier + alternates in master file; Seldom-ordered → repeat selection.",
+      "slideRef": "13-60",
+      "tags": [
+        "ordering",
+        "tf"
+      ]
+    },
+    {
+      "id": "ch13-ord-11",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "A buyer who has handled the same steel category for 9 years without taking a single vacation receives luxury sports tickets from a vendor. Recently, steel unit costs rose 18% above market and factory scrap doubled. Which Ordering threat is most likely occurring and what controls were missing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Threat: Kickbacks → Missing: Job rotation & mandatory vacations, conflict-of-interest disclosures, gift-offer training, supplier audits, competitive bidding, and holding purchasing accountable for rework/scrap"
+        },
+        {
+          "id": "b",
+          "text": "Threat: Duplicate payments → Missing: Cancelling supporting documents"
+        },
+        {
+          "id": "c",
+          "text": "Threat: Accepting unordered items → Missing: Valid PO check at receiving dock"
+        },
+        {
+          "id": "d",
+          "text": "Threat: Check alteration → Missing: Positive Pay"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Kickbacks → Missing job rotation/mandatory vacations, interest disclosures, gift training, supplier audits, competitive bidding, and rework/scrap accountability",
+      "explanation": "Refusing vacations, accepting supplier gifts, rising prices, and spiking scrap are textbook indicators of Kickbacks (Slide 13-64), mitigated by the controls on Slides 13-65 and 13-66.",
+      "distractorNotes": {
+        "b": "Cash disbursements threat (Slide 13-85).",
+        "c": "Receiving dock threat (Slide 13-73).",
+        "d": "Cash disbursements threat (Slide 13-85)."
+      },
+      "studyTip": "No vacations + supplier gifts + rising prices/scrap = classic Kickback audit red flag!",
+      "slideRef": "13-64, 13-65, 13-66",
+      "tags": [
+        "scenario",
+        "kickbacks"
+      ]
+    },
+    {
+      "id": "ch13-ord-12",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "scenario",
+      "difficulty": "medium",
+      "prompt": "Three branch managers independently order office printers without checking company-wide inventory, resulting in 40 surplus printers sitting in the central warehouse. Which Slide 13-65 controls directly address 'Purchasing items not needed'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perpetual inventory system, review and approval of purchase requisitions, and a centralized purchasing function"
+        },
+        {
+          "id": "b",
+          "text": "ISO 9000 certification and delivery performance tracking"
+        },
+        {
+          "id": "c",
+          "text": "Positive Pay and check protection machines"
+        },
+        {
+          "id": "d",
+          "text": "EDI encryption and supplier audits"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Perpetual inventory system, review/approval of purchase requisitions, and centralized purchasing",
+      "explanation": "Slide 13-65 specifically prescribes those three controls to prevent 'Purchasing items not needed': centralized purchasing sees company-wide stock, perpetual records show existing units, and requisition approval blocks redundant orders.",
+      "distractorNotes": {
+        "b": "Mitigates unreliable suppliers (Slide 13-66).",
+        "c": "Mitigates check alteration (Slide 13-88).",
+        "d": "Mitigates unauthorized suppliers and kickbacks."
+      },
+      "studyTip": "Decentralized branches buying duplicate items → Centralized Purchasing + Requisition Approval + Perpetual Inventory!",
+      "slideRef": "13-63, 13-65",
+      "tags": [
+        "scenario",
+        "ordering",
+        "controls"
+      ]
+    },
+    {
+      "id": "ch13-rec-01",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "What are the two major responsibilities of the Receiving Department (Slides 13-68, 13-69)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Selecting suppliers and issuing purchase orders"
+        },
+        {
+          "id": "b",
+          "text": "Deciding whether to accept delivery (valid PO?) and verifying the quantity and quality of delivered goods"
+        },
+        {
+          "id": "c",
+          "text": "Approving vendor invoices and writing checks"
+        },
+        {
+          "id": "d",
+          "text": "Preparing purchase requisitions and negotiating payment discounts"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Deciding whether to accept delivery (valid PO) and verifying quantity and quality of delivered goods",
+      "explanation": "Slides 13-68 and 13-69 explicitly state Receiving's two responsibilities: (1) deciding whether to accept delivery based on a valid PO, and (2) counting/inspecting to verify quantity and quality.",
+      "distractorNotes": {
+        "a": "Purchasing department responsibilities (Slide 13-55).",
+        "c": "AP approves invoices and Cashier writes checks.",
+        "d": "Requisitions come from user departments/inventory control; Purchasing negotiates terms."
+      },
+      "studyTip": "Receiving's 2 jobs: (1) Should we accept it? (Valid PO?) (2) Count & inspect it!",
+      "slideRef": "13-68, 13-69",
+      "tags": [
+        "receiving",
+        "responsibilities"
+      ]
+    },
+    {
+      "id": "ch13-rec-02",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "According to Slide 13-67, to whom do Receiving and Inventory Stores normally report?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Warehouse Manager, who reports to the VP of Manufacturing"
+        },
+        {
+          "id": "b",
+          "text": "Accounts Payable Manager, who reports to the Controller"
+        },
+        {
+          "id": "c",
+          "text": "Cashier, who reports to the Treasurer"
+        },
+        {
+          "id": "d",
+          "text": "Sales Order Manager, who reports to the VP of Marketing"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Warehouse Manager, who reports to the VP of Manufacturing",
+      "explanation": "Slide 13-67 specifies that both Receiving and Inventory Stores normally report to the Warehouse Manager, who reports to the VP of Manufacturing (depicted under VP of Manufacturing on Slide 13-68), and receipt must be communicated to Inventory Control.",
+      "distractorNotes": {
+        "b": "AP is under the Controller for recording/invoice approval.",
+        "c": "Cashier is under the Treasurer for cash disbursements.",
+        "d": "VP of Marketing is a Revenue Cycle executive."
+      },
+      "studyTip": "Even though both sit under Warehouse Mgr / VP Mfg, Receiving and Inventory Stores MUST be segregated from each other (Slide 13-74)!",
+      "slideRef": "13-67, 13-68, 13-74",
+      "tags": [
+        "org-chart",
+        "receiving"
+      ]
+    },
+    {
+      "id": "ch13-rec-03",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "What is the primary document created during Receiving, and what details does it capture (Slide 13-70)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Packing slip — captures customer address and carrier fee"
+        },
+        {
+          "id": "b",
+          "text": "Receiving report — captures date received, shipper, supplier, PO #, item details/unit/qty, plus receiver/inspector signature and comments"
+        },
+        {
+          "id": "c",
+          "text": "Disbursement voucher — captures check number and early-payment discount"
+        },
+        {
+          "id": "d",
+          "text": "Purchase requisition — captures department and account number to charge"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Receiving report (date, shipper, supplier, PO #, item/unit/qty, signature & comments)",
+      "explanation": "Slide 13-70 defines the Receiving Report as the primary receiving document recording date received, shipper, supplier, PO number, item details/unit of measure/quantity, and receiver/inspector signature & comments.",
+      "distractorNotes": {
+        "a": "Packing slip comes from the supplier/shipper.",
+        "c": "Disbursement voucher is created by Accounts Payable (Slide 13-78).",
+        "d": "Purchase requisition initiates Ordering (Slide 13-58)."
+      },
+      "studyTip": "Signature on the Receiving Report establishes personal accountability for the count (Slide 13-74)!",
+      "slideRef": "13-70, 13-74",
+      "tags": [
+        "documents",
+        "receiving"
+      ]
+    },
+    {
+      "id": "ch13-rec-04",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Why does Slide 13-74 instruct organizations NOT to inform receiving employees about the quantity ordered (i.e., use a Blind PO)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To keep vendor prices secret from competitors"
+        },
+        {
+          "id": "b",
+          "text": "To force receiving clerks to actually count delivered items, preventing mistakes in counting"
+        },
+        {
+          "id": "c",
+          "text": "To speed up truck unloading by letting clerks skip physical inspection"
+        },
+        {
+          "id": "d",
+          "text": "To replace the need for a valid purchase order"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Forces receiving clerks to physically count goods, mitigating 'Mistakes in counting'",
+      "explanation": "Hiding the ordered quantity on Receiving's copy of the PO (Blind PO) prevents clerks from lazily copying the ordered quantity without counting the actual delivery.",
+      "distractorNotes": {
+        "a": "Prices aren't the reason for hiding quantities on the receiving dock.",
+        "c": "It intentionally requires a real physical count rather than skipping inspection.",
+        "d": "Receiving still verifies a valid open PO exists before accepting delivery (Slide 13-69)."
+      },
+      "studyTip": "Blind PO = PO number & item description VISIBLE (to verify valid order), Quantity Ordered HIDDEN (to force counting)!",
+      "slideRef": "13-69, 13-73, 13-74",
+      "tags": [
+        "blind-po",
+        "controls",
+        "receiving"
+      ]
+    },
+    {
+      "id": "ch13-rec-05",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "When delivered goods are damaged or of inferior quality and the supplier agrees to a return or discount, who resolves it and where do the THREE copies of the Debit Memo go (Slide 13-71)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Receiving clerk resolves it; copies go to Cashier, CEO, and Customer"
+        },
+        {
+          "id": "b",
+          "text": "Purchasing agent resolves it; 3 copies go to (1) Supplier (returns Credit Memo), (2) Accounts Payable (adjusts payable), and (3) Shipping (returns with goods)"
+        },
+        {
+          "id": "c",
+          "text": "Accounts Payable resolves it; 3 copies go to Warehouse, Controller, and Bank"
+        },
+        {
+          "id": "d",
+          "text": "Credit Manager resolves it; 3 copies go to Sales Order, Billing, and AR"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Purchasing agent resolves; Debit Memo copies go to Supplier (returns Credit Memo), Accounts Payable, and Shipping",
+      "explanation": "Slide 13-71 states the purchasing agent resolves receiving exceptions with the supplier, and a 3-copy Debit Memo goes to: (1) Supplier (who returns a Credit Memo acknowledging it), (2) AP (to adjust AP), and (3) Shipping (to accompany returned goods).",
+      "distractorNotes": {
+        "a": "Purchasing agent—not Receiving—negotiates with the supplier.",
+        "c": "Incorrect resolver and routing.",
+        "d": "Credit Manager handles Revenue Cycle customer returns via Credit Memos (Slide 12-36)."
+      },
+      "studyTip": "Debit Memo 3-Copy Rule: S-A-S → Supplier (sends Credit Memo back), AP (adjusts balance), Shipping (ships goods back).",
+      "slideRef": "13-70, 13-71",
+      "tags": [
+        "debit-memo",
+        "exceptions",
+        "receiving"
+      ]
+    },
+    {
+      "id": "ch13-rec-06",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "How do 'Audits' (freight audits) improve the efficiency and effectiveness of the Receiving activity according to Slide 13-72?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They count petty cash funds unexpectedly"
+        },
+        {
+          "id": "b",
+          "text": "They identify opportunities to cut freight costs and ensure suppliers are not billing for transportation costs they are supposed to assume"
+        },
+        {
+          "id": "c",
+          "text": "They verify customer credit limits before picking"
+        },
+        {
+          "id": "d",
+          "text": "They test website traffic to increase sales"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Identify ways to cut freight costs and ensure suppliers don't bill buyer for freight the supplier agreed to assume",
+      "explanation": "Slide 13-72 includes an explicit callout box explaining that audits identify opportunities to cut freight costs and ensure suppliers are not billing for transportation costs they are supposed to assume.",
+      "distractorNotes": {
+        "a": "Surprise petty cash audits are a Cash Disbursements control (Slide 13-88).",
+        "c": "Revenue Cycle sales order control.",
+        "d": "Revenue Cycle website design point (Slide 12-19)."
+      },
+      "studyTip": "Slide 13-72 Freight Audits catch suppliers sneaking FOB-Destination freight charges onto your bill!",
+      "slideRef": "13-72",
+      "tags": [
+        "receiving",
+        "it",
+        "audits"
+      ]
+    },
+    {
+      "id": "ch13-rec-07",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Which TWO controls on Slide 13-74 specifically address the Receiving threat 'Verifying receipt of services' (where no physical boxes arrive at the dock)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Budgetary controls"
+        },
+        {
+          "id": "b",
+          "text": "Audits"
+        },
+        {
+          "id": "c",
+          "text": "Bar-codes and RFID tags"
+        },
+        {
+          "id": "d",
+          "text": "Blind purchase orders"
+        }
+      ],
+      "correct": [
+        "a",
+        "b"
+      ],
+      "answerSummary": "Budgetary controls and Audits",
+      "explanation": "Because services (like consulting, landscaping, or IT maintenance) cannot be bar-coded or counted on a dock, Slide 13-74 prescribes Budgetary controls and Audits (and Slide 13-86 similarly lists Budgets for services).",
+      "studyTip": "Services can't be scanned with RFID → Control them with BUDGETS & AUDITS!",
+      "slideRef": "13-73, 13-74, 13-86",
+      "tags": [
+        "threats-controls",
+        "receiving",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-rec-08",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Which controls on Slide 13-74 mitigate 'Mistakes in counting' during Receiving?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Do not inform receiving employees about quantity ordered (Blind PO)"
+        },
+        {
+          "id": "b",
+          "text": "Require receiving employees to sign receiving report & provide incentives"
+        },
+        {
+          "id": "c",
+          "text": "Use of bar-codes and RFID tags"
+        },
+        {
+          "id": "d",
+          "text": "ERP configuration to flag discrepancies exceeding a tolerance threshold"
+        },
+        {
+          "id": "e",
+          "text": "Positive Pay with the bank"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "Blind PO, signed receiving report, incentives, documented transfer, bar-codes/RFID, and ERP tolerance threshold flags",
+      "explanation": "Slide 13-74 lists all of those controls against counting mistakes (plus documenting transfer of goods to inventory). Positive Pay prevents check alteration in Cash Disbursements.",
+      "studyTip": "ERP Tolerance Flags automatically escalate count mismatches beyond acceptable limits for investigation!",
+      "slideRef": "13-73, 13-74",
+      "tags": [
+        "threats-controls",
+        "receiving",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-rec-09",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "What are the three possible exceptions encountered during Receiving (Slide 13-70)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quantity differs from ordered; goods are damaged; goods are of inferior quality"
+        },
+        {
+          "id": "b",
+          "text": "Customer exceeds credit limit; customer is new; customer is past due"
+        },
+        {
+          "id": "c",
+          "text": "Check altered; duplicate payment; missed discount"
+        },
+        {
+          "id": "d",
+          "text": "Invoice missing; supplier unlisted; bank lacks EDI"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Quantity differs from ordered, damaged goods, and inferior quality",
+      "explanation": "Slide 13-70 lists those exact three receiving exceptions, which the purchasing agent resolves with the supplier (Slide 13-71).",
+      "distractorNotes": {
+        "b": "Triggers for Specific Credit Authorization in Ch. 12 (Slide 12-15).",
+        "c": "Cash Disbursements threats (Slide 13-85).",
+        "d": "AP, Ordering, and EFT/FEDI issues."
+      },
+      "studyTip": "3 Receiving Exceptions: Wrong Qty, Damaged, Inferior Quality.",
+      "slideRef": "13-70",
+      "tags": [
+        "exceptions",
+        "receiving"
+      ]
+    },
+    {
+      "id": "ch13-rec-10",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "tf",
+      "difficulty": "easy",
+      "prompt": "True or False: Accepting un-ordered deliveries is harmless as long as the company refuses to pay the vendor's invoice later.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "False",
+      "explanation": "Slide 13-69 explicitly notes that accepting un-ordered goods wastes time, handling, and storage—so Receiving must verify a valid open PO exists BEFORE accepting delivery.",
+      "studyTip": "No open PO in the system? Turn the delivery truck away at the dock!",
+      "slideRef": "13-69, 13-74",
+      "tags": [
+        "receiving",
+        "tf"
+      ]
+    },
+    {
+      "id": "ch13-rec-11",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "A receiving dock worker accepts a pallet of 500 router units, signs the receiving report for 500, pockets 25 units before wheeling the pallet into unlocked Inventory Stores (where nobody countersigns custody), and walks out. Which Slide 13-74 controls were missing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Segregation of duties between receiving and inventory custody, restricted physical access to inventory, documented transfer between receiving and inventory employees, and periodic physical counts reconciled to recorded quantities"
+        },
+        {
+          "id": "b",
+          "text": "Requiring detailed receipts for P-card purchases"
+        },
+        {
+          "id": "c",
+          "text": "Using a dedicated banking PC and ACH blocks"
+        },
+        {
+          "id": "d",
+          "text": "Evaluated Receipt Settlement (ERS)"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "SoD (custody vs. receiving), restricted physical access, documented handoff transfers, and periodic physical counts reconciled to records",
+      "explanation": "When Inventory Stores independently counts and countersigns the handoff from Receiving inside restricted storage, skimming 25 units between dock and shelf is immediately exposed.",
+      "distractorNotes": {
+        "b": "Approving supplier invoices control for P-cards (Slide 13-81).",
+        "c": "Cash disbursements EFT controls (Slide 13-87).",
+        "d": "ERS pays from Receiving Report × PO Price—it would actually pay for all 500 units if Receiving isn't checked by Stores!"
+      },
+      "studyTip": "Documented handoff between Receiving → Inventory Stores creates an unbroken custody chain!",
+      "slideRef": "13-73, 13-74, 13-86",
+      "tags": [
+        "scenario",
+        "sod",
+        "receiving"
+      ]
+    },
+    {
+      "id": "ch13-rec-12",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "topic": "Receiving & Storing Goods",
+      "type": "scenario",
+      "difficulty": "medium",
+      "prompt": "A manufacturer hires an outside janitorial contractor who bills $12,000/month, but several floors are never cleaned and the vendor bills for extra phantom hours. Because no physical goods arrive on the receiving dock, how should management control 'Verifying receipt of services'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Require Blind POs and RFID tags on mops"
+        },
+        {
+          "id": "b",
+          "text": "Use budgetary controls (investigating variances) and periodic audits of service performance/billing"
+        },
+        {
+          "id": "c",
+          "text": "Issue a 3-copy Debit Memo to Shipping"
+        },
+        {
+          "id": "d",
+          "text": "Use a check protection machine"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Budgetary controls and audits",
+      "explanation": "Slide 13-74 (and Slide 13-86) specifically identify Budgets (for services) and Audits as the controls for verifying receipt of intangible services.",
+      "distractorNotes": {
+        "a": "Physical counting/RFID doesn't verify intangible service hours.",
+        "c": "Shipping cannot return intangible cleaning services.",
+        "d": "Check protection prevents check alteration, not service overbilling."
+      },
+      "studyTip": "Intangible services → Budgetary controls + Audits!",
+      "slideRef": "13-73, 13-74, 13-86",
+      "tags": [
+        "scenario",
+        "services",
+        "receiving"
+      ]
+    },
+    {
+      "id": "ch13-inv-01",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Which department approves vendor invoices for payment, and to whom does it report (Slides 13-75, 13-76)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accounts Payable → Controller"
+        },
+        {
+          "id": "b",
+          "text": "Accounts Payable → Treasurer"
+        },
+        {
+          "id": "c",
+          "text": "Cashier → Treasurer"
+        },
+        {
+          "id": "d",
+          "text": "Purchasing → VP of Manufacturing"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Accounts Payable → Controller",
+      "explanation": "Slides 13-75 and 13-76 show Accounts Payable approving supplier invoices under the Controller, strictly separated from the Cashier (under the Treasurer) who issues actual payments.",
+      "distractorNotes": {
+        "b": "Treasurer oversees the Cashier (custody of cash), not AP.",
+        "c": "Cashier executes payment AFTER AP approves the invoice.",
+        "d": "Purchasing issues POs and must be separated from invoice approval."
+      },
+      "studyTip": "Approval (AP → Controller) is ALWAYS separated from Payment (Cashier → Treasurer)!",
+      "slideRef": "13-75, 13-76",
+      "tags": [
+        "org-chart",
+        "ap"
+      ]
+    },
+    {
+      "id": "ch13-inv-02",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "When does the LEGAL obligation to pay a supplier arise, and what accounting implication does the delay before invoice approval create (Slide 13-75)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arises when the Purchase Order is signed; requires reversing all open POs"
+        },
+        {
+          "id": "b",
+          "text": "Arises when goods are received; timing difference before invoice approval may necessitate adjusting entries at fiscal period-end"
+        },
+        {
+          "id": "c",
+          "text": "Arises only when the check clears the bank; no adjusting entries are needed"
+        },
+        {
+          "id": "d",
+          "text": "Arises when the supplier prepares a sales order; creates a deferred revenue entry"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Arises when goods are received; timing difference may require fiscal period-end adjusting entries",
+      "explanation": "Slide 13-75 highlights that while legal obligation arises upon receipt of goods, most firms record/pay only after receiving and approving the invoice—making period-end adjusting entries necessary when goods arrive before the invoice.",
+      "distractorNotes": {
+        "a": "A PO is a contract/promise to pay upon delivery, not a recorded liability before goods arrive.",
+        "c": "Waiting until check clearing violates accrual accounting.",
+        "d": "Deferred revenue applies to customer prepayments, not vendor purchases."
+      },
+      "studyTip": "Goods received Dec 31 + Invoice arrives Jan 5 = Must accrue liability via period-end Adjusting Entry!",
+      "slideRef": "13-75",
+      "tags": [
+        "ap",
+        "accrual"
+      ]
+    },
+    {
+      "id": "ch13-inv-03",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "To achieve its objective of authorizing payment ONLY for goods ordered and actually received, Accounts Payable requires documents from which two departments (Slide 13-77)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Purchasing (valid Purchase Order) and Receiving (Receiving Report)"
+        },
+        {
+          "id": "b",
+          "text": "Sales Order (Sales Order) and Shipping (Packing Slip)"
+        },
+        {
+          "id": "c",
+          "text": "Treasurer (Bank Statement) and Mailroom (Remittance List)"
+        },
+        {
+          "id": "d",
+          "text": "Inventory Control (EOQ formula) and HR (Commission report)"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Purchasing (Purchase Order) and Receiving (Receiving Report)",
+      "explanation": "Slide 13-77 states AP matches the supplier invoice against Purchasing's valid PO (proving goods were ordered) and Receiving's Receiving Report (proving goods were actually received).",
+      "distractorNotes": {
+        "b": "Those feed Billing in the Revenue Cycle (Slide 12-31).",
+        "c": "Revenue Cycle cash collection documents.",
+        "d": "Unrelated to verifying vendor invoices."
+      },
+      "studyTip": "Classic 3-Way Match in AP: Supplier Invoice + PO (Purchasing) + Receiving Report (Receiving)!",
+      "slideRef": "13-77",
+      "tags": [
+        "ap",
+        "three-way-match"
+      ]
+    },
+    {
+      "id": "ch13-inv-04",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "How does a Non-Voucher System differ from a Voucher System in processing supplier invoices (Slide 13-78)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non-voucher eliminates vendor invoices using ERS; Voucher requires paper checks only"
+        },
+        {
+          "id": "b",
+          "text": "Non-voucher posts each approved invoice to an open-invoice file (moved to paid-invoice file once paid); Voucher system additionally creates a Disbursement Voucher listing outstanding invoices and net amount payable"
+        },
+        {
+          "id": "c",
+          "text": "Non-voucher combines approval and check writing; Voucher combines purchasing and receiving"
+        },
+        {
+          "id": "d",
+          "text": "Non-voucher is only for retail firms; Voucher is only for service firms"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Non-voucher tracks individual invoices (open → paid file); Voucher system adds a Disbursement Voucher summarizing net payable across invoices",
+      "explanation": "Slide 13-78 explains that Non-Voucher posts each approved invoice to supplier AP records and an open-invoice file (moving to paid-invoice file upon payment), whereas a Voucher System also generates a Disbursement Voucher listing supplier, outstanding invoices, and net amount after discounts/allowances.",
+      "distractorNotes": {
+        "a": "ERS is distinct from Non-Voucher; Voucher systems can pay via check or EFT.",
+        "c": "Neither system combines incompatible duties.",
+        "d": "Both apply across industries."
+      },
+      "studyTip": "Voucher System's star document = Disbursement Voucher (pre-numbered, pays multiple invoices net of discounts).",
+      "slideRef": "13-78",
+      "tags": [
+        "voucher-system",
+        "ap"
+      ]
+    },
+    {
+      "id": "ch13-inv-05",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Select ALL THREE advantages of a Voucher System listed on Slide 13-79.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Several invoices may be paid at once, reducing the number of checks written"
+        },
+        {
+          "id": "b",
+          "text": "Vouchers can be pre-numbered, simplifying the audit trail for payables"
+        },
+        {
+          "id": "c",
+          "text": "Invoice approval is separated from invoice payment, making it easier to schedule both to maximize efficiency"
+        },
+        {
+          "id": "d",
+          "text": "Eliminates the need for receiving reports"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerSummary": "Fewer checks (multiple invoices paid together), pre-numbered audit trail, and separation of approval from payment for scheduling efficiency",
+      "explanation": "Slide 13-79 lists all three advantages explicitly. Receiving reports are STILL required to verify receipt before approving invoices.",
+      "studyTip": "Voucher 3 Wins: Fewer Checks + Pre-Numbered Audit Trail + Separate Approval/Payment Scheduling.",
+      "slideRef": "13-79",
+      "tags": [
+        "voucher-system",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-inv-06",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Under Evaluated Receipt Settlement (ERS) shown in the flowchart on Slide 13-81, how is the amount owed to the vendor calculated, and which document is eliminated?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quantity Ordered (PO) × Invoice Unit Price; eliminates the Receiving Report"
+        },
+        {
+          "id": "b",
+          "text": "Quantity Received (Receiving Report) × Price Per Unit (Purchase Order); eliminates the Vendor Invoice"
+        },
+        {
+          "id": "c",
+          "text": "Quantity Shipped (Packing Slip) × Standard Cost; eliminates the Purchase Order"
+        },
+        {
+          "id": "d",
+          "text": "EOQ Quantity × Market Price; eliminates the Disbursement Voucher"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Quantity Received (Receiving Report) × Unit Price (PO); eliminates the Vendor Invoice",
+      "explanation": "The Slide 13-81 flowchart explicitly shows Step 3: 'Calculate Amount Owed = Quantity Received (From Receiving Report) Times Price Per Unit (From Purchase Order) → Pay Vendor,' completely eliminating vendor invoices (also noted on Slide 13-84).",
+      "distractorNotes": {
+        "a": "Never pay based on quantity ordered without verifying receipt!",
+        "c": "Packing slips come from the supplier, not an independent receiving count.",
+        "d": "EOQ is an ordering formula, not a settlement method."
+      },
+      "studyTip": "ERS Formula: Qty Received (Receiving Report) × Unit Price (PO) = Pay Vendor (NO vendor invoice!).",
+      "slideRef": "13-81, 13-84",
+      "tags": [
+        "ers",
+        "ap",
+        "formula"
+      ]
+    },
+    {
+      "id": "ch13-inv-07",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Which of the following are controls on Slide 13-81 for mitigating 'Errors in supplier invoices'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verification of invoice accuracy"
+        },
+        {
+          "id": "b",
+          "text": "Requiring detailed receipts for procurement card purchases"
+        },
+        {
+          "id": "c",
+          "text": "Evaluated receipt settlement (match PO with receiving report)"
+        },
+        {
+          "id": "d",
+          "text": "Restriction of access to supplier master data & verification of freight bills/approved delivery channels"
+        },
+        {
+          "id": "e",
+          "text": "Two people opening customer mail"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "Verify invoice accuracy, detailed P-card receipts, ERS, restrict supplier master data, and verify freight bills/approved delivery channels",
+      "explanation": "Slide 13-81 lists all five of these controls against supplier invoice errors. Dual mail opening is a Ch. 12 Cash Collections control.",
+      "studyTip": "Notice 'Verification of freight bill and use of approved delivery channels' on Slide 13-81 pairs with Freight Audits on Slide 13-72!",
+      "slideRef": "13-80, 13-81",
+      "tags": [
+        "threats-controls",
+        "ap",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-inv-08",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Which TWO controls on Slide 13-81 directly mitigate 'Mistakes in posting to accounts payable'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Data entry edit controls; reconciliation of detailed accounts payable records with the general ledger control account"
+        },
+        {
+          "id": "b",
+          "text": "Positive Pay; check protection machines"
+        },
+        {
+          "id": "c",
+          "text": "Competitive bidding; supplier audits"
+        },
+        {
+          "id": "d",
+          "text": "Blind POs; RFID scanning"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Data entry edit controls and reconciliation of detailed AP records with the GL control account",
+      "explanation": "Slide 13-81 assigns data entry edit controls and AP subsidiary-to-GL control account reconciliation directly to AP posting errors (mirroring AR subsidiary-to-GL reconciliation in Ch. 12!).",
+      "distractorNotes": {
+        "b": "Check alteration controls (Slide 13-88).",
+        "c": "Ordering controls against inflated prices and kickbacks.",
+        "d": "Receiving dock controls against counting mistakes."
+      },
+      "studyTip": "Posting Errors in BOTH AR (12-38) and AP (13-81) → Data entry edit controls + Reconcile Subsidiary to GL!",
+      "slideRef": "13-80, 13-81",
+      "tags": [
+        "threats-controls",
+        "ap"
+      ]
+    },
+    {
+      "id": "ch13-inv-09",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Why does Slide 13-81 require 'detailed receipts for procurement card purchases'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because P-card monthly statements often show only lump-sum vendor totals, making itemized verification impossible without detailed receipts"
+        },
+        {
+          "id": "b",
+          "text": "Because P-cards are used exclusively for raw materials inventory"
+        },
+        {
+          "id": "c",
+          "text": "Because banks refuse to process P-cards without a Blind PO"
+        },
+        {
+          "id": "d",
+          "text": "To calculate salesperson commissions"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Enables verifying line-item accuracy and legitimacy of non-inventory P-card charges",
+      "explanation": "P-cards streamline non-inventory purchases (Slide 13-84), so requiring detailed receipts lets AP verify exact items and prices and prevent erroneous or unauthorized charges (Slide 13-81).",
+      "distractorNotes": {
+        "b": "Slide 13-84 notes P-cards are for NON-inventory purchases.",
+        "c": "P-cards bypass traditional PO/invoice matching.",
+        "d": "Unrelated to commissions."
+      },
+      "studyTip": "P-Cards = Non-inventory purchases (13-84) + Require detailed receipts (13-81).",
+      "slideRef": "13-81, 13-84",
+      "tags": [
+        "p-cards",
+        "ap"
+      ]
+    },
+    {
+      "id": "ch13-inv-10",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "tf",
+      "difficulty": "medium",
+      "prompt": "True or False: Under Evaluated Receipt Settlement (ERS), the company no longer needs a Purchase Order or a Receiving Report.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "False",
+      "explanation": "ERS eliminates ONLY the VENDOR INVOICE—it depends critically on matching an accurate Purchase Order (for unit price) with an accurate Receiving Report (for quantity received)!",
+      "studyTip": "ERS = 2-Way Match (PO + Receiving Report), NOT 0-Way Match!",
+      "slideRef": "13-81",
+      "tags": [
+        "ers",
+        "tf"
+      ]
+    },
+    {
+      "id": "ch13-inv-11",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "A vendor ships 100 motors ordered at $200/unit on Dec 29; Receiving logs them on Dec 30, but the vendor invoice doesn't arrive until Jan 4 (and mistakenly bills $220/unit plus an unauthorized overnight courier charge). What two accounting/control issues must AP address?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accrue the liability at Dec 31 via a fiscal period-end adjusting entry (legal obligation arose Dec 30 upon receipt), and verify invoice price/freight against the PO and approved delivery channels before paying"
+        },
+        {
+          "id": "b",
+          "text": "Ignore the liability until Jan 4 and pay $220/unit to preserve vendor goodwill"
+        },
+        {
+          "id": "c",
+          "text": "Have the Cashier adjust the PO price directly to $220/unit"
+        },
+        {
+          "id": "d",
+          "text": "Switch the vendor to a Balance-Forward statement"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Record Dec 31 adjusting entry (obligation arose on receipt) + catch the $20 price overcharge and unauthorized freight via invoice/freight verification",
+      "explanation": "Combines Slide 13-75 (legal obligation arises at receipt → fiscal period-end adjusting entry) with Slide 13-81 (verify invoice accuracy, PO match, and verify freight bill/approved delivery channels).",
+      "distractorNotes": {
+        "b": "Understates year-end liabilities and overpays the supplier.",
+        "c": "Cashier must never modify POs or approve invoices.",
+        "d": "Balance-forward is an AR customer billing method."
+      },
+      "studyTip": "Year-end cutoff + invoice/freight verification is a classic combined AIS exam scenario!",
+      "slideRef": "13-75, 13-81",
+      "tags": [
+        "scenario",
+        "ap",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "ch13-inv-12",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "topic": "Approving Supplier Invoices",
+      "type": "scenario",
+      "difficulty": "medium",
+      "prompt": "A company writes 1,400 checks per month—often sending 6 separate checks to the same supplier in a single week—and auditors struggle to trace approved payables because paperwork lacks sequential control numbers. What system upgrade from Slides 13-78 and 13-79 directly solves both issues?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adopting a Voucher System with pre-numbered Disbursement Vouchers"
+        },
+        {
+          "id": "b",
+          "text": "Switching to a Non-Voucher open-invoice file"
+        },
+        {
+          "id": "c",
+          "text": "Using a lockbox arrangement"
+        },
+        {
+          "id": "d",
+          "text": "Implementing an imprest petty cash fund"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Voucher System with pre-numbered Disbursement Vouchers",
+      "explanation": "Slide 13-79 notes a Voucher System pays several invoices at once (cutting check volume), uses pre-numbered vouchers (simplifying the audit trail), and separates approval from payment scheduling.",
+      "distractorNotes": {
+        "b": "Non-voucher pays individual invoices without pre-numbered disbursement vouchers.",
+        "c": "Lockbox is a Ch. 12 Cash Collections method.",
+        "d": "Petty cash handles tiny miscellaneous outlays, not 1,400 supplier checks."
+      },
+      "studyTip": "Too many checks to same vendor + weak AP audit trail = Voucher System!",
+      "slideRef": "13-78, 13-79",
+      "tags": [
+        "scenario",
+        "voucher-system"
+      ]
+    },
+    {
+      "id": "ch13-cd-01",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "What three core documents make up the Voucher Package delivered to the Cashier to authorize issuing a check or EFT (Slide 13-82)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sales Order, Picking Ticket, and Bill of Lading"
+        },
+        {
+          "id": "b",
+          "text": "Vendor Invoice, Purchase Order, and Receiving Report"
+        },
+        {
+          "id": "c",
+          "text": "Remittance Advice, Monthly Statement, and Credit Memo"
+        },
+        {
+          "id": "d",
+          "text": "Purchase Requisition, Debit Memo, and Bank Statement"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Vendor Invoice, Purchase Order, and Receiving Report",
+      "explanation": "Slide 13-82 defines the voucher package received by the Cashier (reporting to the Treasurer) as consisting of the vendor invoice and supporting documentation such as the purchase order and receiving report.",
+      "distractorNotes": {
+        "a": "Revenue Cycle order/shipping documents.",
+        "c": "Revenue Cycle billing/AR documents.",
+        "d": "Not the standard disbursement authorization package."
+      },
+      "studyTip": "Voucher Package = Vendor Invoice + PO + Receiving Report (cancelled immediately upon payment!).",
+      "slideRef": "13-82, 13-83",
+      "tags": [
+        "documents",
+        "cash-disbursements"
+      ]
+    },
+    {
+      "id": "ch13-cd-02",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Which of the following are listed on Slide 13-84 as ways to improve Cash Disbursement processing EFFICIENCY?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Requiring suppliers to submit invoices via EDI & auto-matching invoices to POs/receiving reports"
+        },
+        {
+          "id": "b",
+          "text": "Eliminating vendor invoices (ERS) and using FEDI to pay suppliers"
+        },
+        {
+          "id": "c",
+          "text": "Using P-cards for non-inventory purchases and corporate credit cards/e-forms for travel"
+        },
+        {
+          "id": "d",
+          "text": "Preparing careful cash budgets to take advantage of early-payment discounts"
+        },
+        {
+          "id": "e",
+          "text": "Installing choiceboards on the company sales website"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "EDI invoices, auto-matching, eliminating vendor invoices, P-cards, corporate travel cards/e-forms, cash budgets, and FEDI",
+      "explanation": "Slide 13-84 lists all seven of these efficiency boosters (despite the source slide's header typo reading 'Cash Disbursement Threats'). Choiceboards belong to Ch. 12 Sales Order Entry (Slide 12-13).",
+      "studyTip": "Remember the Slide 13-82/13-84 typo quirk: 13-82 = Process, 13-84 = Efficiency, 13-85 = Actual 6 Threats!",
+      "slideRef": "13-84",
+      "tags": [
+        "efficiency",
+        "cash-disbursements",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-cd-03",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Which THREE controls directly prevent 'Duplicate payments' in Cash Disbursements (Slides 13-86, 13-87)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Requiring a complete voucher package, paying ONLY from original copies of supplier invoices, and cancelling all supporting documents when payment is made"
+        },
+        {
+          "id": "b",
+          "text": "Check protection machines, special inks/papers, and Positive Pay"
+        },
+        {
+          "id": "c",
+          "text": "Filing invoices by due date and preparing cash flow budgets"
+        },
+        {
+          "id": "d",
+          "text": "Running petty cash as an imprest fund and conducting surprise audits"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Complete voucher package, pay only from original invoices, and cancel all supporting documents upon payment",
+      "explanation": "Slides 13-86 and 13-87 prescribe requiring a complete voucher package, paying only from original invoice copies (never photocopies/statements), and cancelling/stamping PAID on all supporting docs upon payment.",
+      "distractorNotes": {
+        "b": "Controls against Check alteration (Slide 13-88).",
+        "c": "Controls against Failure to take prompt-payment discounts (Slide 13-86).",
+        "d": "Controls against Theft of cash in petty cash (Slide 13-88)."
+      },
+      "studyTip": "Duplicate Payments 3-Pack: Complete Voucher Package + Originals Only + Cancel/Stamp Paid!",
+      "slideRef": "13-85, 13-86, 13-87",
+      "tags": [
+        "duplicate-payments",
+        "controls"
+      ]
+    },
+    {
+      "id": "ch13-cd-04",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "Which three controls on Slide 13-88 specifically defend against 'Check alteration'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ACH blocks, dedicated banking PC, and EFT access controls"
+        },
+        {
+          "id": "b",
+          "text": "Check protection machines, use of special inks and papers, and 'Positive Pay' arrangements with banks"
+        },
+        {
+          "id": "c",
+          "text": "Filing by due date, budgets for services, and travel receipts"
+        },
+        {
+          "id": "d",
+          "text": "Job rotation, supplier audits, and gift training"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Check protection machines, special inks/papers, and Positive Pay",
+      "explanation": "Slide 13-88 maps exactly three controls to Check alteration: check protection machines (imprint amounts indelibly), special inks/papers (reveal chemical washing), and Positive Pay (bank matches presented checks against company's issued-check list).",
+      "distractorNotes": {
+        "a": "Mitigate online/EFT theft of cash (Slide 13-87).",
+        "c": "Mitigate missed discounts and paying for items not received (Slide 13-86).",
+        "d": "Mitigate kickbacks in Ordering (Slide 13-66)."
+      },
+      "studyTip": "Check Alteration Trio: Check Protection Machines + Special Inks/Papers + Positive Pay!",
+      "slideRef": "13-85, 13-88",
+      "tags": [
+        "positive-pay",
+        "controls"
+      ]
+    },
+    {
+      "id": "ch13-cd-05",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "What are the two controls on Slide 13-86 against 'Failure to take advantage of discounts for prompt payment'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Filing of invoices by due date for discounts, and cash flow budgets"
+        },
+        {
+          "id": "b",
+          "text": "Dual signatures on large checks, and independent bank reconciliation"
+        },
+        {
+          "id": "c",
+          "text": "Positive Pay, and ACH blocks"
+        },
+        {
+          "id": "d",
+          "text": "Imprest petty cash, and surprise audits"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Filing of invoices by due date for discounts + cash flow budgets",
+      "explanation": "Filing approved invoices by discount due date ensures timely scheduling, and cash flow budgets guarantee funds are available before the discount window expires.",
+      "distractorNotes": {
+        "b": "Controls against Theft of cash (Slide 13-87).",
+        "c": "Controls against Check alteration and EFT cash theft.",
+        "d": "Controls against petty cash theft."
+      },
+      "studyTip": "Don't lose 2/10 net 30 discounts → File by Due Date + Cash Flow Budget!",
+      "slideRef": "13-85, 13-86",
+      "tags": [
+        "discounts",
+        "controls"
+      ]
+    },
+    {
+      "id": "ch13-cd-06",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Select ALL controls on Slides 13-87 and 13-88 designed to prevent electronic/online 'Theft of cash' via EFT or ACH.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Access controls to EFT terminals"
+        },
+        {
+          "id": "b",
+          "text": "Use of a dedicated computer and browser for online banking"
+        },
+        {
+          "id": "c",
+          "text": "ACH blocks on accounts not used for payments"
+        },
+        {
+          "id": "d",
+          "text": "Mailing monthly statements to customers"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerSummary": "EFT terminal access controls, dedicated online banking PC/browser, and ACH blocks on non-payment accounts",
+      "explanation": "Slide 13-87 explicitly lists all three electronic disbursement safeguards to prevent malware, credential theft, or unauthorized ACH withdrawals. Monthly statements are a Ch. 12 AR posting control.",
+      "studyTip": "Online Banking Hygiene (13-87): EFT access controls + Dedicated PC/browser + ACH blocks!",
+      "slideRef": "13-87",
+      "tags": [
+        "eft",
+        "ach-blocks",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-cd-07",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "mcq",
+      "difficulty": "medium",
+      "prompt": "Why does Slide 13-88 recommend 'Limiting the number of employees with ability to create one-time suppliers and to process invoices from one-time suppliers'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To stop fraudsters from bypassing the approved supplier list to pay shell/fictitious vendors (Theft of cash)"
+        },
+        {
+          "id": "b",
+          "text": "To force all vendors to accept credit cards"
+        },
+        {
+          "id": "c",
+          "text": "To prevent warehouse picking errors"
+        },
+        {
+          "id": "d",
+          "text": "To eliminate fiscal year-end adjusting entries"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Prevents bypassing approved supplier controls to issue fraudulent payments to shell/one-time vendors",
+      "explanation": "One-time vendor workflows are a classic fraud loophole for siphoning cash to shell companies; Slide 13-88 pairs restricting supplier master file access with tightly limiting who can create and pay one-time suppliers.",
+      "distractorNotes": {
+        "b": "Unrelated to credit card acceptance.",
+        "c": "Revenue Cycle shipping threat.",
+        "d": "Period-end accruals depend on receipt timing, not one-time vendor rights."
+      },
+      "studyTip": "One-time suppliers are a favorite shell-company fraud vector → strictly restrict creation & processing!",
+      "slideRef": "13-85, 13-88",
+      "tags": [
+        "fraud",
+        "cash-disbursements"
+      ]
+    },
+    {
+      "id": "ch13-cd-08",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "mcq",
+      "difficulty": "easy",
+      "prompt": "How should a Petty Cash fund be controlled against theft according to Slide 13-88?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Let any department manager withdraw cash without receipts"
+        },
+        {
+          "id": "b",
+          "text": "Run petty cash as an imprest fund and conduct surprise audits of the fund"
+        },
+        {
+          "id": "c",
+          "text": "Keep petty cash unlocked in Accounts Payable"
+        },
+        {
+          "id": "d",
+          "text": "Use Positive Pay on petty cash coins"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "answerSummary": "Run petty cash as an imprest fund + conduct surprise audits",
+      "explanation": "Slide 13-88 prescribes running petty cash as an imprest fund (fixed balance replenished strictly by supporting receipts) combined with surprise audits.",
+      "distractorNotes": {
+        "a": "Invites immediate skimming and expense abuse.",
+        "c": "Violates physical security and SoD.",
+        "d": "Positive Pay applies to bank checks, not petty cash currency."
+      },
+      "studyTip": "Petty Cash Formula: Imprest Fund (Cash + Receipts = Fixed Amount) + Surprise Audits!",
+      "slideRef": "13-88",
+      "tags": [
+        "petty-cash",
+        "controls"
+      ]
+    },
+    {
+      "id": "ch13-cd-09",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "multi",
+      "difficulty": "medium",
+      "prompt": "Which FOUR controls on Slide 13-86 specifically address the Cash Disbursement threat 'Paying for items not received'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Matching all supplier invoices to supporting docs acknowledged by BOTH receiving and inventory control"
+        },
+        {
+          "id": "b",
+          "text": "Budgets (for services)"
+        },
+        {
+          "id": "c",
+          "text": "Requiring receipts for travel expenses"
+        },
+        {
+          "id": "d",
+          "text": "Use of corporate credit cards for travel expenses"
+        },
+        {
+          "id": "e",
+          "text": "Special inks and papers on checks"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerSummary": "Match invoices to docs acknowledged by receiving & inventory control, budgets for services, travel receipts, and corporate travel credit cards",
+      "explanation": "Slide 13-86 lists all four controls against paying for goods/services/travel not genuinely received or incurred. Special inks/papers combat check alteration (Slide 13-88).",
+      "studyTip": "Notice the strong dual-acknowledgment rule: supporting docs acknowledged by BOTH Receiving AND Inventory Control!",
+      "slideRef": "13-85, 13-86",
+      "tags": [
+        "controls",
+        "cash-disbursements",
+        "multi"
+      ]
+    },
+    {
+      "id": "ch13-cd-10",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "tf",
+      "difficulty": "medium",
+      "prompt": "True or False: Requiring dual signatures on checks above a specified dollar threshold and periodically accounting for all sequentially numbered checks are both controls against Theft of Cash on Slide 13-87.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "True",
+      "explanation": "Slide 13-87 explicitly includes both 'Periodic accounting of all sequentially numbered checks by cashier' and 'Requiring dual signatures on checks greater than a specific amount' under Cash Disbursement Controls.",
+      "studyTip": "Physical Check Security Trio (13-87): Lock blank checks/machine + Account for sequential numbers + Dual signatures above threshold.",
+      "slideRef": "13-87",
+      "tags": [
+        "controls",
+        "tf"
+      ]
+    },
+    {
+      "id": "ch13-cd-11",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "A vendor mails an original invoice for $14,200, then faxes a 'reminder copy' two weeks later. Because the Cashier never stamped the original invoice PAID and AP accepts faxed copies, the company pays $14,200 twice. Which Slide 13-86/13-87 controls failed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Policy to pay ONLY from original copies of supplier invoices, cancelling all supporting documents upon payment, and requiring a complete voucher package"
+        },
+        {
+          "id": "b",
+          "text": "Positive Pay and check protection machines"
+        },
+        {
+          "id": "c",
+          "text": "ACH blocks and dedicated online banking browser"
+        },
+        {
+          "id": "d",
+          "text": "Blind POs and ISO 9000 certification"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Pay only from original invoices + cancel all supporting documents upon payment + require complete voucher package",
+      "explanation": "Accepting a faxed copy violated 'original copies only,' and failing to cancel/stamp the original packet allowed a duplicate payment to slip through.",
+      "distractorNotes": {
+        "b": "Check alteration controls won't stop two legitimately signed checks for the same invoice.",
+        "c": "Electronic banking controls protect against unauthorized EFT/ACH theft.",
+        "d": "Receiving and Ordering controls."
+      },
+      "studyTip": "Faxed/photocopied invoice + uncancelled originals = textbook Duplicate Payment trap!",
+      "slideRef": "13-85, 13-86, 13-87",
+      "tags": [
+        "scenario",
+        "duplicate-payments"
+      ]
+    },
+    {
+      "id": "ch13-cd-12",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "scenario",
+      "difficulty": "hard",
+      "prompt": "A criminal intercepts a company's mailed $4,000 vendor check, chemically washes the payee and amount to '$40,000', and deposits it at a bank—which clears it because the company never shares a list of authorized checks. Separately, malware on the Cashier's everyday email PC hijacks online banking credentials and initiates an ACH debit from the firm's payroll-only savings account. Which controls from Slides 13-87 and 13-88 would have prevented BOTH attacks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Positive Pay + special inks/papers/check protection machines (check alteration) AND dedicated banking PC/browser + ACH blocks on non-payment accounts (online theft)"
+        },
+        {
+          "id": "b",
+          "text": "Imprest petty cash fund and surprise audits"
+        },
+        {
+          "id": "c",
+          "text": "Evaluated Receipt Settlement (ERS) and VMI"
+        },
+        {
+          "id": "d",
+          "text": "Filing invoices by due date and early-payment discounts"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "answerSummary": "Positive Pay + special inks/papers/check protection machines AND dedicated banking PC/browser + ACH blocks",
+      "explanation": "Special inks/papers and check protection deter check washing while Positive Pay causes the bank to reject the altered $40,000 check; meanwhile a dedicated online-banking PC prevents email malware and ACH blocks stop unauthorized debits on non-payment accounts.",
+      "distractorNotes": {
+        "b": "Petty cash controls don't affect mailed checks or ACH hijacking.",
+        "c": "Procurement/invoicing efficiency methods.",
+        "d": "Discount-capture controls."
+      },
+      "studyTip": "Master both halves of modern Cash Disbursement defense: Check Fraud (Positive Pay + special inks) & Cyber/EFT Fraud (Dedicated PC + ACH Blocks)!",
+      "slideRef": "13-85, 13-87, 13-88",
+      "tags": [
+        "scenario",
+        "positive-pay",
+        "ach-blocks"
+      ]
+    },
+    {
+      "id": "ch13-ord-13",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "topic": "Ordering Materials, Supplies & Services",
+      "type": "short-recall",
+      "difficulty": "medium",
+      "prompt": "Compare the three alternate inventory control methods covered in Chapter 13 (EOQ, MRP, and JIT), noting each method's primary goal and mechanism.",
+      "options": [],
+      "correct": [],
+      "modelAnswerPoints": [
+        "EOQ (Slide 13-56): Traditional approach keeping enough buffer stock so production is not interrupted; minimizes Ordering + Carrying + Stockout costs and calculates the reorder point.",
+        "MRP (Slide 13-57): Reduces inventory levels by improving demand forecasting accuracy and scheduling production and purchasing around that forecast.",
+        "JIT (Slide 13-57): Minimizes or eliminates inventory by purchasing/producing ONLY in response to actual (not forecasted) sales via frequent, small deliveries straight to production."
+      ],
+      "answerSummary": "EOQ (buffer stock; min ordering+carrying+stockout + reorder point), MRP (forecast-based scheduling), JIT (actual sales + small frequent deliveries).",
+      "explanation": "Slides 13-54, 13-56, and 13-57 present EOQ, MRP, and JIT as the three major inventory control strategies shaping the Ordering activity.",
+      "studyTip": "EOQ = Optimal batch + Reorder point; MRP = Forecast-driven; JIT = Actual-sales pull.",
+      "slideRef": "13-54, 13-56, 13-57",
+      "tags": [
+        "short-recall",
+        "eoq",
+        "mrp",
+        "jit"
+      ]
+    },
+    {
+      "id": "ch13-cd-13",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "topic": "Cash Disbursements",
+      "type": "short-recall",
+      "difficulty": "hard",
+      "prompt": "Name all 6 actual Cash Disbursement Threats (Slide 13-85) and cite one signature control for each threat.",
+      "options": [],
+      "correct": [],
+      "modelAnswerPoints": [
+        "1. Failure to take advantage of discounts for prompt payment -> File invoices by due date for discounts; cash flow budgets (13-86).",
+        "2. Paying for items not received -> Match invoices to docs acknowledged by both receiving & inventory control; budgets for services; travel receipts/corporate travel cards (13-86).",
+        "3. Duplicate payments -> Complete voucher package; pay only from original invoices; cancel all supporting docs upon payment (13-86, 13-87).",
+        "4. Theft of cash -> Physical check security; sequential check accounting; dedicated banking PC/browser; ACH blocks; SoD check-writing vs AP; dual signatures; independent bank rec; restrict supplier master/one-time vendors; imprest petty cash + surprise audits (13-87, 13-88).",
+        "5. Check alteration -> Check protection machines; special inks/papers; Positive Pay (13-88).",
+        "6. Cash flow problems -> Cash flow budget (13-88)."
+      ],
+      "answerSummary": "Missed discounts, Paying for unreceived items, Duplicate payments, Theft of cash, Check alteration, and Cash flow problems.",
+      "explanation": "Slide 13-85 lists the 6 true Cash Disbursement threats (remembering that Slides 13-82 and 13-84 carry a header typo in the source deck), matched with controls on Slides 13-86 through 13-88.",
+      "studyTip": "Do not let the Slide 13-82/13-84 header typo fool you—Slide 13-85 has the real 6 threats!",
+      "slideRef": "13-85, 13-86, 13-87, 13-88",
+      "tags": [
+        "short-recall",
+        "cash-disbursements"
+      ]
+    }
+  ]
+}

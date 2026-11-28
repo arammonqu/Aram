@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-lang="en-ar" data-view="slide" data-recall="off">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Simple, interactive bilingual (English + Arabic) AIS Study Guide covering Chapter 12 (The Revenue Cycle) and Chapter 13 (The Expenditure Cycle)." />
+  <title>AIS Study Guide — Ch. 12 &amp; Ch. 13 (EN / عربي)</title>
+  <style>
+/*__INLINE_CSS__*/
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Shared Always-Mounted SVG Arrowhead Markers (prevents missing arrows when slides are display:none) -->
+  <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none" aria-hidden="true" focusable="false">
+    <defs>
+      <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="var(--blue)"/>
+      </marker>
+      <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="var(--teal)"/>
+      </marker>
+      <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="var(--amber)"/>
+      </marker>
+      <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="var(--red)"/>
+      </marker>
+      <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="var(--purple)"/>
+      </marker>
+    </defs>
+  </svg>
+
+  <!-- Simple, Calm Top Header -->
+  <header class="topbar" role="banner">
+    <div class="topbar-left">
+      <button id="btn-drawer" class="icon-btn mobile-only" aria-label="Open chapters menu" aria-expanded="false" aria-controls="sidebar">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <div class="brand" id="brand-home" role="button" tabindex="0" title="Back to Module 1">
+        <span class="brand-badge">AIS</span>
+        <div class="brand-text">
+          <span class="brand-title">AIS Study Guide</span>
+          <span class="brand-sub desktop-only">Ch. 12 Revenue &amp; Ch. 13 Expenditure</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <!-- Clean Search -->
+      <div class="search-wrap" id="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        <input id="search-input" type="search" placeholder="Search English or عربي..." autocomplete="off" aria-label="Search modules in English or Arabic" />
+        <button id="search-clear" class="search-clear" aria-label="Clear search" hidden>&times;</button>
+        <div id="search-results" class="search-results" role="listbox" hidden></div>
+      </div>
+
+      <button id="btn-mobile-search" class="icon-btn mobile-only" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+      </button>
+
+      <!-- Simple 1-Tap Arabic Toggle -->
+      <button id="btn-arabic" class="pill-toggle" aria-pressed="true" title="Show or hide Arabic translation (Key: A)">
+        <span class="pill-dot" aria-hidden="true"></span>
+        <span class="pill-ar">عربي</span>
+      </button>
+
+      <!-- Simple 1-Tap Hide Answers (Active Recall) -->
+      <button id="btn-recall-top" class="pill-toggle desktop-only" aria-pressed="false" title="Blur controls and definitions to test your memory (Key: R)">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+        <span>Hide Answers</span>
+      </button>
+
+      <!-- Clean Options Popover (View Mode, Dark Mode, Print, Shortcuts) -->
+      <div class="options-wrap" id="options-wrap">
+        <button id="btn-options" class="icon-btn" aria-label="Display options" aria-expanded="false" aria-haspopup="true" title="View mode, theme &amp; print">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="var(--bg-elevated)"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="var(--bg-elevated)"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="11" cy="18" r="2" fill="var(--bg-elevated)"/></svg>
+        </button>
+
+        <div id="options-menu" class="options-menu" hidden>
+          <div class="opt-row">
+            <span class="opt-label">Reading Layout</span>
+            <div class="segmented" role="group" aria-label="Reading layout">
+              <button class="seg-btn" data-set-view="slide">Slides</button>
+              <button class="seg-btn" data-set-view="scroll">Full Scroll</button>
+            </div>
+          </div>
+
+          <div class="opt-row">
+            <span class="opt-label">Theme</span>
+            <div class="segmented" role="group" aria-label="Color theme">
+              <button class="seg-btn" data-set-theme="light">Light</button>
+              <button class="seg-btn" data-set-theme="dark">Dark</button>
+            </div>
+          </div>
+
+          <div class="opt-row mobile-only-row">
+            <span class="opt-label">Test Memory</span>
+            <button id="btn-recall-menu" class="mini-pill-btn" aria-pressed="false">Hide Answers: OFF</button>
+          </div>
+
+          <div class="opt-divider"></div>
+
+          <button id="btn-print" class="opt-action">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            <span>Print / Save as PDF</span>
+          </button>
+
+          <button id="btn-help" class="opt-action desktop-only-flex">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <span>Keyboard Shortcuts</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Search Bar -->
+  <div id="mobile-search-bar" class="mobile-search-bar" hidden>
+    <div class="mobile-search-inner">
+      <input id="mobile-search-input" type="search" placeholder="Search English or عربي (e.g., Positive Pay, بوليصة)..." autocomplete="off" />
+      <button id="mobile-search-close" class="icon-btn" aria-label="Close search">&times;</button>
+    </div>
+    <div id="mobile-search-results" class="mobile-search-results"></div>
+  </div>
+
+  <!-- Slim Reading Progress Bar -->
+  <div class="progress-rail" aria-hidden="true">
+    <div id="progress-fill" class="progress-fill" style="width: 4.5%;"></div>
+  </div>
+
+  <!-- Main Workspace -->
+  <div class="app-shell">
+    <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+
+    <!-- Clean Chapter Sidebar / Mobile Drawer -->
+    <aside id="sidebar" class="sidebar" aria-label="Chapters and modules">
+      <div class="sidebar-header">
+        <div class="sidebar-meta">
+          <span class="sidebar-kicker">CONTENTS</span>
+          <span id="sidebar-progress-text" class="sidebar-progress-text">1 / 22</span>
+        </div>
+        <button id="btn-drawer-close" class="icon-btn mobile-only" aria-label="Close menu">&times;</button>
+      </div>
+      <nav id="toc-nav" class="toc-nav" aria-label="Module navigation"></nav>
+    </aside>
+
+    <!-- Content Stage -->
+    <main id="main-content" class="stage" tabindex="-1">
+      <!-- Shown only when Hide Answers is ON -->
+      <div id="recall-banner" class="recall-banner" hidden>
+        <div class="recall-banner-text">
+          <strong>Hide Answers is ON</strong> — Tap any blurred box to check your memory.
+          <span class="ar-inline" dir="rtl">إخفاء الإجابات مُفعّل — اضغط على أي مربع مُموّه لإظهار الإجابة.</span>
+        </div>
+        <div class="recall-banner-actions">
+          <button id="btn-reveal-all" class="mini-pill-btn">Show All</button>
+          <button id="btn-hide-all" class="mini-pill-btn">Hide All</button>
+          <button id="btn-recall-off" class="mini-pill-btn accent">Done</button>
+        </div>
+      </div>
+
+      <!-- 22 Modules Container -->
+      <div id="modules-root" class="modules-root"></div>
+
+      <!-- Desktop Slide Navigation Footer -->
+      <footer id="slide-footer" class="slide-footer">
+        <button id="btn-prev-desktop" class="nav-btn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          <div class="nav-btn-text">
+            <span class="nav-btn-dir">Previous</span>
+            <span id="prev-label" class="nav-btn-title">—</span>
+          </div>
+        </button>
+
+        <div class="slide-counter-pill">
+          <span id="slide-counter">1 / 22</span>
+        </div>
+
+        <button id="btn-next-desktop" class="nav-btn nav-btn-next">
+          <div class="nav-btn-text">
+            <span class="nav-btn-dir">Next</span>
+            <span id="next-label" class="nav-btn-title">—</span>
+          </div>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Simple 3-Control Mobile Bottom Bar -->
+  <nav id="mobile-bar" class="mobile-bar mobile-only" aria-label="Module navigation">
+    <button id="btn-prev-mobile" class="mbar-btn" aria-label="Previous module">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      <span>Back</span>
+    </button>
+    <button id="btn-mobile-toc" class="mbar-center-pill" aria-label="Open module list">
+      <span id="mobile-counter">1 / 22</span>
+      <span class="mbar-center-sub">Chapters</span>
+    </button>
+    <button id="btn-next-mobile" class="mbar-btn mbar-next" aria-label="Next module">
+      <span>Next</span>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </nav>
+
+  <!-- Shortcuts Modal (hidden inside Options menu) -->
+  <div id="help-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="help-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="help-modal-title">Keyboard Shortcuts</h2>
+        <button id="btn-help-close" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="shortcuts-grid">
+        <div class="sc-row"><kbd>&larr;</kbd> / <kbd>&rarr;</kbd><span>Previous / Next module (Slides view)</span></div>
+        <div class="sc-row"><kbd>A</kbd><span>Turn Arabic translation ON / OFF</span></div>
+        <div class="sc-row"><kbd>R</kbd><span>Turn Hide Answers ON / OFF</span></div>
+        <div class="sc-row"><kbd>V</kbd><span>Switch Slides vs. Full Scroll</span></div>
+        <div class="sc-row"><kbd>D</kbd><span>Switch Light vs. Dark theme</span></div>
+        <div class="sc-row"><kbd>/</kbd><span>Search English or Arabic</span></div>
+        <div class="sc-row"><kbd>Esc</kbd><span>Close search or menus</span></div>
+      </div>
+      <p class="modal-note">Your place, preferences, and quiz answers are saved automatically on this device. Works 100% offline.</p>
+    </div>
+  </div>
+
+  <script>
+/*__INLINE_JS__*/
+  </script>
+</body>
+</html>

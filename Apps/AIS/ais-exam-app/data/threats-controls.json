@@ -1,0 +1,550 @@
+{
+  "version": "1.0",
+  "activities": [
+    {
+      "id": "ch12-general",
+      "chapter": 12,
+      "module": "ch12-overview",
+      "title": "Revenue Cycle — General Threats & Controls",
+      "slideRef": "12-7, 12-8",
+      "items": [
+        {
+          "id": "tc-12-gen-01",
+          "threat": "Inaccurate or invalid master data",
+          "whyItMatters": "Errors in customer, inventory, or pricing master files propagate across every sales order, shipment, and invoice.",
+          "controls": [
+            "Data processing integrity controls",
+            "Restriction of access to master data",
+            "Review of all changes to master data"
+          ],
+          "slideRef": "12-7, 12-8"
+        },
+        {
+          "id": "tc-12-gen-02",
+          "threat": "Unauthorized disclosure of sensitive information",
+          "whyItMatters": "Exposing customer pricing, credit card numbers, or sales data violates privacy and aids competitors.",
+          "controls": [
+            "Access controls",
+            "Encryption"
+          ],
+          "slideRef": "12-7, 12-8"
+        },
+        {
+          "id": "tc-12-gen-03",
+          "threat": "Loss or destruction of master data",
+          "whyItMatters": "Losing AR balances, customer records, or inventory files halts billing and cash collection.",
+          "controls": [
+            "Backup and disaster recovery procedures"
+          ],
+          "slideRef": "12-7, 12-8"
+        },
+        {
+          "id": "tc-12-gen-04",
+          "threat": "Poor performance",
+          "whyItMatters": "Without timely operational visibility, management cannot spot slow fulfillment, bad credit trends, or declining service.",
+          "controls": [
+            "Managerial reports"
+          ],
+          "slideRef": "12-7, 12-8"
+        }
+      ]
+    },
+    {
+      "id": "ch12-sales-order",
+      "chapter": 12,
+      "module": "ch12-order",
+      "title": "Revenue Cycle — 1. Sales Order Entry",
+      "slideRef": "12-20, 12-21",
+      "items": [
+        {
+          "id": "tc-12-so-01",
+          "threat": "Incomplete / inaccurate orders",
+          "whyItMatters": "Missing or mistyped item numbers, quantities, or addresses cause shipping delays, returns, and customer frustration.",
+          "controls": [
+            "Data entry edit controls (see Chapter 10)",
+            "Restriction of access to master data"
+          ],
+          "slideRef": "12-20, 12-21"
+        },
+        {
+          "id": "tc-12-so-02",
+          "threat": "Invalid orders",
+          "whyItMatters": "Shipping merchandise on fictitious or unauthorized orders results in unrecoverable losses and reverse logistics costs.",
+          "controls": [
+            "Digital signatures or written signatures"
+          ],
+          "slideRef": "12-20, 12-21"
+        },
+        {
+          "id": "tc-12-so-03",
+          "threat": "Uncollectible accounts",
+          "whyItMatters": "Selling on credit to uncreditworthy or delinquent customers turns revenue into bad-debt write-offs.",
+          "controls": [
+            "Credit limits",
+            "Specific authorization to approve sales to new customers or sales that exceed a customer's credit limit",
+            "Aging of accounts receivable"
+          ],
+          "slideRef": "12-20, 12-21"
+        },
+        {
+          "id": "tc-12-so-04",
+          "threat": "Stockouts or excess inventory",
+          "whyItMatters": "Stockouts lose sales and goodwill, while excess inventory ties up cash and drives up carrying/obsolescence costs.",
+          "controls": [
+            "Perpetual inventory control system",
+            "Use of bar-codes or RFID",
+            "Training",
+            "Periodic physical counts of inventory",
+            "Sales forecasts and activity reports"
+          ],
+          "slideRef": "12-20, 12-21"
+        },
+        {
+          "id": "tc-12-so-05",
+          "threat": "Loss of customers",
+          "whyItMatters": "Poor pre-sale or post-sale responsiveness drives existing buyers to competitors.",
+          "controls": [
+            "CRM systems, self-help Web sites, and proper evaluation of customer service ratings"
+          ],
+          "slideRef": "12-20, 12-21"
+        }
+      ]
+    },
+    {
+      "id": "ch12-shipping",
+      "chapter": 12,
+      "module": "ch12-shipping",
+      "title": "Revenue Cycle — 2. Shipping",
+      "slideRef": "12-28, 12-29",
+      "items": [
+        {
+          "id": "tc-12-sh-01",
+          "threat": "Picking the wrong items or the wrong quantity",
+          "whyItMatters": "Warehouse picking mistakes cause incorrect deliveries, expensive returns, and inaccurate inventory balances.",
+          "controls": [
+            "Bar-code and RFID technology",
+            "Reconciliation of picking lists to sales order details"
+          ],
+          "slideRef": "12-28, 12-29"
+        },
+        {
+          "id": "tc-12-sh-02",
+          "threat": "Theft of inventory",
+          "whyItMatters": "Unrestricted warehouse access and undocumented transfers let employees steal merchandise undetected.",
+          "controls": [
+            "Restriction of physical access to inventory",
+            "Documentation of all inventory transfers",
+            "RFID and bar-code technology",
+            "Periodic physical counts of inventory and reconciliation to recorded quantities"
+          ],
+          "slideRef": "12-28, 12-29"
+        },
+        {
+          "id": "tc-12-sh-03",
+          "threat": "Shipping errors (delay or failure to ship, wrong quantities, wrong items, wrong addresses, duplication)",
+          "whyItMatters": "Missed, delayed, misaddressed, or duplicate shipments erode customer trust and waste merchandise and freight costs.",
+          "controls": [
+            "Reconciliation of shipping documents with sales orders, picking lists, and packing slips",
+            "Use RFID systems to identify delays",
+            "Data entry via bar-code scanners and RFID",
+            "Data entry edit controls (if shipping data entered on terminals)",
+            "Configuration of ERP system to prevent duplicate shipments"
+          ],
+          "slideRef": "12-28, 12-29"
+        }
+      ]
+    },
+    {
+      "id": "ch12-billing",
+      "chapter": 12,
+      "module": "ch12-billing",
+      "title": "Revenue Cycle — 3. Billing & Accounts Receivable",
+      "slideRef": "12-37, 12-38",
+      "items": [
+        {
+          "id": "tc-12-bl-01",
+          "threat": "Failure to bill",
+          "whyItMatters": "Shipping goods without issuing an invoice directly loses earned revenue and creates unrecorded receivables.",
+          "controls": [
+            "Separation of billing and shipping functions",
+            "Periodic reconciliation of invoices with sales orders, picking tickets, and shipping documents"
+          ],
+          "slideRef": "12-37, 12-38"
+        },
+        {
+          "id": "tc-12-bl-02",
+          "threat": "Billing errors",
+          "whyItMatters": "Wrong prices or quantities cause under-billing (lost cash) or over-billing (customer disputes and delayed payment).",
+          "controls": [
+            "Configuration of system to automatically enter pricing data",
+            "Restriction of access to pricing master data",
+            "Data entry edit controls",
+            "Reconciliation of shipping documents (picking tickets, bills of lading, and packing list) to sales orders"
+          ],
+          "slideRef": "12-37, 12-38"
+        },
+        {
+          "id": "tc-12-bl-03",
+          "threat": "Posting errors in accounts receivable",
+          "whyItMatters": "Misposted invoices or payments corrupt customer balances and undermine the accuracy of financial statements.",
+          "controls": [
+            "Data entry controls",
+            "Reconciliation of batch totals",
+            "Mailing of monthly statements to customers",
+            "Reconciliation of subsidiary accounts to general ledger"
+          ],
+          "slideRef": "12-37, 12-38"
+        },
+        {
+          "id": "tc-12-bl-04",
+          "threat": "Inaccurate or invalid credit memos",
+          "whyItMatters": "Fictitious credit memos can conceal stolen customer payments or grant unauthorized price reductions.",
+          "controls": [
+            "Segregation of duties of credit memo authorization from both sales order entry and customer account maintenance",
+            "Configuration of system to block credit memos unless there is either corresponding documentation of return of damaged goods or specific authorization by management"
+          ],
+          "slideRef": "12-37, 12-38"
+        }
+      ]
+    },
+    {
+      "id": "ch12-cash",
+      "chapter": 12,
+      "module": "ch12-cash",
+      "title": "Revenue Cycle — 4. Cash Collections",
+      "slideRef": "12-44, 12-45",
+      "items": [
+        {
+          "id": "tc-12-cc-01",
+          "threat": "Theft of cash",
+          "whyItMatters": "Cash and checks are the most liquid and easily stolen assets; weak separation allows lapping or skimming.",
+          "controls": [
+            "Separation of cash handling function from accounts receivable and credit functions",
+            "Regular reconciliation of bank account with recorded amounts by someone independent of cash collections procedures",
+            "Use of EFT, FEDI, and lockboxes to minimize handling of customer payments by employees",
+            "Prompt, restrictive endorsement of all customer checks",
+            "Having two people open all mail likely to contain customer payments",
+            "Use of cash registers",
+            "Daily deposit of all cash receipts"
+          ],
+          "slideRef": "12-44, 12-45"
+        },
+        {
+          "id": "tc-12-cc-02",
+          "threat": "Cash flow problems",
+          "whyItMatters": "Slow collections and poor liquidity planning can leave the business short of cash to meet obligations.",
+          "controls": [
+            "Lockbox arrangements, EFT, or credit cards",
+            "Discounts for prompt payment by customers",
+            "Cash flow budgets"
+          ],
+          "slideRef": "12-44, 12-45"
+        }
+      ]
+    },
+    {
+      "id": "ch13-general",
+      "chapter": 13,
+      "module": "ch13-overview",
+      "title": "Expenditure Cycle — General Threats & Controls",
+      "slideRef": "13-52, 13-53",
+      "items": [
+        {
+          "id": "tc-13-gen-01",
+          "threat": "Inaccurate or invalid master data",
+          "whyItMatters": "Corrupt supplier, inventory, or price master records lead to wrong orders, misrouted payments, or fraud.",
+          "controls": [
+            "Data processing integrity controls",
+            "Restriction of access to master data",
+            "Review of all changes to master data"
+          ],
+          "slideRef": "13-52, 13-53"
+        },
+        {
+          "id": "tc-13-gen-02",
+          "threat": "Unauthorized disclosure of sensitive information",
+          "whyItMatters": "Leaking supplier pricing, bank routing details, or purchasing terms compromises confidentiality and negotiations.",
+          "controls": [
+            "Access controls (mirrors Ch. 12 General Controls on Slide 12-8; not reprinted on Slide 13-53)",
+            "Encryption (mirrors Ch. 12 General Controls on Slide 12-8; not reprinted on Slide 13-53)"
+          ],
+          "slideRef": "13-52, 13-53"
+        },
+        {
+          "id": "tc-13-gen-03",
+          "threat": "Loss or destruction of data",
+          "whyItMatters": "Losing open POs, AP ledgers, or vendor records disrupts supply chains and risks missed discounts or duplicate payments.",
+          "controls": [
+            "Backup and disaster recovery procedures (mirrors Ch. 12 General Controls on Slide 12-8; not reprinted on Slide 13-53)"
+          ],
+          "slideRef": "13-52, 13-53"
+        },
+        {
+          "id": "tc-13-gen-04",
+          "threat": "Poor performance",
+          "whyItMatters": "Lack of oversight hides high rework/scrap costs, slow deliveries, and excessive PO processing expenses.",
+          "controls": [
+            "Managerial reports & supplier performance evaluation (mirrors Slide 12-8 + Slide 13-60; not reprinted on Slide 13-53)"
+          ],
+          "slideRef": "13-52, 13-53"
+        }
+      ]
+    },
+    {
+      "id": "ch13-ordering",
+      "chapter": 13,
+      "module": "ch13-ordering",
+      "title": "Expenditure Cycle — 1. Ordering Materials, Supplies & Services",
+      "slideRef": "13-63, 13-64, 13-65, 13-66",
+      "items": [
+        {
+          "id": "tc-13-ord-01",
+          "threat": "Inaccurate inventory records",
+          "whyItMatters": "Inaccurate stock levels cause unexpected production shortages or unnecessary duplicate orders.",
+          "controls": [
+            "Perpetual inventory system",
+            "Bar coding or RFID tags",
+            "Periodic physical counts of inventory"
+          ],
+          "slideRef": "13-63, 13-65"
+        },
+        {
+          "id": "tc-13-ord-02",
+          "threat": "Purchasing items not needed",
+          "whyItMatters": "Unneeded purchases waste working capital, consume warehouse space, and increase obsolescence.",
+          "controls": [
+            "Perpetual inventory system",
+            "Review and approval of purchase requisitions",
+            "Centralized purchasing function"
+          ],
+          "slideRef": "13-63, 13-65"
+        },
+        {
+          "id": "tc-13-ord-03",
+          "threat": "Purchasing at inflated prices",
+          "whyItMatters": "Overpaying suppliers directly undermines the expenditure cycle's goal of minimizing total cost.",
+          "controls": [
+            "Price lists",
+            "Competitive bidding",
+            "Review of purchase orders",
+            "Budgets"
+          ],
+          "slideRef": "13-63, 13-65"
+        },
+        {
+          "id": "tc-13-ord-04",
+          "threat": "Purchasing goods of inferior quality",
+          "whyItMatters": "Defective materials create expensive rework, scrap, production halts, and warranty claims.",
+          "controls": [
+            "Purchasing only from approved suppliers",
+            "Review and approval of purchases from new suppliers",
+            "Holding purchasing managers responsible for rework and scrap costs",
+            "Tracking and monitoring product quality by supplier"
+          ],
+          "slideRef": "13-63, 13-65, 13-66"
+        },
+        {
+          "id": "tc-13-ord-05",
+          "threat": "Unreliable suppliers",
+          "whyItMatters": "Late or inconsistent deliveries can bring manufacturing—especially JIT systems—to a complete halt.",
+          "controls": [
+            "Requiring suppliers to possess quality certification (e.g., ISO 9000)",
+            "Collecting and monitoring supplier delivery performance data"
+          ],
+          "slideRef": "13-63, 13-66"
+        },
+        {
+          "id": "tc-13-ord-06",
+          "threat": "Purchasing from unauthorized suppliers",
+          "whyItMatters": "Buying outside vetted vendor lists exposes the firm to shell companies, poor quality, and pricing abuse.",
+          "controls": [
+            "Maintaining a list of approved suppliers and configuring the system to permit purchase orders only to approved suppliers",
+            "Review and approval of purchases from new suppliers",
+            "EDI-specific controls (access, review of orders, encryption, policy)"
+          ],
+          "slideRef": "13-63, 13-66"
+        },
+        {
+          "id": "tc-13-ord-07",
+          "threat": "Kickbacks (Threat No. 6 Spotlight)",
+          "whyItMatters": "Gifts from suppliers to buyers to influence vendor choice cause inflated prices, unneeded items, and inferior quality.",
+          "controls": [
+            "Requiring purchasing agents to disclose financial and personal interests in suppliers",
+            "Training employees in how to respond to offers of gifts from suppliers",
+            "Job rotation and mandatory vacations",
+            "Supplier audits"
+          ],
+          "slideRef": "13-63, 13-64, 13-66"
+        }
+      ]
+    },
+    {
+      "id": "ch13-receiving",
+      "chapter": 13,
+      "module": "ch13-receiving",
+      "title": "Expenditure Cycle — 2. Receiving & Storing Goods",
+      "slideRef": "13-73, 13-74",
+      "items": [
+        {
+          "id": "tc-13-rec-01",
+          "threat": "Accepting unordered items",
+          "whyItMatters": "Accepting un-ordered deliveries wastes receiving time, handling labor, and storage space.",
+          "controls": [
+            "Requiring existence of approved purchase order prior to accepting any delivery"
+          ],
+          "slideRef": "13-73, 13-74"
+        },
+        {
+          "id": "tc-13-rec-02",
+          "threat": "Mistakes in counting",
+          "whyItMatters": "Incorrect receiving counts cause the company to pay for goods never received and distort inventory records.",
+          "controls": [
+            "Do not inform receiving employees about quantity ordered (Blind PO)",
+            "Require receiving employees to sign receiving report",
+            "Incentives",
+            "Document transfer of goods to inventory",
+            "Use of bar-codes and RFID tags",
+            "Configuration of the ERP system to flag discrepancies between received and ordered quantities that exceed tolerance threshold for investigation"
+          ],
+          "slideRef": "13-73, 13-74"
+        },
+        {
+          "id": "tc-13-rec-03",
+          "threat": "Verifying receipt of services",
+          "whyItMatters": "Services leave no physical inventory to count on the dock, making overbilling or phantom services harder to detect.",
+          "controls": [
+            "Budgetary controls",
+            "Audits"
+          ],
+          "slideRef": "13-73, 13-74"
+        },
+        {
+          "id": "tc-13-rec-04",
+          "threat": "Theft of inventory",
+          "whyItMatters": "Goods can disappear between the receiving dock and storage unless custody handoffs and access are tightly controlled.",
+          "controls": [
+            "Segregation of duties: custody of inventory versus receiving",
+            "Restriction of physical access to inventory",
+            "Documentation of all transfers of inventory between receiving and inventory employees",
+            "Periodic physical counts of inventory and reconciliation to recorded quantities"
+          ],
+          "slideRef": "13-73, 13-74"
+        }
+      ]
+    },
+    {
+      "id": "ch13-invoices",
+      "chapter": 13,
+      "module": "ch13-invoices",
+      "title": "Expenditure Cycle — 3. Approving Supplier Invoices",
+      "slideRef": "13-80, 13-81",
+      "items": [
+        {
+          "id": "tc-13-inv-01",
+          "threat": "Errors in supplier invoices",
+          "whyItMatters": "Vendor math mistakes, wrong unit prices, or unauthorized freight charges cause direct cash overpayments.",
+          "controls": [
+            "Verification of invoice accuracy",
+            "Requiring detailed receipts for procurement card purchases",
+            "Evaluated receipt settlement (ERS) — Match PO with receiving report",
+            "Restriction of access to supplier master data",
+            "Verification of freight bill and use of approved delivery channels"
+          ],
+          "slideRef": "13-80, 13-81"
+        },
+        {
+          "id": "tc-13-inv-02",
+          "threat": "Mistakes in posting to accounts payable",
+          "whyItMatters": "Posting errors misstate liabilities, strain vendor relationships, and corrupt financial reporting.",
+          "controls": [
+            "Data entry edit controls",
+            "Reconciliation of detailed accounts payable records with the general ledger control account"
+          ],
+          "slideRef": "13-80, 13-81"
+        }
+      ]
+    },
+    {
+      "id": "ch13-cash-disb",
+      "chapter": 13,
+      "module": "ch13-disbursements",
+      "title": "Expenditure Cycle — 4. Cash Disbursements",
+      "slideRef": "13-85, 13-86, 13-87, 13-88",
+      "items": [
+        {
+          "id": "tc-13-cd-01",
+          "threat": "Failure to take advantage of discounts for prompt payment",
+          "whyItMatters": "Missing early-payment discounts (e.g., 2/10 net 30) translates into very high implicit financing costs.",
+          "controls": [
+            "Filing of invoices by due date for discounts",
+            "Cash flow budgets"
+          ],
+          "slideRef": "13-85, 13-86"
+        },
+        {
+          "id": "tc-13-cd-02",
+          "threat": "Paying for items not received",
+          "whyItMatters": "Disbursing funds without independent confirmation of receipt invites fictitious vendor billing and expense fraud.",
+          "controls": [
+            "Requiring that all supplier invoices be matched to supporting documents that are acknowledged by both receiving and inventory control",
+            "Budgets (for services)",
+            "Requiring receipts for travel expenses",
+            "Use of corporate credit cards for travel expenses"
+          ],
+          "slideRef": "13-85, 13-86"
+        },
+        {
+          "id": "tc-13-cd-03",
+          "threat": "Duplicate payments",
+          "whyItMatters": "Paying the same vendor invoice twice (from copies or uncancelled packets) drains cash and is costly to recover.",
+          "controls": [
+            "Requiring a complete voucher package for all payments",
+            "Policy to pay only from original copies of supplier invoices",
+            "Cancelling all supporting documents when payment is made"
+          ],
+          "slideRef": "13-85, 13-86, 13-87"
+        },
+        {
+          "id": "tc-13-cd-04",
+          "threat": "Theft of cash",
+          "whyItMatters": "Cash disbursement fraud—via stolen checks, EFT hijacking, shell one-time vendors, or petty cash skimming—causes direct financial loss.",
+          "controls": [
+            "Physical security of blank checks and check-signing machine",
+            "Periodic accounting of all sequentially numbered checks by cashier",
+            "Access controls to EFT terminals",
+            "Use of dedicated computer and browser for online banking",
+            "ACH blocks on accounts not used for payments",
+            "Separation of check-writing function from accounts payable",
+            "Requiring dual signatures on checks greater than a specific amount",
+            "Regular reconciliation of bank account with recorded amounts by someone independent of cash disbursements procedures",
+            "Restriction of access to supplier master file",
+            "Limiting the number of employees with ability to create one-time suppliers and to process invoices from one-time suppliers",
+            "Running petty cash as an imprest fund",
+            "Surprise audits of petty cash fund"
+          ],
+          "slideRef": "13-85, 13-87, 13-88"
+        },
+        {
+          "id": "tc-13-cd-05",
+          "threat": "Check alteration",
+          "whyItMatters": "Fraudsters can intercept legitimate checks and wash or alter payee names and dollar amounts.",
+          "controls": [
+            "Check protection machines",
+            "Use of special inks and papers",
+            "\"Positive pay\" arrangements with banks"
+          ],
+          "slideRef": "13-85, 13-88"
+        },
+        {
+          "id": "tc-13-cd-06",
+          "threat": "Cash flow problems",
+          "whyItMatters": "Poor disbursement timing can cause overdrafts, missed discounts, or inability to meet payroll and vendor obligations.",
+          "controls": [
+            "Cash flow budget"
+          ],
+          "slideRef": "13-85, 13-88"
+        }
+      ]
+    }
+  ]
+}
